@@ -306,7 +306,9 @@ def main():
             written[name] = rec["id"]
             write_json(os.path.join(OUT_DIR, name + ".json"), payload)
 
-        if f.get("Has Plus Video"):
+        # Only a published members' page (Plus Page ticked) can be the newest
+        # Plus+ pick, so a draft row never puts a dead /plus link on the home page.
+        if f.get("Has Plus Video") and f.get("Plus Page"):
             date = f.get("Publish Date") or ""
             if not newest_plus or date > (newest_plus.get("date") or ""):
                 newest_plus = {
