@@ -72,6 +72,9 @@ def words(txt):
     """List of (time, word): each stamp's text spread evenly to the next stamp."""
     if CUE.search(txt):
         return cue_words(txt)
+    lead = re.compile(r"^(?:\d+\t)?(?:(\d+):)?(\d+):(\d\d(?:\.\d+)?)[ \t]+(\S.*)$", re.M)
+    if len(lead.findall(txt)) > 20 and not STAMP.search(txt[:2000]):
+        txt = lead.sub(lambda m: "(%s:%s:%s) %s" % (m.group(1) or "0", m.group(2), m.group(3), m.group(4)), txt)
     hits = list(STAMP.finditer(txt))
     out = []
     for k, m in enumerate(hits):
