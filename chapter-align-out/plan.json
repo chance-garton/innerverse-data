@@ -1,0 +1,2769 @@
+[
+ {
+  "slug": "john-mchugh-rock-art",
+  "rid": "rec0DV5sNWhDOup3E",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Is history a circle or a line",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 280,
+    "time": "4:40",
+    "title": "The archaeologist who lives in two worlds",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 621,
+    "time": "10:21",
+    "title": "Why Utah might really mean Judah",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1036,
+    "time": "17:16",
+    "title": "The pueblos everyone abandoned by 1300",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1644,
+    "time": "27:24",
+    "title": "Did rock faces teach us the constellations",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1929,
+    "time": "32:09",
+    "title": "How desert varnish reveals the age",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2226,
+    "time": "37:06",
+    "title": "What it took to kill a mammoth",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2776,
+    "time": "46:16",
+    "title": "The wobble that ended the ice age",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3181,
+    "time": "53:01",
+    "title": "Ghost figures and doorways in the rock",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3749,
+    "time": "1:02:29",
+    "title": "Are the snakes really flash floods",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 8307,
+    "time": "2:18:27",
+    "title": "The butterfly that landed on our faces",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Are kachinas angels by another name",
+   "Are these symbols innate or culturally shared"
+  ],
+  "oldTitles": [
+   "Is history a circle or a line",
+   "The archaeologist who lives in two worlds",
+   "Why Utah might really mean Judah",
+   "The pueblos everyone abandoned by 1300",
+   "Did rock faces teach us the constellations",
+   "How desert varnish reveals the age",
+   "What it took to kill a mammoth",
+   "The wobble that ended the ice age",
+   "Ghost figures and doorways in the rock",
+   "Are the snakes really flash floods",
+   "Kachinas are angels by another name",
+   "The butterfly that landed on our faces"
+  ]
+ },
+ {
+  "slug": "inner-whirled-27",
+  "rid": "rec0IXdMjfs8IBBhF",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Steel Manning the Case",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 706,
+    "time": "11:46",
+    "title": "Were the Asylums Repurposed? Fergus Falls and Buffalo State",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1032,
+    "time": "17:12",
+    "title": "The You Never Got Out Claim, by the Numbers",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1766,
+    "time": "29:26",
+    "title": "Extermination Centers? The Milledgeville Math",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2085,
+    "time": "34:45",
+    "title": "The Mass Graves, Steel-Manned",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2497,
+    "time": "41:37",
+    "title": "Who Was Thomas Kirkbride?",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3993,
+    "time": "1:06:33",
+    "title": "There Was Never a Nationwide Asylum Program",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4460,
+    "time": "1:14:20",
+    "title": "Fulton, Missouri: Bidding Wars and a Governor’s Suicide",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5014,
+    "time": "1:23:34",
+    "title": "Independence, Iowa: The Receipts",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 6366,
+    "time": "1:46:06",
+    "title": "Vanilla Skies Are Film Chemistry",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 6829,
+    "time": "1:53:49",
+    "title": "Batwing Layout, Terrain Medicine, and Entertainment Purposes Only",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Closing: Don’t Trade One Dogma for Another"
+  ],
+  "oldTitles": [
+   "Steel Manning the Case",
+   "Were the Asylums Repurposed? Fergus Falls and Buffalo State",
+   "The You Never Got Out Claim, by the Numbers",
+   "Extermination Centers? The Milledgeville Math",
+   "The Mass Graves, Steel-Manned",
+   "Who Was Thomas Kirkbride?",
+   "There Was Never a Nationwide Asylum Program",
+   "Fulton, Missouri: Bidding Wars and a Governor’s Suicide",
+   "Independence, Iowa: The Receipts",
+   "Vanilla Skies Are Film Chemistry",
+   "Batwing Layout, Terrain Medicine, and Entertainment Purposes Only",
+   "Closing: Don't Trade One Dogma for Another"
+  ]
+ },
+ {
+  "slug": "chris-crutchfield",
+  "rid": "rec3qqWPFGjAn1yjd",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Introducing The Internet of Bodies and the Biofield",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 636,
+    "time": "10:36",
+    "title": "Eight Industries With Banking at the Hub",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1239,
+    "time": "20:39",
+    "title": "Pharma Funds Entertainment: How the Industries Do Each Other’s Dirty Work",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1334,
+    "time": "22:14",
+    "title": "Not Just Depopulation? Plugging the Body Into the Machine",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1543,
+    "time": "25:43",
+    "title": "What Is the Biodigital Convergence? Smart Dust and Full Spectrum Dominance",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1785,
+    "time": "29:45",
+    "title": "Middlemanning the Universe: Metering Every Exchange of Energy",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2292,
+    "time": "38:12",
+    "title": "Can They Write to the Biofield? Chance Pushes Back",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2566,
+    "time": "42:46",
+    "title": "The Wine Glass Experiment: Entrainment and the Human Processing Node",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3051,
+    "time": "50:51",
+    "title": "The Receipts: Body Area Networks, MIT 1995, and the RAND Internet of Bodies",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3282,
+    "time": "54:42",
+    "title": "The Computer Daemon, Forking, and the Schism of the Self",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Meet Chris: From Telecom Engineer to Hollywood and Out",
+   "Chris's Theory: The Computer Was Modeled on the Body",
+   "Who Writes the Standards: The ITU and the IEEE",
+   "802.15.6: Is Your Body Two Steps From Bluetooth?",
+   "144 in the Spec: Gematria and Synthetic Omniscience",
+   "Siddhis Run on Moral Law: Jailbreaking Spiritual Powers",
+   "Part Two Preview and Closing Thoughts"
+  ],
+  "oldTitles": [
+   "Introducing The Internet of Bodies and the Biofield",
+   "Chris Escaped Hollyweird",
+   "Eight Industries With Banking at the Hub",
+   "Pharma Funds Entertainment: How the Industries Do Each Other’s Dirty Work",
+   "Not Just Depopulation? Plugging the Body Into the Machine",
+   "What Is the Biodigital Convergence? Smart Dust and Full Spectrum Dominance",
+   "Middlemanning the Universe: Metering Every Exchange of Energy",
+   "Can They Write to the Biofield? Chance Pushes Back",
+   "The Wine Glass Experiment: Entrainment and the Human Processing Node",
+   "The Receipts: Body Area Networks, MIT 1995, and the RAND Internet of Bodies",
+   "The Computer Daemon, Forking, and the Schism of the Self"
+  ]
+ },
+ {
+  "slug": "jack-kelley-atlantis-puzzle",
+  "rid": "rec3r6uOddNV5cFXI",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": -214,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Welcome & Jack Kelley Returns to InnerVerse",
+    "src": "mapped",
+    "n": 99
+   },
+   {
+    "seek": 428,
+    "time": "7:08",
+    "title": "From The Atlantis Puzzle Film to the Book",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 592,
+    "time": "9:52",
+    "title": "Leo Strauss and the Suppression of Esotericism",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1059,
+    "time": "17:39",
+    "title": "The Three Reasons Esoteric Writing Exists",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1387,
+    "time": "23:07",
+    "title": "Protective Esotericism: Truths That Could Topple Society",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1789,
+    "time": "29:49",
+    "title": "The Two Options Plato Saw: Tradition vs Rational Utopia",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1991,
+    "time": "33:11",
+    "title": "The Dark Side of The Republic",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2193,
+    "time": "36:33",
+    "title": "Two Foundational Myths: Descent vs Progress",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2328,
+    "time": "38:48",
+    "title": "Theory vs Practice: The Eternal Tension in Every Seeker",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2916,
+    "time": "48:36",
+    "title": "Timaeus and Critias: The Atlantis War Decoded",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3140,
+    "time": "52:20",
+    "title": "The Missing Third Dialogue and the Hermocrates Mystery",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3335,
+    "time": "55:35",
+    "title": "Why Both Civilizations Destroy Each Other",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4043,
+    "time": "1:07:23",
+    "title": "How Plato Layered Three Esotericisms Into the Myth",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 7841,
+    "time": "2:10:41",
+    "title": "Why Atlantis Is More Relevant Now Than Ever",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 8054,
+    "time": "2:14:14",
+    "title": "Statesman: Reconciling Tradition and Rationality",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 8417,
+    "time": "2:20:17",
+    "title": "The Question Is the Answer",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [],
+  "oldTitles": [
+   "Welcome & Jack Kelly Returns to InnerVerse",
+   "From The Atlantis Puzzle Film to the Book",
+   "Leo Strauss and the Suppression of Esotericism",
+   "The Three Reasons Esoteric Writing Exists",
+   "Protective Esotericism: Truths That Could Topple Society",
+   "The Two Options Plato Saw: Tradition vs Rational Utopia",
+   "The Dark Side of The Republic",
+   "Two Foundational Myths: Descent vs Progress",
+   "Theory vs Practice: The Eternal Tension in Every Seeker",
+   "Timaeus and Critias: The Atlantis War Decoded",
+   "The Missing Third Dialogue and the Hermocrates Mystery",
+   "Why Both Civilizations Destroy Each Other",
+   "How Plato Layered Three Esotericisms Into the Myth",
+   "Why Atlantis Is More Relevant Now Than Ever",
+   "Statesman: Reconciling Tradition and Rationality",
+   "The Question Is the Answer"
+  ]
+ },
+ {
+  "slug": "isabel-friend-water-is-life",
+  "rid": "rec4BWXAW4JicwVSp",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "michelle-gibson-philanthropists-odd-fellows-sanitary-fairs",
+  "rid": "rec4ErRAYw8NWRr3p",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "michael-alberta",
+  "rid": "rec4KuVOE7Uj3Y9Gm",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "inner-whirled-6",
+  "rid": "rec4yL51jmajDAvX3",
+  "flags": [
+   "no anchors to calibrate; used audio offset",
+   "seeks out of order"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Why The Devil Needs Talking About",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 599,
+    "time": "9:59",
+    "title": "Picking Up Robert Taylor's Lectures",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 102,
+    "time": "1:42",
+    "title": "Blaming Everything On Fallen Angels",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 208,
+    "time": "3:28",
+    "title": "Victimhood As The Cancer Of Society",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 317,
+    "time": "5:17",
+    "title": "Original Sin And Dust To Dust",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 435,
+    "time": "7:15",
+    "title": "The Creator And Destroyer Split Apart",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 458,
+    "time": "7:38",
+    "title": "Why Paul's Letter Makes No Sense",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 619,
+    "time": "10:19",
+    "title": "Taylor On The Beggarly Gospel",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 707,
+    "time": "11:47",
+    "title": "Eusebius And The Egyptian Therapeutae",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 810,
+    "time": "13:30",
+    "title": "This Is Not A Satanism Pitch",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 925,
+    "time": "15:25",
+    "title": "Horns As Rays Of The Sun",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1072,
+    "time": "17:52",
+    "title": "Who Is Really Behind Scripture",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [],
+  "oldTitles": [
+   "Why The Devil Needs Talking About",
+   "Blaming Everything On Fallen Angels",
+   "Victimhood As The Cancer Of Society",
+   "Original Sin And Dust To Dust",
+   "The Creator And Destroyer Split Apart",
+   "Why Paul's Letter Makes No Sense",
+   "Picking Up Robert Taylor's Lectures",
+   "Taylor On The Beggarly Gospel",
+   "Eusebius And The Egyptian Therapeutae",
+   "This Is Not A Satanism Pitch",
+   "Horns As Rays Of The Sun",
+   "Who Is Really Behind Scripture",
+   "The Devil As God Of This World",
+   "Plato's God On And The One",
+   "Where The Word Devil Comes From",
+   "Abraxas Abraham And The Father Of Darkness",
+   "The Serpent King Of Early Egypt",
+   "The Devil As A Roaring Lion",
+   "Stephanos The Crown That Is A Wreath",
+   "The First Martyr Was Named Stephen",
+   "The Watchers Hidden In Be Vigilant",
+   "No Devil Means No Savior",
+   "There Is No Lie In Nature"
+  ]
+ },
+ {
+  "slug": "inner-whirled-7",
+  "rid": "rec5y74Wp1yjL711F",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "mark-gober-cosmos",
+  "rid": "rec7z2gk7jGKVciY4",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "inner-whirled-26",
+  "rid": "recADGL4zchOUj28k",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "The Tartaria Asylum Theory and the Gothic Castles Built for the Insane",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 2228,
+    "time": "37:08",
+    "title": "The 1846 Cornerstone, the Silver Plaques, and the Missing Paper Trail",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3286,
+    "time": "54:46",
+    "title": "Military Land, the Board of Ordnance, and the 999 Year Lease",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3902,
+    "time": "1:05:02",
+    "title": "Moral Treatment, Terrain Medicine, and Why the Asylum Was Built Too Big on Purpose",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4345,
+    "time": "1:12:25",
+    "title": "The Provo Castle Asylum and Jon Levi’s Suspicious Location Claim",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5298,
+    "time": "1:28:18",
+    "title": "The Asylum Architect Who Was Murdered a Day After Turning 30",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5636,
+    "time": "1:33:56",
+    "title": "The Young Shrubs and Levi’s 1860s Mormon Claim",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 6316,
+    "time": "1:45:16",
+    "title": "The WPA Amphitheater and the Construction Photo Levi Never Found",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 6953,
+    "time": "1:55:53",
+    "title": "The Phone Call Where a Historian Hands Him the Archive",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 12507,
+    "time": "3:28:27",
+    "title": "The Verdict and What the Forgery Would Have to Include",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Why a City of 30,000 People Built a Giant Asylum in Toronto",
+   "Tartaria Britannica’s Claims About the 999 Queen Street Lunatic Asylum",
+   "How to Test the Claims: What Is Actually Falsifiable",
+   "Architect John George Howard’s Journals and Prior Work"
+  ],
+  "oldTitles": [
+   "The Tartaria Asylum Theory and the Gothic Castles Built for the Insane",
+   "Why a City of 30,000 People Built a Palace in Toronto",
+   "Tartaria Britannica's Claims About the 999 Queen Street Lunatic Asylum",
+   "The 1846 Cornerstone, the Silver Plaques, and the Missing Paper Trail",
+   "Military Land, the Board of Ordnance, and the 999 Year Lease",
+   "Moral Treatment, Terrain Medicine, and Why the Asylum Was Built Too Big on Purpose",
+   "The Provo Castle Asylum and Jon Levi’s Suspicious Location Claim",
+   "The Asylum Architect Who Was Murdered a Day After Turning 30",
+   "The Young Shrubs and Levi’s 1860s Mormon Claim",
+   "The WPA Amphitheater and the Construction Photo Levi Never Found",
+   "The Phone Call Where a Historian Hands Him the Archive",
+   "The Verdict and What the Forgery Would Have to Include"
+  ]
+ },
+ {
+  "slug": "mike-winner-ai",
+  "rid": "recBCkEu2fSkMmIUO",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "AI Psychosis & The Black Mirror",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 182,
+    "time": "3:02",
+    "title": "Terrain TV: Building Sovereign Infrastructure",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 800,
+    "time": "13:20",
+    "title": "Teleporting & The Field Dynamic",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1250,
+    "time": "20:50",
+    "title": "AI as a Mirror of the Occult",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1708,
+    "time": "28:28",
+    "title": "The Eighth Sphere: Steiner & The Simulacrum",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1807,
+    "time": "30:07",
+    "title": "The \"Chosen One\" Trap: AI Psychosis",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1947,
+    "time": "32:27",
+    "title": "The End of Consensus Reality",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2072,
+    "time": "34:32",
+    "title": "Pop Gnosticism vs. The Real World",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2216,
+    "time": "36:56",
+    "title": "The Knowers & The Thinkers: Triune Being",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2366,
+    "time": "39:26",
+    "title": "Rightness, Reason, and the Heart Organ",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2541,
+    "time": "42:21",
+    "title": "The Paradox of \"Fake Woo\"",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2897,
+    "time": "48:17",
+    "title": "Mike's Take on David Wilcock's Legacy",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 6975,
+    "time": "1:56:15",
+    "title": "Technology as a Plagiarization of Nature",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 7172,
+    "time": "1:59:32",
+    "title": "Reclaiming Divine Providence",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 7570,
+    "time": "2:06:10",
+    "title": "The Terrain Oracle: The Future of Healing",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Money as a Proxy for Lost Trust: The Essenes"
+  ],
+  "oldTitles": [
+   "AI Psychosis & The Black Mirror",
+   "Terrain TV: Building Sovereign Infrastructure",
+   "Trust as a Proxy: The Secret of the Essenes",
+   "Teleporting & The Field Dynamic",
+   "AI as a Mirror of the Occult",
+   "The Eighth Sphere: Steiner & The Simulacrum",
+   "The \"Chosen One\" Trap: AI Psychosis",
+   "The End of Consensus Reality",
+   "Pop Gnosticism vs. The Real World",
+   "The Knowers & The Thinkers: Triune Being",
+   "Rightness, Reason, and the Heart Organ",
+   "The Paradox of \"Fake Woo\"",
+   "Mike's Take on David Wilcock's Legacy",
+   "Technology as a Plagiarization of Nature",
+   "Reclaiming Divine Providence",
+   "The Terrain Oracle: The Future of Healing"
+  ]
+ },
+ {
+  "slug": "marizelle-arce-terrain-doctor",
+  "rid": "recBvHPnz6QmCE5oE",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "eileen-mckusick-self-talk-electric-health",
+  "rid": "recD0CVH0at5en0Hm",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "dylan-saccoccio-godsacre",
+  "rid": "recDYN6MIaLbB81Lh",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "great-chicago-fire",
+  "rid": "recI4hPEtHs059yOM",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Was Chicago Firebombed? The Great Chicago Fire & Tartaria",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 375,
+    "time": "6:15",
+    "title": "The Official 1872 Great Chicago Fire Record",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 993,
+    "time": "16:33",
+    "title": "Balloon Framing: Why Chicago Was Built to Burn",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3701,
+    "time": "1:01:41",
+    "title": "Did Chicago Look Bombed? Great Fire Ruins vs. Dresden",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4211,
+    "time": "1:10:11",
+    "title": "Can Brick & Limestone Burn? Why Chicago’s Masonry Collapsed",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4574,
+    "time": "1:16:14",
+    "title": "Chicago Fire Department Failures: A Disaster Before the Disaster",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5262,
+    "time": "1:27:42",
+    "title": "The “Fireproof” Chicago Tribune Building & Photo Halation",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5599,
+    "time": "1:33:19",
+    "title": "Wooden Streets, Coal Tar & Sidewalks: Chicago’s Tinderbox",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 8544,
+    "time": "2:22:24",
+    "title": "Cui Bono? Who Benefited From the Great Chicago Fire?",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 9120,
+    "time": "2:32:00",
+    "title": "The Verdict: Firebombing, Arson & the Real Chicago Conspiracy",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Tartaria’s Great Chicago Fire Theory: Testing the Evidence",
+   "The “Old World” Buildings Tartaria Says Shouldn’t Exist"
+  ],
+  "oldTitles": [
+   "Was Chicago Firebombed? The Great Chicago Fire & Tartaria",
+   "Tartaria's Great Chicago Fire Theory: Testing the Evidence",
+   "The Official 1872 Great Chicago Fire Record",
+   "Balloon Framing: Why Chicago Was Built to Burn",
+   "The \"Old World\" Buildings Tartaria Says Shouldn't Exist",
+   "Did Chicago Look Bombed? Great Fire Ruins vs. Dresden",
+   "Can Brick & Limestone Burn? Why Chicago’s Masonry Collapsed",
+   "Chicago Fire Department Failures: A Disaster Before the Disaster",
+   "The “Fireproof” Chicago Tribune Building & Photo Halation",
+   "Wooden Streets, Coal Tar & Sidewalks: Chicago’s Tinderbox",
+   "Cui Bono? Who Benefited From the Great Chicago Fire?",
+   "The Verdict: Firebombing, Arson & the Real Chicago Conspiracy"
+  ]
+ },
+ {
+  "slug": "jack-kelley-atlantis",
+  "rid": "recJSnhePOuyNi67p",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "steve-falconer-scamtarctica",
+  "rid": "recKPZCi0J70je5Wk",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "teri-hunter",
+  "rid": "recKuf8HdOlCYJXEr",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 133,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Meet the Ambassador of Angels",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 415,
+    "time": "6:55",
+    "title": "How Teri Fell Into This Work",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 680,
+    "time": "11:20",
+    "title": "Building a Symbol Language With Spirit",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 975,
+    "time": "16:15",
+    "title": "Write Your Questions and Never Say Them",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1345,
+    "time": "22:25",
+    "title": "Master Guides and Heavenly Hosts",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1760,
+    "time": "29:20",
+    "title": "Biofield Anatomy as an Intuitive Language",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2310,
+    "time": "38:30",
+    "title": "The Party Trick and Real Trust",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2493,
+    "time": "41:33",
+    "title": "Dread Before 9/11 and Learning From John Edward",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2688,
+    "time": "44:48",
+    "title": "The Filing Cabinet of Your Memories",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3136,
+    "time": "52:16",
+    "title": "A Sign Hidden in Field of Dreams",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3515,
+    "time": "58:35",
+    "title": "Automatic Writing and Talking in the Zone",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Letting Go of Things You Have Outgrown"
+  ],
+  "oldTitles": [
+   "Meet the Ambassador of Angels",
+   "How Teri Fell Into This Work",
+   "Building a Symbol Language With Spirit",
+   "Write Your Questions and Never Say Them",
+   "Master Guides and Heavenly Hosts",
+   "Biofield Anatomy as an Intuitive Language",
+   "The Party Trick and Real Trust",
+   "Dread Before 9/11 and Learning From John Edward",
+   "The Filing Cabinet of Your Memories",
+   "A Sign Hidden in Field of Dreams",
+   "Automatic Writing and Talking in the Zone",
+   "Why Teri Gave Back Her Father's Ashes"
+  ]
+ },
+ {
+  "slug": "stellium7",
+  "rid": "recM1srzXL6OZoyvJ",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Rebuking the dead universe myth",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 295,
+    "time": "4:55",
+    "title": "How he became the titan guy",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1005,
+    "time": "16:45",
+    "title": "The mainstream story of petrogenesis",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1243,
+    "time": "20:43",
+    "title": "Mount St. Helens layers in hours",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1387,
+    "time": "23:07",
+    "title": "Does gravity really forbid giants",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1994,
+    "time": "33:14",
+    "title": "Air as water, pressure and gigantism",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2563,
+    "time": "42:43",
+    "title": "A growing earth and dividing suns",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2959,
+    "time": "49:19",
+    "title": "Does cracking joints make light",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3470,
+    "time": "57:50",
+    "title": "Ten anatomical features in an hour",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 7726,
+    "time": "2:08:46",
+    "title": "Heart stones, bezoars and geodes",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 8366,
+    "time": "2:19:26",
+    "title": "Pareidolia as a power, not a problem",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Hidden meaning, fractals and cosmic eggs"
+  ],
+  "oldTitles": [
+   "Rebuking the dead universe myth",
+   "How he became the titan guy",
+   "Fractals, cosmic eggs and hidden meaning",
+   "The mainstream story of petrogenesis",
+   "Mount St. Helens layers in hours",
+   "Does gravity really forbid giants",
+   "Air as water, pressure and gigantism",
+   "A growing earth and dividing suns",
+   "Does cracking joints make light",
+   "Ten anatomical features in an hour",
+   "Heart stones, bezoars and geodes",
+   "Pareidolia as a power, not a problem"
+  ]
+ },
+ {
+  "slug": "edith-ubuntu-chan",
+  "rid": "recOXfkcvUKMhavUD",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Welcome & Meeting Dr. Edith Ubuntu Chan",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 285,
+    "time": "4:45",
+    "title": "Why Restoring Flow State Is Easier Than We Expect",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 548,
+    "time": "9:08",
+    "title": "Edith's 2003 Qigong Mystical Awakening at Chinese Medicine School",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 792,
+    "time": "13:12",
+    "title": "The True Reality and the False Reality: Going Home and Coming Back",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1035,
+    "time": "17:15",
+    "title": "Becoming a Seeker and the Compass of Truth",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1586,
+    "time": "26:26",
+    "title": "The Energy Compass: How to Know What's Right For You",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1851,
+    "time": "30:51",
+    "title": "The Blindfold Vision Is Not About the Blindfold",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1986,
+    "time": "33:06",
+    "title": "Seeing With Eyes Closed and the Calibrating Trigger",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2305,
+    "time": "38:25",
+    "title": "Intuitive Synesthesia as the Natural State",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2475,
+    "time": "41:15",
+    "title": "The Hard Problem of the Senses: Divided From a Unified Input",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2763,
+    "time": "46:03",
+    "title": "Your Sixth Sense Is Your First Sense",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2875,
+    "time": "47:55",
+    "title": "How Edith Got Into This Work: Drunvalo and the Mexico Group",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3233,
+    "time": "53:53",
+    "title": "The Six-Week Family Training Program",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3458,
+    "time": "57:38",
+    "title": "The CUSA Group and Dr. Tom Campbell Collaboration",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3567,
+    "time": "59:27",
+    "title": "Family Coherence as the Real Curriculum",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3682,
+    "time": "1:01:22",
+    "title": "Terrain Theory: Does Family Stress Make Kids Sick?",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Is Reality an Illusion? The Nihilism Detour",
+   "Building a Simpler Parallel System for Education"
+  ],
+  "oldTitles": [
+   "Welcome & Meeting Dr. Edith Ubuntu Chan",
+   "Why Restoring Flow State Is Easier Than We Expect",
+   "Edith's 2003 Qigong Mystical Awakening at Chinese Medicine School",
+   "The True Reality and the False Reality: Going Home and Coming Back",
+   "Becoming a Seeker and the Compass of Truth",
+   "The Energy Compass: How to Know What's Right For You",
+   "Pop Culture Gnosticism and the Prison Planet Detour",
+   "The Blindfold Vision Is Not About the Blindfold",
+   "Seeing With Eyes Closed and the Calibrating Trigger",
+   "Intuitive Synesthesia as the Natural State",
+   "The Hard Problem of the Senses: Divided From a Unified Input",
+   "Your Sixth Sense Is Your First Sense",
+   "How Edith Got Into This Work: Drunvalo and the Mexico Group",
+   "The Six-Week Family Training Program",
+   "The CUSA Group and Dr. Tom Campbell Collaboration",
+   "Family Coherence as the Real Curriculum",
+   "Terrain Theory: Does Family Stress Make Kids Sick?",
+   "The 1-Degree Course Shift Across a Generation"
+  ]
+ },
+ {
+  "slug": "clint-richardson-private-bloodlines",
+  "rid": "recPqHaslqJACEsHb",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 126,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Reopening the bloodline can of worms",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 435,
+    "time": "7:15",
+    "title": "The mural at the Mormon genealogy center",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 637,
+    "time": "10:37",
+    "title": "Are presidential rivals always cousins?",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 823,
+    "time": "13:43",
+    "title": "Why the family trust never loses anything",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 902,
+    "time": "15:02",
+    "title": "The Treaty of Westphalia and the republic trick",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1175,
+    "time": "19:35",
+    "title": "Is there only one state, sitting in Washington?",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1788,
+    "time": "29:48",
+    "title": "Is citizenship a form of indentured servitude?",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2462,
+    "time": "41:02",
+    "title": "What res publica actually meant",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3184,
+    "time": "53:04",
+    "title": "The research that vanished overnight",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3402,
+    "time": "56:42",
+    "title": "White persons and the purity of blood",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5252,
+    "time": "1:27:32",
+    "title": "Starting a religion of no beliefs",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Sovereign paperwork gurus as a confidence game",
+   "The word Gentile and the meaning of nation"
+  ],
+  "oldTitles": [
+   "Reopening the bloodline can of worms",
+   "The mural at the Mormon genealogy center",
+   "Are presidential rivals always cousins?",
+   "Why the family trust never loses anything",
+   "The Treaty of Westphalia and the republic trick",
+   "Is there only one state, sitting in Washington?",
+   "Is citizenship a form of indentured servitude?",
+   "What res publica actually meant",
+   "The research that vanished overnight",
+   "White persons and the purity of blood",
+   "Debunking the sovereign paperwork gurus",
+   "Starting a religion of no beliefs"
+  ]
+ },
+ {
+  "slug": "james-frosch-family-fungi-2025",
+  "rid": "recSmlOhFAuKpnDPG",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "dylan-saccoccio-spirit-whirled",
+  "rid": "recW0Ta0gpzFTnco6",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "symbolic-studies-kabbalah",
+  "rid": "recWCnAtsFf1JHFsT",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 129,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Setting up the night's big topic",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 280,
+    "time": "4:40",
+    "title": "Kabbalah with a grain of salt",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 521,
+    "time": "8:41",
+    "title": "The Tree of Life as roadmap",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 804,
+    "time": "13:24",
+    "title": "Hunting for the oldest tree diagram",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1369,
+    "time": "22:49",
+    "title": "Kenneth Grant and the Nightside of Eden",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1609,
+    "time": "26:49",
+    "title": "Why Daath points to the north",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2077,
+    "time": "34:37",
+    "title": "The High Priestess hides the tree",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2446,
+    "time": "40:46",
+    "title": "Where Buddhism and Judaism overlap",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2776,
+    "time": "46:16",
+    "title": "The Venus glyph over the tree",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4155,
+    "time": "1:09:15",
+    "title": "What Mario thinks happens after death",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5095,
+    "time": "1:24:55",
+    "title": "Tiamat and the mother split in two",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "One reading: souls go east, then north",
+   "Is Kabbalah gnosticism at its core?",
+   "Gilgul, Golgotha and the god of the whirlwind"
+  ],
+  "oldTitles": [
+   "Setting up the night's big topic",
+   "Kabbalah with a grain of salt",
+   "The Tree of Life as roadmap",
+   "Hunting for the oldest tree diagram",
+   "Kenneth Grant and the Nightside of Eden",
+   "Why Daath points to the north",
+   "The High Priestess hides the tree",
+   "Where Buddhism and Judaism overlap",
+   "The Venus glyph over the tree",
+   "Souls go east then spiral north",
+   "What Mario thinks happens after death",
+   "Tiamat and the mother split in two"
+  ]
+ },
+ {
+  "slug": "inner-whirled-12",
+  "rid": "recXFfidOU69gOkbq",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "howdie-mickoski-holographic-khonsu",
+  "rid": "recXcdOjqup9WiY4w",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "dominique-cordivari-epiastrology",
+  "rid": "recZFHTVBp9ydYhLd",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 132,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Why health and astrology belong together",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 386,
+    "time": "6:26",
+    "title": "The hidden meaning in a last name",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 604,
+    "time": "10:04",
+    "title": "Which sign rules which body part",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 721,
+    "time": "12:01",
+    "title": "Knee trouble and authority problems",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1186,
+    "time": "19:46",
+    "title": "Epigenetics applied to your birth chart",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1625,
+    "time": "27:05",
+    "title": "Neville Goddard and the power of desire",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1715,
+    "time": "28:35",
+    "title": "Feeding your sun and caring for your moon",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2020,
+    "time": "33:40",
+    "title": "The clap test for reading the body",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2717,
+    "time": "45:17",
+    "title": "Dominique's own chart as a case study",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3045,
+    "time": "50:45",
+    "title": "What the twelve cell salts actually are",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3492,
+    "time": "58:12",
+    "title": "The three houses of health",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "A calcium fluoride case study"
+  ],
+  "oldTitles": [
+   "Why health and astrology belong together",
+   "The hidden meaning in a last name",
+   "Which sign rules which body part",
+   "Knee trouble and authority problems",
+   "Epigenetics applied to your birth chart",
+   "Neville Goddard and the power of desire",
+   "Feeding your sun and caring for your moon",
+   "The clap test for reading the body",
+   "Dominique's own chart as a case study",
+   "The mother whose teeth regenerated",
+   "What the twelve cell salts actually are",
+   "The three houses of health"
+  ]
+ },
+ {
+  "slug": "inner-whirled-28",
+  "rid": "recbqIOVNbzXolmgl",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "The Witness Nobody Has Found",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 157,
+    "time": "2:37",
+    "title": "The Claim, and Why We Looked Into It",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 399,
+    "time": "6:39",
+    "title": "Jack’s Original Comment: Granite, a Capitol, and a Hidden Journal",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 873,
+    "time": "14:33",
+    "title": "Tracking Down J.J. Crowley",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1178,
+    "time": "19:38",
+    "title": "The Enlistment Record: Not Yet Born When He Supposedly Founded the Town",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1303,
+    "time": "21:43",
+    "title": "Logan’s Private Concession: “It Was Actually Alan”",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2026,
+    "time": "33:46",
+    "title": "How Council Grove Really Got Its Name",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 5078,
+    "time": "1:24:38",
+    "title": "The Saddlery Photo and Two Different Crowleys",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 6212,
+    "time": "1:43:32",
+    "title": "The Verdict on Jack",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 7544,
+    "time": "2:05:44",
+    "title": "Closing Thoughts and a Message to Logan",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "What the 1873 Map and Old Photos Really Show",
+   "Logan’s Own Evidence Against Himself, and Part Two"
+  ],
+  "oldTitles": [
+   "The Witness Nobody Has Found",
+   "The Claim, and Why We Looked Into It",
+   "Jack’s Original Comment: Granite, a Capitol, and a Hidden Journal",
+   "Tracking Down J.J. Crowley",
+   "The Enlistment Record: Not Yet Born When He Supposedly Founded the Town",
+   "Logan’s Private Concession: “It Was Actually Alan”",
+   "How Council Grove Really Got Its Name",
+   "What the Real Photographs Show",
+   "The Saddlery Photo and Two Different Crowleys",
+   "The Verdict on Jack",
+   "Logan's Own Evidence Against Himself, and Part Two",
+   "Closing Thoughts and a Message to Logan"
+  ]
+ },
+ {
+  "slug": "parallel-mike",
+  "rid": "recbqIbR6HCbbOE5G",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Moving from dependence to independence",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 213,
+    "time": "3:33",
+    "title": "Growing up as a gangster's son",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 724,
+    "time": "12:04",
+    "title": "Waking up to fiat money and debt",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1174,
+    "time": "19:34",
+    "title": "The alchemy hidden inside economics",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1432,
+    "time": "23:52",
+    "title": "Twyman on money feeding on the young",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1788,
+    "time": "29:48",
+    "title": "What money and wealth really mean",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2392,
+    "time": "39:52",
+    "title": "Metals, planets and the tarot",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2907,
+    "time": "48:27",
+    "title": "Does gold carry meaning and morality?",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3380,
+    "time": "56:20",
+    "title": "Mike on the trick of existential debt",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 8381,
+    "time": "2:19:41",
+    "title": "Pensions and the illusion of security",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Extractors versus the second tier of society",
+   "Chance wraps up the conversation"
+  ],
+  "oldTitles": [
+   "Moving from dependence to independence",
+   "Growing up as a gangster's son",
+   "Waking up to fiat money and debt",
+   "The alchemy hidden inside economics",
+   "Twyman on money feeding on the young",
+   "What money and wealth really mean",
+   "Why the people who work nature get impoverished",
+   "Metals, planets and the tarot",
+   "Does gold carry meaning and morality?",
+   "Mike on the trick of existential debt",
+   "Pensions and the illusion of security"
+  ]
+ },
+ {
+  "slug": "robert-fludd-marty-leeds-steven-young",
+  "rid": "recc1ycS15MFjiQoS",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "inner-whirled-14",
+  "rid": "recdU0UBWkrTvuznR",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "matthew-wood-shamanic-herbal",
+  "rid": "recdhBNDRP3ealuzH",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "jacob-diaz-undercover-virologist",
+  "rid": "reciVOApsOTSR7Qhf",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "inner-whirled-17-moses",
+  "rid": "reckjuwzbxjXXOvQA",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": -56,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Welcome & Returning to Moses for Inner Whirled 17",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 189,
+    "time": "3:09",
+    "title": "Why This Work Matters in the Current Geopolitical Moment",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 742,
+    "time": "12:22",
+    "title": "Cyrus, the Persian Word for Sun, and the Trump Billboards",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1377,
+    "time": "22:57",
+    "title": "Moses Called Mises in the Orphic Hymns: The Bacchus Connection",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1481,
+    "time": "24:41",
+    "title": "The Egg of Typhon: The Ark as the Vessel of Rebirth",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1574,
+    "time": "26:14",
+    "title": "The Hebrew Moshe Argument and the Earliest Inscription Problem",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1864,
+    "time": "31:04",
+    "title": "The Fox News Moses Rock and the Carbon Dating Problem",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2099,
+    "time": "34:59",
+    "title": "Bacchus Raised in Nysa: The Place Where the Nile Rises",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2286,
+    "time": "38:06",
+    "title": "Cadmus and the Fake Fable Used to Date the Alphabet",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2393,
+    "time": "39:53",
+    "title": "Moses and Bacchus Both Described as Divinely Beautiful",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2495,
+    "time": "41:35",
+    "title": "Thaumasion: The Wonder-Worker as Title Across Cultures",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3519,
+    "time": "58:39",
+    "title": "Christianity as Hydrolatry: The Trinity as Fire, Water and Air",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3979,
+    "time": "1:06:19",
+    "title": "The Fish, the Anchor and the Boat: The Maritime Origins of Christ",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4517,
+    "time": "1:15:17",
+    "title": "Closing Thoughts on Solar Allegory and the Beauty of the System",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "The Magic Staff and the Parting of the Waters",
+   "Jacob Bryant on Sacred Fountains and Universal Water Worship"
+  ],
+  "oldTitles": [
+   "Welcome & Returning to Moses for Inner Whirled 17",
+   "Why This Work Matters in the Current Geopolitical Moment",
+   "Cyrus, the Persian Word for Sun, and the Trump Billboards",
+   "Moses Called Mises in the Orphic Hymns: The Bacchus Connection",
+   "The Egg of Typhon: The Ark as the Vessel of Rebirth",
+   "The Hebrew Moshe Argument and the Earliest Inscription Problem",
+   "The Fox News Moses Rock and the Carbon Dating Problem",
+   "Bacchus Raised in Nysa: The Place Where the Nile Rises",
+   "Noah, Nus and Mind: The Linguistic Layers Beneath the Names",
+   "Cadmus and the Fake Fable Used to Date the Alphabet",
+   "Moses and Bacchus Both Described as Divinely Beautiful",
+   "Thaumasion: The Wonder-Worker as Title Across Cultures",
+   "Christianity as Hydrolatry: The Trinity as Fire, Water and Air",
+   "The Fish, the Anchor and the Boat: The Maritime Origins of Christ",
+   "The Etruscan Worship of Sacred Fountains",
+   "Closing Thoughts on Solar Allegory and the Beauty of the System"
+  ]
+ },
+ {
+  "slug": "matt-landman-unmasking-truth",
+  "rid": "reco9HAzFPm1xCq8f",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "A Spiritual Lens on 2020 Chaos",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 500,
+    "time": "8:20",
+    "title": "Matt Landman Returns to the Show",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 949,
+    "time": "15:49",
+    "title": "Matt's Fight Against Sun Dimming",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1149,
+    "time": "19:09",
+    "title": "How Silver Blocks Radio Waves",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1488,
+    "time": "24:48",
+    "title": "Why Matt Swears by Grounding",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2088,
+    "time": "34:48",
+    "title": "Turning to the Mask Question",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2347,
+    "time": "39:07",
+    "title": "Tennis Court Rules Read Aloud",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2530,
+    "time": "42:10",
+    "title": "Matt's Stand on Showing His Face",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2986,
+    "time": "49:46",
+    "title": "Mouth Breathing and Breath Quality",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3097,
+    "time": "51:37",
+    "title": "Why Chance Calls the Slogan a Hex",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3523,
+    "time": "58:43",
+    "title": "Controlled Opposition in Modern Activism",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 8896,
+    "time": "2:28:16",
+    "title": "Chance's Closing Thoughts and Recap",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [],
+  "oldTitles": [
+   "A Spiritual Lens on 2020 Chaos",
+   "Matt Landman Returns to the Show",
+   "Matt's Fight Against Sun Dimming",
+   "How Silver Blocks Radio Waves",
+   "Why Matt Swears by Grounding",
+   "Turning to the Mask Question",
+   "Tennis Court Rules Read Aloud",
+   "Matt's Stand on Showing His Face",
+   "Matt's Case Against Cloth Masks",
+   "Mouth Breathing and Breath Quality",
+   "Why Chance Calls the Slogan a Hex",
+   "Controlled Opposition in Modern Activism",
+   "Chance's Closing Thoughts and Recap"
+  ]
+ },
+ {
+  "slug": "crrow777-tragedy-of-lazarus",
+  "rid": "recpBsfPCTRjV2F1U",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "brandy-gillmore",
+  "rid": "recsv2h5r2IfzHY3B",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Coming Up In this Episode",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 84,
+    "time": "1:24",
+    "title": "The Everyday Miracle of Self-Healing",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 489,
+    "time": "8:09",
+    "title": "Multiple Personality Disorder and the Clue That Cracked the Code",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 595,
+    "time": "9:55",
+    "title": "Biophotons and the Idea of a Light-Based Internet in the Body",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 906,
+    "time": "15:06",
+    "title": "Qi, Reiki, and Energy Healing by Hand",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1033,
+    "time": "17:13",
+    "title": "The Medical Study Devastation: We Don’t Expect You’ll Get Better",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1171,
+    "time": "19:31",
+    "title": "But What About the Placebo? The Question That Restarted the Search",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1296,
+    "time": "21:36",
+    "title": "Healing vs Being Healed: Conscious Belief Is Not Enough",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1423,
+    "time": "23:43",
+    "title": "The Ingredients and Survivor’s Guilt: Brandy’s 9/11 Pattern",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1691,
+    "time": "28:11",
+    "title": "The Anatomy of the Human Biofield: Where the Body Holds the Story",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2077,
+    "time": "34:37",
+    "title": "Five Minutes to Pain-Free: The Tuning Fork Story",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2418,
+    "time": "40:18",
+    "title": "Repeating Patterns and the Owie: Can We Attract Illness?",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Two Accidents and Trying Everything: Nerve Ablations, Infusions and Injections",
+   "When People Insist It Can’t Be Trauma",
+   "The Gift Method and Patterns That Repeat",
+   "The Check Engine Light and What Wholeness Means",
+   "Chance’s Shoulder Injury and What Came After",
+   "Why Brandy Says the Injury Was Not the Gift",
+   "Closing Thanks and Where to Find Brandy"
+  ],
+  "oldTitles": [
+   "Coming Up In this Episode",
+   "The Everyday Miracle of Self-Healing",
+   "The Accident and Trying Everything: Nerve Ablations to Parasite Cleanses",
+   "Multiple Personality Disorder and the Clue That Cracked the Code",
+   "Biophotons and the Idea of a Light-Based Internet in the Body",
+   "Qi, Reiki, and Energy Healing by Hand",
+   "The Medical Study Devastation: We Don’t Expect You’ll Get Better",
+   "But What About the Placebo? The Question That Restarted the Search",
+   "Healing vs Being Healed: Conscious Belief Is Not Enough",
+   "The Ingredients and Survivor’s Guilt: Brandy’s 9/11 Pattern",
+   "The Anatomy of the Human Biofield: Where the Body Holds the Story",
+   "Five Minutes to Pain-Free: The Tuning Fork Story",
+   "Repeating Patterns and the Owie: Can We Attract Illness?"
+  ]
+ },
+ {
+  "slug": "mike-wann-syncromystic",
+  "rid": "recvCQpZj1K7wjKjJ",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 132,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Throwing I Ching Coins Before We Start",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 389,
+    "time": "6:29",
+    "title": "Why Synchromysticism Is More Than A Buzzword",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 697,
+    "time": "11:37",
+    "title": "Mysticism And Synchronicity As A Compass",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1078,
+    "time": "17:58",
+    "title": "Reality As A Self Fulfilling Prophecy",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1382,
+    "time": "23:02",
+    "title": "Two Greek Words For Time",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1635,
+    "time": "27:15",
+    "title": "An Invitation From The Freemasons",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1912,
+    "time": "31:52",
+    "title": "The Day After Everything Fell Apart",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2190,
+    "time": "36:30",
+    "title": "Carrying River Water Across The Country",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2622,
+    "time": "43:42",
+    "title": "Christopher Nolan Films Keep Finding Him",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3119,
+    "time": "51:59",
+    "title": "Forrest Gump Lookout Point In Monument Valley",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3465,
+    "time": "57:45",
+    "title": "I Am Become Time, Destroyer Of Worlds",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Abaris: The Shaman Who Flew On An Arrow"
+  ],
+  "oldTitles": [
+   "Throwing I Ching Coins Before We Start",
+   "Why Synchromysticism Is More Than A Buzzword",
+   "Mysticism And Synchronicity As A Compass",
+   "Reality As A Self Fulfilling Prophecy",
+   "Two Greek Words For Time",
+   "An Invitation From The Freemasons",
+   "The Day After Everything Fell Apart",
+   "Carrying River Water Across The Country",
+   "Christopher Nolan Films Keep Finding Him",
+   "Forrest Gump Lookout Point In Monument Valley",
+   "I Am Become Time, Destroyer Of Worlds",
+   "The Arrow Circulator And A Mythic Journey"
+  ]
+ },
+ {
+  "slug": "inner-whirled-4",
+  "rid": "recvt14G6Ad53RX5F",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 0,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "The tip of the forgery iceberg",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 122,
+    "time": "2:02",
+    "title": "Why the Renaissance faked so much",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 185,
+    "time": "3:05",
+    "title": "Did the Roman Empire even exist",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 348,
+    "time": "5:48",
+    "title": "How old alphabets expose fake inscriptions",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 442,
+    "time": "7:22",
+    "title": "What forgery does to your trust",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 606,
+    "time": "10:06",
+    "title": "Augustus and the one world tax",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 678,
+    "time": "11:18",
+    "title": "Seeding ideas through invented history",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 733,
+    "time": "12:13",
+    "title": "The face you deserve in old age",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 808,
+    "time": "13:28",
+    "title": "The creepy people running Hollywood",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 968,
+    "time": "16:08",
+    "title": "History propped up like show business",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1037,
+    "time": "17:17",
+    "title": "The Renaissance invented classical culture",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Introducing Tacitus and where to hear more"
+  ],
+  "oldTitles": [
+   "The tip of the forgery iceberg",
+   "Why the Renaissance faked so much",
+   "Did the Roman Empire even exist",
+   "How old alphabets expose fake inscriptions",
+   "What forgery does to your trust",
+   "Augustus and the one world tax",
+   "Seeding ideas through invented history",
+   "The face you deserve in old age",
+   "The creepy people running Hollywood",
+   "History propped up like show business",
+   "The Renaissance invented classical culture",
+   "Tacitus the most famous alleged Roman historian",
+   "Where the Tacitus manuscripts came from",
+   "The lost industry of preserving old texts",
+   "Hochart names Poggio as the pseudo Tacitus",
+   "Found in an abbey then simply vanished",
+   "The same flaw runs through every industry",
+   "America is the new Rome as programming",
+   "No early copies of the Twelve Caesars",
+   "Astrophysics built on models upon models"
+  ]
+ },
+ {
+  "slug": "nuke-hoax",
+  "rid": "recxHlaEozfu8ngER",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": -65,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Welcome & Meeting Tamara Sheville and Brandon Thomas",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 592,
+    "time": "9:52",
+    "title": "Nukes as Deterrent vs Nukes as Excuse for War",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 712,
+    "time": "11:52",
+    "title": "The Inside View From a Chemical-Biological Response Team",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1184,
+    "time": "19:44",
+    "title": "Belief as Acceptance Without Evidence",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1455,
+    "time": "24:15",
+    "title": "The Nuclear Football as Hollywood MacGuffin",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1560,
+    "time": "26:00",
+    "title": "Why the Priest Class Needed Government to Replace God",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1699,
+    "time": "28:19",
+    "title": "Hiroshima Worked the First Time, Untested",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2258,
+    "time": "37:38",
+    "title": "Galen Winsor Swimming in Nuclear Cooling Pools",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2517,
+    "time": "41:57",
+    "title": "Alexander de Seversky's Three-Day Survey of Hiroshima",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2637,
+    "time": "43:57",
+    "title": "Mustard Gas Symptoms vs Radiation Symptoms",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2988,
+    "time": "49:48",
+    "title": "The Demon Core Accidents at Los Alamos",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3393,
+    "time": "56:33",
+    "title": "The Microwave Analogy: Does Radiation Linger?",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 4213,
+    "time": "1:10:13",
+    "title": "Critical Thinking Beyond the Camp Labels",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Brandon Introduces Tamara and Their Mysterious Universe Episode",
+   "Tamara's Background in Hazmat and Terrorism Response",
+   "Subcritical vs Supercritical: Three Mile Island, Chernobyl, Fukushima"
+  ],
+  "oldTitles": [
+   "Welcome & Meeting Tamara Sheville and Brandon Thomas",
+   "The Synchronicity of How This Episode Came Together",
+   "Why Tamara Wrote the Book in Rhyming Verse",
+   "Nukes as Deterrent vs Nukes as Excuse for War",
+   "The Inside View From a Chemical-Biological Response Team",
+   "Belief as Acceptance Without Evidence",
+   "The Nuclear Football as Hollywood MacGuffin",
+   "Why the Priest Class Needed Government to Replace God",
+   "Hiroshima Worked the First Time, Untested",
+   "Galen Winsor Swimming in Nuclear Cooling Pools",
+   "Alexander de Seversky's Three-Day Survey of Hiroshima",
+   "Mustard Gas Symptoms vs Radiation Symptoms",
+   "The Demon Core Accidents at Los Alamos",
+   "Subcritical, Critical and Supercritical Explained",
+   "The Three Mile Island, Chernobyl and Fukushima Reality Check",
+   "The Microwave Analogy: Does Radiation Linger?",
+   "Critical Thinking Beyond the Camp Labels"
+  ]
+ },
+ {
+  "slug": "paranoid-american-nlp",
+  "rid": "recxlECqmu2uJE4am",
+  "flags": [
+   "no anchors to calibrate; used audio offset"
+  ],
+  "phrasePairs": 0,
+  "clock": 124,
+  "anchorMedianErr": null,
+  "new": [
+   {
+    "seek": 0,
+    "time": "0:00",
+    "title": "Welcome to the NLP rabbit hole",
+    "src": "kept",
+    "n": 99
+   },
+   {
+    "seek": 390,
+    "time": "6:30",
+    "title": "How people see, hear, and feel",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 630,
+    "time": "10:30",
+    "title": "The occult roots of NLP",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 896,
+    "time": "14:56",
+    "title": "Confidence, crowds, and the con man",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1079,
+    "time": "17:59",
+    "title": "How anchoring hijacks your senses",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 1615,
+    "time": "26:55",
+    "title": "Stories buried inside stories",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2186,
+    "time": "36:26",
+    "title": "MKUltra, mesmerism, and hypnosis",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 2798,
+    "time": "46:38",
+    "title": "Reframing traffic as a family reunion",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3100,
+    "time": "51:40",
+    "title": "Flooding the mind to slip past defenses",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3404,
+    "time": "56:44",
+    "title": "Build a memory palace at your door",
+    "src": "kept",
+    "n": 0
+   },
+   {
+    "seek": 3850,
+    "time": "1:04:10",
+    "title": "The Clockwork Orange conditioning",
+    "src": "kept",
+    "n": 0
+   }
+  ],
+  "dropped": [
+   "Could anchoring close up your sinuses?"
+  ],
+  "oldTitles": [
+   "Welcome to the NLP rabbit hole",
+   "How people see, hear, and feel",
+   "The occult roots of NLP",
+   "Confidence, crowds, and the con man",
+   "How anchoring hijacks your senses",
+   "Stories buried inside stories",
+   "Why your sinuses close up",
+   "MKUltra, mesmerism, and hypnosis",
+   "Reframing traffic as a family reunion",
+   "Flooding the mind to slip past defenses",
+   "Build a memory palace at your door",
+   "The Clockwork Orange conditioning"
+  ]
+ },
+ {
+  "slug": "michelle-gibson-world-biofield",
+  "rid": "recz5uB6vltJoE48u",
+  "flags": [
+   "error: missing transcript"
+  ]
+ },
+ {
+  "slug": "doctor-craig-koniver",
+  "rid": "reczZWsvUhG7PukeQ",
+  "flags": [
+   "error: missing transcript"
+  ]
+ }
+]
