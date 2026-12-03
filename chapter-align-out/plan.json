@@ -5,6 +5,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:28.370 --> 00:01:32.150",
+   "Welcome to The One Within, all to another episode of Interverse Podcas",
+   "2",
+   "00:01:32.430 --> 00:01:38.270"
+  ],
+  "phead": [
+   "(00:14.660) Welcome to the Inniverse. Fear is an illusion. The Inniver",
+   "(01:52.520) Is human civilization progressing in a uniform pattern, bu",
+   "(02:37.860) And online conversations around these things often tend to",
+   "(03:08.180) In the last year, John McHugh has joined the Inniverse Pod",
+   "(03:49.820) As always, John comes thoroughly prepared, and I'm excited",
+   "(04:08.140) But you've been warned. I'm sure it'll be good to listen t"
+  ],
+  "files": [
+   "2023-10-31 - John McHugh - Maps of Human Consciousness - Southwest American Rock Art Through the Ages.txt",
+   "2023-10-31 - John McHugh - Maps of Human Consciousness - Southwest American Rock Art Through the Ages (PLUS).txt"
+  ],
+  "words": [
+   0,
+   20855
+  ],
   "phrasePairs": 0,
   "clock": 0,
   "anchorMedianErr": null,
@@ -112,6 +136,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "0:00 A few days after my last video on asylums, this came out.",
+   "0:04 We are told that this Hudson River State Hospital was constructed",
+   "0:13 find that the built in 3 years thing was not true. The Tartaria O",
+   "0:23 This was presented to me as having the [music] good research on t",
+   "0:32 to quarantine, confine, and deal with all the people who weren't ",
+   "0:37 Potentially also used as, dare I say, extermination centers. [mus"
+  ],
+  "phead": [
+   "(00:00.264) A few days after my last video on asylums, this came out.",
+   "(00:04.104) We are told that this Hudson River State Hospital was cons",
+   "(00:11.760) And it took all of three seconds to find that the built-in",
+   "(00:23.280) This was presented to me as having the good research on th",
+   "(00:28.080) Once the new powers had taken over after the reset, they u",
+   "(00:41.640) He dares to say it. Very big claim. Very serious claim."
+  ],
+  "files": [
+   "2026-07-29 - They Lied About Tartaria - Insane Asylums and the 1800s Reset Evidence Explained.txt",
+   "2026-07-29 - They Lied About Tartaria - Insane Asylums and the 1800s Reset Evidence Explained (PLUS).txt"
+  ],
+  "words": [
+   0,
+   33222
+  ],
   "phrasePairs": 0,
   "clock": 0,
   "anchorMedianErr": null,
@@ -218,6 +266,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "0:00 They trying to connect your ass to the internet. They want to cal",
+   "0:07 point [music] cuz everybody ass is connected. I think it's becaus",
+   "0:15 and turn everybody into a transhumanized robot. This is Chris Cru",
+   "0:23 are literally trying to put the internet [music] inside you and f",
+   "0:33 How many for you all to understand?",
+   "0:34 [music] Okay, this is not a theory at this point. We're talking a"
+  ],
+  "phead": [
+   "(00:00.060) They're trying to connect your a*s to the internet.",
+   "(00:02.790) They want to call it the internet of bodies.",
+   "(00:05.240) They might as well call it the internet of booties at this",
+   "(00:17.810) This is Chris Crutchfield, and the concept he's mapping ou",
+   "(00:29.380) Once you see what's turning this technological wheel, you ",
+   "(00:33.420) I'm going to need for you all to understand, okay?"
+  ],
+  "files": [
+   "2026-07-01 - The Internet of Bodies Wants To Hijack Your Biofield - Chris Crutchfield, Biopsy of a Psyop, 67.txt",
+   "2026-07-01 - The Internet of Bodies Wants To Hijack Your Biofield - Chris Crutchfield, Biopsy of a Psyop, 67 (PLUS).txt"
+  ],
+  "words": [
+   0,
+   25876
+  ],
   "phrasePairs": 0,
   "clock": 0,
   "anchorMedianErr": null,
@@ -321,6 +393,30 @@
   "rid": "rec3r6uOddNV5cFXI",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "0:09 Welcome to the One Within All to the Interverse podcast. I'm your",
+   "0:18 with the return of a guest who first joined the show back in Sept",
+   "0:27 Puzzle. In that episode, which I highly recommend you check out i",
+   "0:34 Plato's story of Atlantis. how the original tale is drastically m",
+   "0:41 how Plato embeds philosophy into his myth through esoteric writin",
+   "0:48 the same name, The Atlantis Puzzle, where he expands on the resea"
+  ],
+  "phead": [
+   "(00:01.500) Plato would look at our modern experiment with this form o",
+   "(00:18.980) But you are also not immune to these two fundamental force",
+   "(00:34.520) Atlantis, what is it?",
+   "(00:40.100) A tale from Plato's pages. A rumor, a riddle.",
+   "(00:51.080) A puzzle of the ages.",
+   "(00:56.860) Seeking a sunken city. Based in misconception. Wisdom lost"
+  ],
+  "files": [
+   "2026-02-02 - Plato's Republic Was Atlantis's Enemy - Jack Kelley on The Atlantis Puzzle Book.txt",
+   "2026-02-02 - Plato's Republic Was Atlantis's Enemy - Jack Kelley on The Atlantis Puzzle Book (PLUS).txt"
+  ],
+  "words": [
+   0,
+   20757
   ],
   "phrasePairs": 0,
   "clock": -214,
@@ -463,21 +559,21 @@
   "slug": "isabel-friend-water-is-life",
   "rid": "rec4BWXAW4JicwVSp",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free False, plus False"
   ]
  },
  {
   "slug": "michelle-gibson-philanthropists-odd-fellows-sanitary-fairs",
   "rid": "rec4ErRAYw8NWRr3p",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free False, plus False"
   ]
  },
  {
   "slug": "michael-alberta",
   "rid": "rec4KuVOE7Uj3Y9Gm",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
@@ -486,6 +582,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset",
    "seeks out of order"
+  ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:00:04.260 --> 00:02:47.340",
+   "In action again with Dylan Socoscio here on the inner world podcast ep",
+   "2",
+   "00:02:47.340 --> 00:02:53.880"
+  ],
+  "phead": [
+   "(00:02.660) Back in action again with Dylan Saccoccio here on the \"Inn",
+   "(00:19.360) And that material is so valuable, and he's been swept into",
+   "(00:40.760) And I think this is really timely because, I'll be honest,",
+   "(01:26.740) And why I say provable is because it's a very specific set",
+   "(02:16.570) And, ugh, it's no different than the Gnostic pop culture s",
+   "(03:04.700) It's convincing people that they are intrinsically broken,"
+  ],
+  "files": [
+   "2024-07-11 - The Devil In the Details, Rev. Robert Taylor's AstroTheological Lectures - Inner Whirled 6 (Preview).txt",
+   "2024-07-11 - The Devil In the Details - Inner Whirled 6 (PLUS).txt"
+  ],
+  "words": [
+   0,
+   23081
   ],
   "phrasePairs": 0,
   "clock": 0,
@@ -607,14 +727,14 @@
   "slug": "inner-whirled-7",
   "rid": "rec5y74Wp1yjL711F",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "mark-gober-cosmos",
   "rid": "rec7z2gk7jGKVciY4",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
@@ -622,6 +742,30 @@
   "rid": "recADGL4zchOUj28k",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "0:00 In the 1800s, dozens of Gothic castles appeared all around the co",
+   "0:09 But could they be remnants of an older civilization? I actually d",
+   "0:16 be awesome. These weren't [music] asylums for crazy people. They ",
+   "0:24 there any evidence at all to support those theories? My grandmoth",
+   "0:33 like electric shock. But look at the building. Something doesn't ",
+   "0:42 knows? I'm just saying without any evidence, why speculate?"
+  ],
+  "phead": [
+   "(00:00.620) In the 1800s, dozens of Gothic castles appeared all around",
+   "(00:11.860) I actually do want to believe there's a historical cover-u",
+   "(00:19.300) They were where they put everybody who remembered the old ",
+   "(00:31.260) She was subjected to these therapies like electric shock.",
+   "(00:34.740) But look at the building. Something doesn't add up.",
+   "(00:37.760) And once you start digging, the story only unravels furthe"
+  ],
+  "files": [
+   "2026-07-15 - Tartaria and 1800s Insane Asylums - Debunking the Conspiracy Claims with Historical Records.txt",
+   "2026-07-15 - Tartaria and 1800s Insane Asylums - Debunking the Conspiracy Claims with Historical Records (PLUS).txt"
+  ],
+  "words": [
+   0,
+   37182
   ],
   "phrasePairs": 0,
   "clock": 0,
@@ -724,6 +868,25 @@
   "rid": "recBCkEu2fSkMmIUO",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "0:04 The way I was using it the first several months, it noticeably ma"
+  ],
+  "phead": [
+   "(00:04.149) The way I was using it the first several months, it notice",
+   "(00:08.200) It impaired my cognitive ability.",
+   "(00:10.460) I'm using AI in a really powerful way to make Terrain TV a",
+   "(00:17.490) It's a mirror of reality. They're calling it AI psychosis.",
+   "(00:20.890) I've heard these crazy stories of you're the chosen one, e",
+   "(00:39.170) It's the ultimate victimhood. AI is really putting the las"
+  ],
+  "files": [
+   "2026-05-27 - The AI Mirror - Decoding the Black Magic of Artificial Intelligence - Mike Winner (TerrainTV).txt",
+   "2026-05-27 - The AI Mirror - Decoding the Black Magic of Artificial Intelligence - Mike Winner (TerrainTV) (PLUS).txt"
+  ],
+  "words": [
+   0,
+   20470
   ],
   "phrasePairs": 0,
   "clock": 0,
@@ -861,21 +1024,21 @@
   "slug": "marizelle-arce-terrain-doctor",
   "rid": "recBvHPnz6QmCE5oE",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "eileen-mckusick-self-talk-electric-health",
   "rid": "recD0CVH0at5en0Hm",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free False, plus False"
   ]
  },
  {
   "slug": "dylan-saccoccio-godsacre",
   "rid": "recDYN6MIaLbB81Lh",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free False, plus False"
   ]
  },
  {
@@ -883,6 +1046,30 @@
   "rid": "recI4hPEtHs059yOM",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "0:00 October 8th, 1871. Chicago burns for two days. And when the smoke",
+   "0:08 ruins of the Great Chicago Fire really do look like bombed cities",
+   "0:15 biggest arguments for the Tartaria reset theory that Chicago didn",
+   "0:23 specifically says, \"We know you can't burn down stone and brick b",
+   "0:31 The historical record shows the exact opposite. A wooden city wit",
+   "0:40 of drought, and the lumber capital of the country. [music] Got mi"
+  ],
+  "phead": [
+   "(00:00.160) October 8th, 1871, Chicago burns for two days, and when th",
+   "(00:19.120) That Chicago didn't simply burn, it was deliberately erase",
+   "(00:23.060) He specifically says, \"We know you can't burn down stone a",
+   "(00:38.660) A wooden city, months of drought, and the lumber capital o",
+   "(00:51.890) And on the night Chicago most needed a fire department, ev",
+   "(01:03.040) By the time enough engines reached the actual fire in forc"
+  ],
+  "files": [
+   "2026-08-26 - Was Chicago Firebombed Tartaria & the Great Fire Conspiracy.txt",
+   "Was Chicago Firebombed Tartaria & the Great Fire Conspiracy (PLUS).txt"
+  ],
+  "words": [
+   0,
+   25447
   ],
   "phrasePairs": 0,
   "clock": 0,
@@ -982,14 +1169,14 @@
   "slug": "jack-kelley-atlantis",
   "rid": "recJSnhePOuyNi67p",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "steve-falconer-scamtarctica",
   "rid": "recKPZCi0J70je5Wk",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
@@ -997,6 +1184,30 @@
   "rid": "recKuf8HdOlCYJXEr",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:26.380 --> 00:01:28.960",
+   "Welcome to the one within all to another episode",
+   "2",
+   "00:01:28.960 --> 00:01:30.400"
+  ],
+  "phead": [
+   "(02:21.100) Welcome to the Inniverse. Fear is an illusion. The Inniver",
+   "(03:57.020) Following the recent interview I did with Dr. Thomas Zeinz",
+   "(04:25.480) As her Yelp reviewers will confirm, Terri is like a big si",
+   "(04:54.940) And we'll be exploring the many tools in her magical kit, ",
+   "(05:14.240) And now it is time we get into it, so please join me in we",
+   "(05:39.820) Well, thank you. Well, it's my job. I got to wind up the g"
+  ],
+  "files": [
+   "2023-07-17 - Teri Hunter - Meet Your Team of Spirit Guides - Tapping In To Psychic Intuition, Reiki, & Astrology.txt",
+   "2023-07-17 - Teri Hunter - Meet Your Team of Spirit Guides - Tapping In To Psychic Intuition, Reiki, & Astrology (PLUS).txt"
+  ],
+  "words": [
+   0,
+   21895
   ],
   "phrasePairs": 0,
   "clock": 133,
@@ -1104,6 +1315,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:28.430 --> 00:01:31.310",
+   "Welcome to the one within all to another episode of Innerverse.",
+   "2",
+   "00:01:31.530 --> 00:01:36.030"
+  ],
+  "phead": [
+   "(00:14.515) Welcome To the",
+   "(01:23.135) The Universe podcast. Welcome to the one within all to ano",
+   "(02:04.655) Joking aside, though, there's a significant problem with t",
+   "(02:29.675) And that's why we have viruses. So get in line for your ne",
+   "(02:52.575) And if that's the case, what's it all mean? The big What i",
+   "(03:19.895) These are the threads that today's guest has been pulling "
+  ],
+  "files": [
+   "2024-10-14 - Mike Wilkerson - Stellium7's Investigations - Petra-Genesis, Fractal Fossils and Titanology 101.txt",
+   "2024-10-14 - Mike Wilkerson - Stellium7's Investigations - Petra-Genesis, Fractal Fossils and Titanology 101 (PLUS).txt"
+  ],
+  "words": [
+   0,
+   25623
+  ],
   "phrasePairs": 0,
   "clock": 0,
   "anchorMedianErr": null,
@@ -1209,6 +1444,30 @@
   "rid": "recOXfkcvUKMhavUD",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "1\t0:08 Intuitive senesthesia is actually our natural state. Wow. The b",
+   "2\t0:18 know, it goes so much deeper, far beyond that. [music] For thos",
+   "3\t0:25 It's not just like some people are more clairvoyant. Sure, some",
+   "4\t0:34 actually are available to all human beings. All of these intuit",
+   "5\t0:41 It's the same sense that you're cultivating in the kids to disc",
+   "6\t0:46 This is the first space blind skill that we're cultivating with"
+  ],
+  "phead": [
+   "(00:00.080) Intuitive synesthesia is actually our natural state. Wow, ",
+   "(00:09.080) It goes so much deeper, far beyond that.",
+   "(00:12.560) For those people that do look at me or you and think, \"How",
+   "(00:17.020) To do the whole must be nice thing.",
+   "(00:18.940) It's not just like some people are more clairvoyant. Sure.",
+   "(00:22.260) Some are more clairaudient. All of these abilities actuall"
+  ],
+  "files": [
+   "2026-04-17 - Your 6th Sense Is Your 1st Sense - Psychic Children & Blindsight - Edith Ubuntu Chan.txt",
+   "2026-04-17 - Your 6th Sense Is Your 1st Sense - Edith Ubuntu Chan on the New Luminous Human and Psychic Children (PLUS).txt"
+  ],
+  "words": [
+   0,
+   20457
   ],
   "phrasePairs": 0,
   "clock": 0,
@@ -1358,6 +1617,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:00:01.360 --> 00:01:33.820",
+   "Another episode of Interver, we are rocking it with a returning guest,",
+   "2",
+   "00:01:34.480 --> 00:01:41.780"
+  ],
+  "phead": [
+   "(02:19.430) The Podcast.",
+   "(03:32.670) Welcome to the one within all two, another episode of Inve",
+   "(03:52.380) And I was very excited to just reha, not rehash, but like ",
+   "(04:16.940) And it goes on and it is very extensive and it's quite a t",
+   "(04:41.660) And maybe helping us see a path to a more proper utilizati",
+   "(05:04.380) Go back to our archives in the Universe podcast to see fou"
+  ],
+  "files": [
+   "2023-06-12 - Clint Richardson - Secret Royal Bloodlines & Legal Facts of the Private vs. Patriot Myth Pirates.txt",
+   "2023-06-12 - Clint Richardson - Secret Royal Bloodlines & Legal Facts of the Private vs. Patriot Myth Pirates (PLUS).txt"
+  ],
+  "words": [
+   0,
+   33180
+  ],
   "phrasePairs": 0,
   "clock": 126,
   "anchorMedianErr": null,
@@ -1463,14 +1746,14 @@
   "slug": "james-frosch-family-fungi-2025",
   "rid": "recSmlOhFAuKpnDPG",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "dylan-saccoccio-spirit-whirled",
   "rid": "recW0Ta0gpzFTnco6",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
@@ -1478,6 +1761,30 @@
   "rid": "recWCnAtsFf1JHFsT",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:25.700 --> 00:01:29.940",
+   "Welcome to the One Within All to another episode of the Interverse Pod",
+   "2",
+   "00:01:30.260 --> 00:01:31.900"
+  ],
+  "phead": [
+   "(02:19.930) The The Universe Podcast. Welcome to the one within all to",
+   "(03:48.900) So what I think is a good pairing with this conversation, ",
+   "(04:40.780) But with all the stuff we talk about spiritually speaking,",
+   "(05:04.220) And when we look at the origins of Kabbalah in particular,",
+   "(05:37.980) And so we must ask ourselves the question, is the emergenc",
+   "(05:58.820) And so there could be some sort of shifting of the system "
+  ],
+  "files": [
+   "2023-05-29 - Mario Garza - Symbolic Studies & Kabbalah - The Tree of Life, The Sefirot, and Qliphothic Roots.txt",
+   "2023-05-29 - Mario Garza - Symbolic Studies & Kabbalah - The Tree of Life, The Sefirot, and Qliphothic Roots (PLUS).txt"
+  ],
+  "words": [
+   0,
+   31513
   ],
   "phrasePairs": 0,
   "clock": 129,
@@ -1585,14 +1892,14 @@
   "slug": "inner-whirled-12",
   "rid": "recXFfidOU69gOkbq",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "howdie-mickoski-holographic-khonsu",
   "rid": "recXcdOjqup9WiY4w",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
@@ -1600,6 +1907,30 @@
   "rid": "recZFHTVBp9ydYhLd",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:27.640 --> 00:01:32.320",
+   "Welcome to the One Within All to another live episode of Interverse Po",
+   "2",
+   "00:01:32.660 --> 00:01:39.120"
+  ],
+  "phead": [
+   "(02:21.760) Welcome to the Inniverse. Death is an illusion. The Innive",
+   "(04:18.640) Using this knowledge, one can theoretically get ahead of t",
+   "(04:49.300) Although it's my hope that most of us in the Inniverse fam",
+   "(05:20.120) And that's where our guest for tonight comes into the pict",
+   "(05:46.260) I'm excited to discuss all this and more, and so it's high",
+   "(06:16.024) Thank you so much, Chance, for the wonderful introduction."
+  ],
+  "files": [
+   "2023-08-21 - Dominique Cordivari - Medical EpiAstrology - Cell Salts, Crystals, & Enhancing Astral Patterns.txt",
+   "2023-08-21 - Dominique Cordivari - Medical EpiAstrology - Cell Salts, Crystals, & Enhancing Astral Patterns (PLUS).txt"
+  ],
+  "words": [
+   0,
+   21192
   ],
   "phrasePairs": 0,
   "clock": 132,
@@ -1707,6 +2038,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "0:00 There's one [music] obvious question about the Tartaria oldw worl",
+   "0:09 if settlers moved into empty cities, then somebody's great great ",
+   "0:16 Surely somebody would have passed down their story or written it ",
+   "0:20 So where are these accounts? A YouTuber named Logan at a channel ",
+   "0:29 A viewer named Jack left him a comment with this story. His ances",
+   "0:40 Granite Buildings, a capital in the middle, 75 people walking int"
+  ],
+  "phead": [
+   "(00:00.160) There's one obvious question about the Tartaria old world ",
+   "(00:16.240) Surely, somebody would've passed down their story or writt",
+   "(00:20.310) So where are these accounts? A YouTuber named Logan at a c",
+   "(00:29.440) A viewer named Jack left him a comment with this story.",
+   "(00:32.880) His ancestor, a high-ranking Mason out of New York, was se",
+   "(00:40.320) Granite buildings, a capitol in the middle, 75 people walk"
+  ],
+  "files": [
+   "2026-08-19 - This Guy Claimed He Found a Tartaria Witness. Is it Real.txt",
+   "2026-08-19 - This Guy Claimed He Found a Tartaria Witness. Is it Real (PLUS).txt"
+  ],
+  "words": [
+   0,
+   24809
+  ],
   "phrasePairs": 0,
   "clock": 0,
   "anchorMedianErr": null,
@@ -1807,6 +2162,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:27.160 --> 00:01:31.100",
+   "Welcome to the One Within All to another episode of the Interverse Pod",
+   "2",
+   "00:01:31.220 --> 00:01:32.320"
+  ],
+  "phead": [
+   "(01:23.050) The Podcast. Welcome to the one within all to another epis",
+   "(01:37.890) And we have an awesome guest lined up for that particular,",
+   "(01:54.770) And then so a second hour got deep into OC cult history an",
+   "(02:09.690) And he is a, currently a homesteader in Poland, but origin",
+   "(02:45.540) Yeah, I'm doing a great chance and thank you for that real",
+   "(02:58.110) I got into it after I found you and, uh, I think you're do"
+  ],
+  "files": [
+   "2023-05-22 - Parallel Mike - Preparing Parallel Systems - Alchenomics, Precious Metals, & Wealth Mindsets.txt",
+   "2023-05-22 - Parallel Mike - Preparing Parallel Systems - Alchenomics, Precious Metals, & Wealth Mindsets (PLUS).txt"
+  ],
+  "words": [
+   0,
+   27524
+  ],
   "phrasePairs": 0,
   "clock": 0,
   "anchorMedianErr": null,
@@ -1904,28 +2283,28 @@
   "slug": "robert-fludd-marty-leeds-steven-young",
   "rid": "recc1ycS15MFjiQoS",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "inner-whirled-14",
   "rid": "recdU0UBWkrTvuznR",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "matthew-wood-shamanic-herbal",
   "rid": "recdhBNDRP3ealuzH",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
   "slug": "jacob-diaz-undercover-virologist",
   "rid": "reciVOApsOTSR7Qhf",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
@@ -1933,6 +2312,30 @@
   "rid": "reckjuwzbxjXXOvQA",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "1\t0:08 What's up everybody? Welcome back to Inner World. Stoked to be ",
+   "2\t0:16 monthly shows if we can swing it uh all around. Like the conten",
+   "3\t0:22 is still there and we have tons of stuff left on the table and ",
+   "4\t0:29 last two episodes. particularly excited to finally deploy some ",
+   "5\t0:36 comparative mythology around uh Bakus and Moses and as well the",
+   "6\t0:43 hitting a rock with a stick and making water come out. Got a lo"
+  ],
+  "phead": [
+   "(00:56.560) What's up, everybody? Welcome back to \"Inner World.\" Stoke",
+   "(01:20.440) Particularly excited to finally deploy some of the compara",
+   "(01:37.220) Dylan, how you doing, man?",
+   "(01:39.400) I'm doing great. Excited to be here and looking forward to",
+   "(01:47.360) Yeah, they were. I think I have exactly the right amount t",
+   "(02:01.400) Hydolotry? Hydraulitry. That's too many Rs- Hydraulic ... "
+  ],
+  "files": [
+   "2026-03-13 - Was Moses Actually Bacchus - Decoding the Nile, the Ark and the Astro-Theology of Exodus - Inner Whirled 17.txt",
+   "2026-03-13 - Was Moses Actually Bacchus Decoding the Nile, the Ark and the Astro-Theology of Exodus (PLUS).txt"
+  ],
+  "words": [
+   0,
+   24715
   ],
   "phrasePairs": 0,
   "clock": -56,
@@ -2066,6 +2469,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:00:00.000 --> 00:00:01.920",
+   "What's up, Interverse Traversers?",
+   "2",
+   "00:00:02.720 --> 00:00:05.140"
+  ],
+  "phead": [
+   "(00:00.180) What's up, Interverse traversers? We've got an intro befor",
+   "(00:53.120) We have to keep in mind that just because we are questioni",
+   "(01:51.220) And this isn't to say that I think that if you've been out",
+   "(02:49.700) I don't believe that there should be a group that's an arm",
+   "(03:43.220) So in the plus extension of this episode, we talk a lot mo",
+   "(04:55.960) It's always been done, and what's really, in my opinion, t"
+  ],
+  "files": [
+   "2020-06-11 - Matt Landman - Unmasking The Truth and Breaking The Hex On Our Breath.txt",
+   "2020-06-11 - Matt Landman - Unmasking The Truth and Breaking The Hex On Our Breath (PLUS).txt"
+  ],
+  "words": [
+   0,
+   27181
+  ],
   "phrasePairs": 0,
   "clock": 0,
   "anchorMedianErr": null,
@@ -2176,7 +2603,7 @@
   "slug": "crrow777-tragedy-of-lazarus",
   "rid": "recpBsfPCTRjV2F1U",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  },
  {
@@ -2184,6 +2611,30 @@
   "rid": "recsv2h5r2IfzHY3B",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "0:12 [music] I was willing to do anything, but nothing was working. My",
+   "0:16 this. You can't be a part of the study.\" And I was just I was I w",
+   "0:24 If you told me that I could heal [music] with my mind, I initiall",
+   "0:32 disorder could have different illnesses and different personaliti",
+   "0:41 counterintuitive part was actually survivors guilt. That pattern ",
+   "0:51 He had had crippling back pain radiating down to his legs [music]"
+  ],
+  "phead": [
+   "(00:04.031) I was willing to do anything, but nothing was working.",
+   "(00:06.580) My doctors just kept saying, \"There's nothing more that we",
+   "(00:10.100) We don't expect that you're going to get better from this.",
+   "(00:12.700) You can't be a part of the study.\" And I was just devastat",
+   "(00:22.360) People with multiple personality disorder could have diffe",
+   "(00:28.200) This voice inside my head said, \"But what about the placeb"
+  ],
+  "files": [
+   "2026-06-10 - Doctors Said She'd Never Heal - Her Mind Proved Them Wrong - Brandy Gillmore.txt",
+   "2026-06-10 - Doctors Said She'd Never Heal. Her Mind Proved Them Wrong. - Brandy Gillmore (PLUS).txt"
+  ],
+  "words": [
+   0,
+   18996
   ],
   "phrasePairs": 0,
   "clock": 0,
@@ -2305,6 +2756,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:26.020 --> 00:01:27.060",
+   "What's up everybody?",
+   "2",
+   "00:01:27.720 --> 00:01:32.060"
+  ],
+  "phead": [
+   "(02:22.260) Welcome to the universe. Fear is an illusion.",
+   "(03:30.580) The Universe Podcast. What's up, everybody? We are live, a",
+   "(03:55.000) How's everyone doing out there? It's a beautiful Sunday ev",
+   "(04:20.520) Just came off of a massive road trip and a mini road trip.",
+   "(04:37.400) What Mike and I have talked a lot about the I Ching in the",
+   "(05:03.160) Here we go. So first we got a dash line and another dash. "
+  ],
+  "files": [
+   "2023-08-14 - Mike Wann - Syncromystic Storytelling - A Thirty-Three Night Cross Continental Adventure.txt",
+   "2023-08-14 - Mike Wann - Syncromystic Storytelling - A Thirty-Three Night Cross Continental Adventure (PLUS).txt"
+  ],
+  "words": [
+   0,
+   21168
+  ],
   "phrasePairs": 0,
   "clock": 132,
   "anchorMedianErr": null,
@@ -2410,6 +2885,30 @@
   "rid": "recvt14G6Ad53RX5F",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "0:51 everybody to Inner World episode 4. It's been a little while sinc",
+   "1:04 material here. We're going to be talking about potentially some o",
+   "1:16 that concept. He's done a great job particularly showing the forg",
+   "1:29 because I've actually got about three times more material on this",
+   "1:40 we go through. The examples that we'll be talking about are liter",
+   "1:52 both are pretty much true. So it's going to be a fun mind opening"
+  ],
+  "phead": [
+   "(00:51.400) Welcome everybody to Inner World, episode four. It's been ",
+   "(01:18.140) He's done a great job, particularly showing the forgeries ",
+   "(01:39.960) Keep that in mind as we go through. The examples that we'l",
+   "(02:02.680) It looks like the Renaissance was the time period where a ",
+   "(02:24.360) This is the rule. But because of the maybe closer proximit",
+   "(02:53.640) It's all pretty crazy. What I want people to come away fro"
+  ],
+  "files": [
+   "2024-04-25 - The Fallout of Historical Forgery - Preview of Inner Whirled Ep. 4 (Dylan Saccoccio & Chance Garton).txt",
+   "2024-04-25 - The Fallout of Historical Forgery - Inner Whirled Ep. 4 (PLUS).txt"
+  ],
+  "words": [
+   0,
+   16024
   ],
   "phrasePairs": 0,
   "clock": 0,
@@ -2524,6 +3023,30 @@
   "rid": "recxHlaEozfu8ngER",
   "flags": [
    "no anchors to calibrate; used audio offset"
+  ],
+  "fhead": [
+   "0:09 Welcome to the one within all to the universe podcast with a coup",
+   "0:17 named Tamara Chaveil. Many lies she dissects from a perspective t",
+   "0:26 out. [laughter] But we had to get a little poetic there cuz I've ",
+   "0:34 new friend here Tamara. And despite being some intensely complex ",
+   "0:42 sacrificing the academic rigor needed to find the devil in those ",
+   "0:51 who's had some expanded consciousness experiences myself, it is m"
+  ],
+  "phead": [
+   "(01:06.680) Welcome to the One Within All, to the Innerverse podcast, ",
+   "(01:14.080) She's an eloquent intellect named Tamara Shavil.",
+   "(01:17.780) Many lies she dissects from a perspective that's level.",
+   "(01:22.100) And eight lines into that, I'm tapping out.",
+   "(01:24.660) But we had to get a little poetic there because I've just ",
+   "(02:11.000) We've got Brandon Thomas in the house, the newly minted co"
+  ],
+  "files": [
+   "2026-03-21 - Are Nuclear Bombs Real - Tamara Sheville and Brandon Thomas Decode the Nuke Hoax.txt",
+   "2026-03-21 - Are Nuclear Bombs Real Tamara Sheville and Brandon Thomas Decode the Nuke Hoax (PLUS).txt"
+  ],
+  "words": [
+   0,
+   27141
   ],
   "phrasePairs": 0,
   "clock": -65,
@@ -2652,6 +3175,30 @@
   "flags": [
    "no anchors to calibrate; used audio offset"
   ],
+  "fhead": [
+   "WEBVTT",
+   "1",
+   "00:01:30.530 --> 00:01:34.110",
+   "Welcome to the one within all to another episode of Interverse.",
+   "2",
+   "00:01:34.570 --> 00:01:39.090"
+  ],
+  "phead": [
+   "(02:18.320) Welcome to the Inniverse. Fear is an illusion. The Inniver",
+   "(04:05.780) You may have heard of the acronym NLP. You may be aware of",
+   "(04:34.480) Is it about vagueness? Is it about precision? There are ma",
+   "(05:03.900) And you know what's really fascinating, too? As I started ",
+   "(05:31.280) Check out his website, paranoidamerican.com, for comics, f",
+   "(06:30.464) So most people think in terms of visual, some people think"
+  ],
+  "files": [
+   "2023-08-07 - Thomas Gorence - NLP & Mind Control - The Techniques of Neuro-Linguistic Programming.txt",
+   "2023-08-07 - Thomas Gorence - NLP & Mind Control - The Techniques of Neuro-Linguistic Programming (PLUS).txt"
+  ],
+  "words": [
+   0,
+   21508
+  ],
   "phrasePairs": 0,
   "clock": 124,
   "anchorMedianErr": null,
@@ -2756,14 +3303,14 @@
   "slug": "michelle-gibson-world-biofield",
   "rid": "recz5uB6vltJoE48u",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free False, plus False"
   ]
  },
  {
   "slug": "doctor-craig-koniver",
   "rid": "reczZWsvUhG7PukeQ",
   "flags": [
-   "error: missing transcript"
+   "error: missing transcript: free True, plus False"
   ]
  }
 ]
