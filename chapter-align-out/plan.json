@@ -145,9 +145,7 @@
  {
   "slug": "inner-whirled-27",
   "rid": "rec0IXdMjfs8IBBhF",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "0:00 A few days after my last video on asylums, this came out.",
    "0:04 We are told that this Hudson River State Hospital was constructed",
@@ -169,12 +167,12 @@
    "2026-07-29 - They Lied About Tartaria - Insane Asylums and the 1800s Reset Evidence Explained (PLUS).txt"
   ],
   "words": [
-   0,
+   21650,
    33222
   ],
-  "phrasePairs": 0,
+  "phrasePairs": 18277,
   "clock": 0,
-  "anchorMedianErr": null,
+  "anchorMedianErr": 7.3,
   "new": [
    {
     "seek": 0,
@@ -188,75 +186,80 @@
     "time": "11:46",
     "title": "Were the Asylums Repurposed? Fergus Falls and Buffalo State",
     "src": "kept",
-    "n": 0
+    "n": 232
    },
    {
     "seek": 1032,
     "time": "17:12",
     "title": "The You Never Got Out Claim, by the Numbers",
     "src": "kept",
-    "n": 0
+    "n": 218
    },
    {
     "seek": 1766,
     "time": "29:26",
     "title": "Extermination Centers? The Milledgeville Math",
     "src": "kept",
-    "n": 0
+    "n": 203
    },
    {
     "seek": 2085,
     "time": "34:45",
     "title": "The Mass Graves, Steel-Manned",
     "src": "kept",
-    "n": 0
+    "n": 216
    },
    {
     "seek": 2497,
     "time": "41:37",
     "title": "Who Was Thomas Kirkbride?",
     "src": "kept",
-    "n": 0
+    "n": 245
    },
    {
     "seek": 3993,
     "time": "1:06:33",
     "title": "There Was Never a Nationwide Asylum Program",
     "src": "kept",
-    "n": 0
+    "n": 226
    },
    {
     "seek": 4460,
     "time": "1:14:20",
     "title": "Fulton, Missouri: Bidding Wars and a Governor’s Suicide",
     "src": "kept",
-    "n": 0
+    "n": 220
    },
    {
     "seek": 5014,
     "time": "1:23:34",
     "title": "Independence, Iowa: The Receipts",
     "src": "kept",
-    "n": 0
+    "n": 181
    },
    {
     "seek": 6366,
     "time": "1:46:06",
     "title": "Vanilla Skies Are Film Chemistry",
     "src": "kept",
-    "n": 0
+    "n": 179
    },
    {
     "seek": 6829,
     "time": "1:53:49",
     "title": "Batwing Layout, Terrain Medicine, and Entertainment Purposes Only",
     "src": "kept",
-    "n": 0
+    "n": 238
+   },
+   {
+    "seek": 11958,
+    "time": "3:19:18",
+    "title": "Closing: Don’t Trade One Dogma for Another",
+    "src": "mapped",
+    "n": 230
    }
   ],
-  "dropped": [
-   "Closing: Don’t Trade One Dogma for Another"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Steel Manning the Case",
    "Were the Asylums Repurposed? Fergus Falls and Buffalo State",
@@ -275,9 +278,7 @@
  {
   "slug": "chris-crutchfield",
   "rid": "rec3qqWPFGjAn1yjd",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "0:00 They trying to connect your ass to the internet. They want to cal",
    "0:07 point [music] cuz everybody ass is connected. I think it's becaus",
@@ -299,12 +300,12 @@
    "2026-07-01 - The Internet of Bodies Wants To Hijack Your Biofield - Chris Crutchfield, Biopsy of a Psyop, 67 (PLUS).txt"
   ],
   "words": [
-   0,
+   13678,
    25876
   ],
-  "phrasePairs": 0,
+  "phrasePairs": 9498,
   "clock": 0,
-  "anchorMedianErr": null,
+  "anchorMedianErr": 3.5,
   "new": [
    {
     "seek": 0,
@@ -314,78 +315,119 @@
     "n": 99
    },
    {
+    "seek": 214,
+    "time": "3:34",
+    "title": "Meet Chris: From Telecom Engineer to Hollywood and Out",
+    "src": "mapped",
+    "n": 186
+   },
+   {
     "seek": 636,
     "time": "10:36",
     "title": "Eight Industries With Banking at the Hub",
     "src": "kept",
-    "n": 0
+    "n": 169
    },
    {
     "seek": 1239,
     "time": "20:39",
     "title": "Pharma Funds Entertainment: How the Industries Do Each Other’s Dirty Work",
     "src": "kept",
-    "n": 0
+    "n": 172
    },
    {
     "seek": 1334,
     "time": "22:14",
     "title": "Not Just Depopulation? Plugging the Body Into the Machine",
     "src": "kept",
-    "n": 0
+    "n": 149
    },
    {
     "seek": 1543,
     "time": "25:43",
     "title": "What Is the Biodigital Convergence? Smart Dust and Full Spectrum Dominance",
     "src": "kept",
-    "n": 0
+    "n": 179
    },
    {
     "seek": 1785,
     "time": "29:45",
     "title": "Middlemanning the Universe: Metering Every Exchange of Energy",
     "src": "kept",
-    "n": 0
+    "n": 163
    },
    {
     "seek": 2292,
     "time": "38:12",
     "title": "Can They Write to the Biofield? Chance Pushes Back",
     "src": "kept",
-    "n": 0
+    "n": 134
    },
    {
     "seek": 2566,
     "time": "42:46",
     "title": "The Wine Glass Experiment: Entrainment and the Human Processing Node",
     "src": "kept",
-    "n": 0
+    "n": 249
    },
    {
     "seek": 3051,
     "time": "50:51",
     "title": "The Receipts: Body Area Networks, MIT 1995, and the RAND Internet of Bodies",
     "src": "kept",
-    "n": 0
+    "n": 140
    },
    {
     "seek": 3282,
     "time": "54:42",
     "title": "The Computer Daemon, Forking, and the Schism of the Self",
     "src": "kept",
-    "n": 0
+    "n": 148
+   },
+   {
+    "seek": 3763,
+    "time": "1:02:43",
+    "title": "Chris's Theory: The Computer Was Modeled on the Body",
+    "src": "mapped",
+    "n": 196
+   },
+   {
+    "seek": 3893,
+    "time": "1:04:53",
+    "title": "Who Writes the Standards: The ITU and the IEEE",
+    "src": "mapped",
+    "n": 169
+   },
+   {
+    "seek": 3983,
+    "time": "1:06:23",
+    "title": "802.15.6: Is Your Body Two Steps From Bluetooth?",
+    "src": "mapped",
+    "n": 178
+   },
+   {
+    "seek": 4243,
+    "time": "1:10:43",
+    "title": "144 in the Spec: Gematria and Synthetic Omniscience",
+    "src": "mapped",
+    "n": 153
+   },
+   {
+    "seek": 4410,
+    "time": "1:13:30",
+    "title": "Siddhis Run on Moral Law: Jailbreaking Spiritual Powers",
+    "src": "mapped",
+    "n": 174
+   },
+   {
+    "seek": 8732,
+    "time": "2:25:32",
+    "title": "Part Two Preview and Closing Thoughts",
+    "src": "mapped",
+    "n": 303
    }
   ],
-  "dropped": [
-   "Meet Chris: From Telecom Engineer to Hollywood and Out",
-   "Chris's Theory: The Computer Was Modeled on the Body",
-   "Who Writes the Standards: The ITU and the IEEE",
-   "802.15.6: Is Your Body Two Steps From Bluetooth?",
-   "144 in the Spec: Gematria and Synthetic Omniscience",
-   "Siddhis Run on Moral Law: Jailbreaking Spiritual Powers",
-   "Part Two Preview and Closing Thoughts"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Introducing The Internet of Bodies and the Biofield",
    "Chris Escaped Hollyweird",
@@ -404,7 +446,7 @@
   "slug": "jack-kelley-atlantis-puzzle",
   "rid": "rec3r6uOddNV5cFXI",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'Two Foundational Myths: Descent vs Progr' kept at 2193, transcript says 2244"
   ],
   "fhead": [
    "0:09 Welcome to the One Within All to the Interverse podcast. I'm your",
@@ -427,12 +469,12 @@
    "2026-02-02 - Plato's Republic Was Atlantis's Enemy - Jack Kelley on The Atlantis Puzzle Book (PLUS).txt"
   ],
   "words": [
-   0,
+   13742,
    20757
   ],
-  "phrasePairs": 0,
-  "clock": -214,
-  "anchorMedianErr": null,
+  "phrasePairs": 8633,
+  "clock": 8,
+  "anchorMedianErr": 3.3,
   "new": [
    {
     "seek": 0,
@@ -446,105 +488,105 @@
     "time": "7:08",
     "title": "From The Atlantis Puzzle Film to the Book",
     "src": "kept",
-    "n": 0
+    "n": 197
    },
    {
     "seek": 592,
     "time": "9:52",
     "title": "Leo Strauss and the Suppression of Esotericism",
     "src": "kept",
-    "n": 0
+    "n": 137
    },
    {
     "seek": 1059,
     "time": "17:39",
     "title": "The Three Reasons Esoteric Writing Exists",
     "src": "kept",
-    "n": 0
+    "n": 108
    },
    {
     "seek": 1387,
     "time": "23:07",
     "title": "Protective Esotericism: Truths That Could Topple Society",
     "src": "kept",
-    "n": 0
+    "n": 117
    },
    {
     "seek": 1789,
     "time": "29:49",
     "title": "The Two Options Plato Saw: Tradition vs Rational Utopia",
     "src": "kept",
-    "n": 0
+    "n": 128
    },
    {
     "seek": 1991,
     "time": "33:11",
     "title": "The Dark Side of The Republic",
     "src": "kept",
-    "n": 0
+    "n": 161
    },
    {
     "seek": 2193,
     "time": "36:33",
     "title": "Two Foundational Myths: Descent vs Progress",
     "src": "kept",
-    "n": 0
+    "n": 134
    },
    {
     "seek": 2328,
     "time": "38:48",
     "title": "Theory vs Practice: The Eternal Tension in Every Seeker",
     "src": "kept",
-    "n": 0
+    "n": 160
    },
    {
     "seek": 2916,
     "time": "48:36",
     "title": "Timaeus and Critias: The Atlantis War Decoded",
     "src": "kept",
-    "n": 0
+    "n": 98
    },
    {
     "seek": 3140,
     "time": "52:20",
     "title": "The Missing Third Dialogue and the Hermocrates Mystery",
     "src": "kept",
-    "n": 0
+    "n": 146
    },
    {
     "seek": 3335,
     "time": "55:35",
     "title": "Why Both Civilizations Destroy Each Other",
     "src": "kept",
-    "n": 0
+    "n": 165
    },
    {
     "seek": 4043,
     "time": "1:07:23",
     "title": "How Plato Layered Three Esotericisms Into the Myth",
     "src": "kept",
-    "n": 0
+    "n": 120
    },
    {
     "seek": 7841,
     "time": "2:10:41",
     "title": "Why Atlantis Is More Relevant Now Than Ever",
     "src": "kept",
-    "n": 0
+    "n": 198
    },
    {
     "seek": 8054,
     "time": "2:14:14",
     "title": "Statesman: Reconciling Tradition and Rationality",
     "src": "kept",
-    "n": 0
+    "n": 104
    },
    {
     "seek": 8417,
     "time": "2:20:17",
     "title": "The Question Is the Answer",
     "src": "kept",
-    "n": 0
+    "n": 58
    }
   ],
   "dropped": [],
@@ -753,7 +795,7 @@
   "slug": "inner-whirled-26",
   "rid": "recADGL4zchOUj28k",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'The Asylum Architect Who Was Murdered a ' kept at 5298, transcript says 5041"
   ],
   "fhead": [
    "0:00 In the 1800s, dozens of Gothic castles appeared all around the co",
@@ -776,12 +818,12 @@
    "2026-07-15 - Tartaria and 1800s Insane Asylums - Debunking the Conspiracy Claims with Historical Records (PLUS).txt"
   ],
   "words": [
-   0,
+   23565,
    37182
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 17399,
+  "clock": 2,
+  "anchorMedianErr": 3.8,
   "new": [
    {
     "seek": 0,
@@ -791,75 +833,98 @@
     "n": 99
    },
    {
+    "seek": 496,
+    "time": "8:16",
+    "title": "Why a City of 30,000 People Built a Giant Asylum in Toronto",
+    "src": "mapped",
+    "n": 250
+   },
+   {
+    "seek": 1146,
+    "time": "19:06",
+    "title": "Tartaria Britannica’s Claims About the 999 Queen Street Lunatic Asylum",
+    "src": "mapped",
+    "n": 182
+   },
+   {
+    "seek": 1991,
+    "time": "33:11",
+    "title": "How to Test the Claims: What Is Actually Falsifiable",
+    "src": "mapped",
+    "n": 217
+   },
+   {
     "seek": 2228,
     "time": "37:08",
     "title": "The 1846 Cornerstone, the Silver Plaques, and the Missing Paper Trail",
     "src": "kept",
-    "n": 0
+    "n": 202
+   },
+   {
+    "seek": 2911,
+    "time": "48:31",
+    "title": "Architect John George Howard’s Journals and Prior Work",
+    "src": "mapped",
+    "n": 221
    },
    {
     "seek": 3286,
     "time": "54:46",
     "title": "Military Land, the Board of Ordnance, and the 999 Year Lease",
     "src": "kept",
-    "n": 0
+    "n": 141
    },
    {
     "seek": 3902,
     "time": "1:05:02",
     "title": "Moral Treatment, Terrain Medicine, and Why the Asylum Was Built Too Big on Purpose",
     "src": "kept",
-    "n": 0
+    "n": 205
    },
    {
     "seek": 4345,
     "time": "1:12:25",
     "title": "The Provo Castle Asylum and Jon Levi’s Suspicious Location Claim",
     "src": "kept",
-    "n": 0
+    "n": 211
    },
    {
     "seek": 5298,
     "time": "1:28:18",
     "title": "The Asylum Architect Who Was Murdered a Day After Turning 30",
     "src": "kept",
-    "n": 0
+    "n": 143
    },
    {
     "seek": 5636,
     "time": "1:33:56",
     "title": "The Young Shrubs and Levi’s 1860s Mormon Claim",
     "src": "kept",
-    "n": 0
+    "n": 182
    },
    {
     "seek": 6316,
     "time": "1:45:16",
     "title": "The WPA Amphitheater and the Construction Photo Levi Never Found",
     "src": "kept",
-    "n": 0
+    "n": 135
    },
    {
     "seek": 6953,
     "time": "1:55:53",
     "title": "The Phone Call Where a Historian Hands Him the Archive",
     "src": "kept",
-    "n": 0
+    "n": 153
    },
    {
     "seek": 12507,
     "time": "3:28:27",
     "title": "The Verdict and What the Forgery Would Have to Include",
     "src": "kept",
-    "n": 0
+    "n": 200
    }
   ],
-  "dropped": [
-   "Why a City of 30,000 People Built a Giant Asylum in Toronto",
-   "Tartaria Britannica’s Claims About the 999 Queen Street Lunatic Asylum",
-   "How to Test the Claims: What Is Actually Falsifiable",
-   "Architect John George Howard’s Journals and Prior Work"
-  ],
+  "dropped": [],
   "oldTitles": [
    "The Tartaria Asylum Theory and the Gothic Castles Built for the Insane",
    "Why a City of 30,000 People Built a Palace in Toronto",
@@ -1057,7 +1122,7 @@
   "slug": "great-chicago-fire",
   "rid": "recI4hPEtHs059yOM",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'Can Brick & Limestone Burn? Why Chicago’' kept at 4211, transcript says 4162"
   ],
   "fhead": [
    "0:00 October 8th, 1871. Chicago burns for two days. And when the smoke",
@@ -1080,12 +1145,12 @@
    "Was Chicago Firebombed Tartaria & the Great Fire Conspiracy (PLUS).txt"
   ],
   "words": [
-   0,
+   16766,
    25447
   ],
-  "phrasePairs": 0,
+  "phrasePairs": 13787,
   "clock": 0,
-  "anchorMedianErr": null,
+  "anchorMedianErr": 2.2,
   "new": [
    {
     "seek": 0,
@@ -1095,73 +1160,84 @@
     "n": 99
    },
    {
+    "seek": 134,
+    "time": "2:14",
+    "title": "Tartaria’s Great Chicago Fire Theory: Testing the Evidence",
+    "src": "mapped",
+    "n": 219
+   },
+   {
     "seek": 375,
     "time": "6:15",
     "title": "The Official 1872 Great Chicago Fire Record",
     "src": "kept",
-    "n": 0
+    "n": 224
    },
    {
     "seek": 993,
     "time": "16:33",
     "title": "Balloon Framing: Why Chicago Was Built to Burn",
     "src": "kept",
-    "n": 0
+    "n": 223
+   },
+   {
+    "seek": 1310,
+    "time": "21:50",
+    "title": "The “Old World” Buildings Tartaria Says Shouldn’t Exist",
+    "src": "mapped",
+    "n": 228
    },
    {
     "seek": 3701,
     "time": "1:01:41",
     "title": "Did Chicago Look Bombed? Great Fire Ruins vs. Dresden",
     "src": "kept",
-    "n": 0
+    "n": 204
    },
    {
     "seek": 4211,
     "time": "1:10:11",
     "title": "Can Brick & Limestone Burn? Why Chicago’s Masonry Collapsed",
     "src": "kept",
-    "n": 0
+    "n": 195
    },
    {
     "seek": 4574,
     "time": "1:16:14",
     "title": "Chicago Fire Department Failures: A Disaster Before the Disaster",
     "src": "kept",
-    "n": 0
+    "n": 239
    },
    {
     "seek": 5262,
     "time": "1:27:42",
     "title": "The “Fireproof” Chicago Tribune Building & Photo Halation",
     "src": "kept",
-    "n": 0
+    "n": 228
    },
    {
     "seek": 5599,
     "time": "1:33:19",
     "title": "Wooden Streets, Coal Tar & Sidewalks: Chicago’s Tinderbox",
     "src": "kept",
-    "n": 0
+    "n": 222
    },
    {
     "seek": 8544,
     "time": "2:22:24",
     "title": "Cui Bono? Who Benefited From the Great Chicago Fire?",
     "src": "kept",
-    "n": 0
+    "n": 199
    },
    {
     "seek": 9120,
     "time": "2:32:00",
     "title": "The Verdict: Firebombing, Arson & the Real Chicago Conspiracy",
     "src": "kept",
-    "n": 0
+    "n": 231
    }
   ],
-  "dropped": [
-   "Tartaria’s Great Chicago Fire Theory: Testing the Evidence",
-   "The “Old World” Buildings Tartaria Says Shouldn’t Exist"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Was Chicago Firebombed? The Great Chicago Fire & Tartaria",
    "Tartaria's Great Chicago Fire Theory: Testing the Evidence",
@@ -1464,7 +1540,8 @@
   "slug": "edith-ubuntu-chan",
   "rid": "recOXfkcvUKMhavUD",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'The Blindfold Vision Is Not About the Bl' kept at 1851, transcript says 1798",
+   "anchor 'Intuitive Synesthesia as the Natural Sta' kept at 2305, transcript says 2130"
   ],
   "fhead": [
    "1\t0:08 Intuitive senesthesia is actually our natural state. Wow. The b",
@@ -1487,12 +1564,12 @@
    "2026-04-17 - Your 6th Sense Is Your 1st Sense - Edith Ubuntu Chan on the New Luminous Human and Psychic Children (PLUS).txt"
   ],
   "words": [
-   0,
+   11277,
    20457
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 7969,
+  "clock": 6,
+  "anchorMedianErr": 3.3,
   "new": [
    {
     "seek": 0,
@@ -1506,111 +1583,122 @@
     "time": "4:45",
     "title": "Why Restoring Flow State Is Easier Than We Expect",
     "src": "kept",
-    "n": 0
+    "n": 161
    },
    {
     "seek": 548,
     "time": "9:08",
     "title": "Edith's 2003 Qigong Mystical Awakening at Chinese Medicine School",
     "src": "kept",
-    "n": 0
+    "n": 152
    },
    {
     "seek": 792,
     "time": "13:12",
     "title": "The True Reality and the False Reality: Going Home and Coming Back",
     "src": "kept",
-    "n": 0
+    "n": 121
    },
    {
     "seek": 1035,
     "time": "17:15",
     "title": "Becoming a Seeker and the Compass of Truth",
     "src": "kept",
-    "n": 0
+    "n": 157
+   },
+   {
+    "seek": 1245,
+    "time": "20:45",
+    "title": "Is Reality an Illusion? The Nihilism Detour",
+    "src": "mapped",
+    "n": 131
    },
    {
     "seek": 1586,
     "time": "26:26",
     "title": "The Energy Compass: How to Know What's Right For You",
     "src": "kept",
-    "n": 0
+    "n": 208
    },
    {
     "seek": 1851,
     "time": "30:51",
     "title": "The Blindfold Vision Is Not About the Blindfold",
     "src": "kept",
-    "n": 0
+    "n": 195
    },
    {
     "seek": 1986,
     "time": "33:06",
     "title": "Seeing With Eyes Closed and the Calibrating Trigger",
     "src": "kept",
-    "n": 0
+    "n": 187
    },
    {
     "seek": 2305,
     "time": "38:25",
     "title": "Intuitive Synesthesia as the Natural State",
     "src": "kept",
-    "n": 0
+    "n": 154
    },
    {
     "seek": 2475,
     "time": "41:15",
     "title": "The Hard Problem of the Senses: Divided From a Unified Input",
     "src": "kept",
-    "n": 0
+    "n": 175
    },
    {
     "seek": 2763,
     "time": "46:03",
     "title": "Your Sixth Sense Is Your First Sense",
     "src": "kept",
-    "n": 0
+    "n": 165
    },
    {
     "seek": 2875,
     "time": "47:55",
     "title": "How Edith Got Into This Work: Drunvalo and the Mexico Group",
     "src": "kept",
-    "n": 0
+    "n": 157
    },
    {
     "seek": 3233,
     "time": "53:53",
     "title": "The Six-Week Family Training Program",
     "src": "kept",
-    "n": 0
+    "n": 199
    },
    {
     "seek": 3458,
     "time": "57:38",
     "title": "The CUSA Group and Dr. Tom Campbell Collaboration",
     "src": "kept",
-    "n": 0
+    "n": 155
    },
    {
     "seek": 3567,
     "time": "59:27",
     "title": "Family Coherence as the Real Curriculum",
     "src": "kept",
-    "n": 0
+    "n": 162
    },
    {
     "seek": 3682,
     "time": "1:01:22",
     "title": "Terrain Theory: Does Family Stress Make Kids Sick?",
     "src": "kept",
-    "n": 0
+    "n": 132
+   },
+   {
+    "seek": 3832,
+    "time": "1:03:52",
+    "title": "Building a Simpler Parallel System for Education",
+    "src": "mapped",
+    "n": 161
    }
   ],
-  "dropped": [
-   "Is Reality an Illusion? The Nihilism Detour",
-   "Building a Simpler Parallel System for Education"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Welcome & Meeting Dr. Edith Ubuntu Chan",
    "Why Restoring Flow State Is Easier Than We Expect",
@@ -2086,7 +2174,8 @@
   "slug": "inner-whirled-28",
   "rid": "recbqIOVNbzXolmgl",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'The Saddlery Photo and Two Different Cro' kept at 5078, transcript says 5593",
+   "anchor 'Closing Thoughts and a Message to Logan' kept at 7544, transcript says 7198"
   ],
   "fhead": [
    "0:00 There's one [music] obvious question about the Tartaria oldw worl",
@@ -2109,12 +2198,12 @@
    "2026-08-19 - This Guy Claimed He Found a Tartaria Witness. Is it Real (PLUS).txt"
   ],
   "words": [
-   0,
+   15521,
    24809
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 10925,
+  "clock": 4,
+  "anchorMedianErr": 4.5,
   "new": [
    {
     "seek": 0,
@@ -2128,69 +2217,80 @@
     "time": "2:37",
     "title": "The Claim, and Why We Looked Into It",
     "src": "kept",
-    "n": 0
+    "n": 187
    },
    {
     "seek": 399,
     "time": "6:39",
     "title": "Jack’s Original Comment: Granite, a Capitol, and a Hidden Journal",
     "src": "kept",
-    "n": 0
+    "n": 171
    },
    {
     "seek": 873,
     "time": "14:33",
     "title": "Tracking Down J.J. Crowley",
     "src": "kept",
-    "n": 0
+    "n": 203
    },
    {
     "seek": 1178,
     "time": "19:38",
     "title": "The Enlistment Record: Not Yet Born When He Supposedly Founded the Town",
     "src": "kept",
-    "n": 0
+    "n": 161
    },
    {
     "seek": 1303,
     "time": "21:43",
     "title": "Logan’s Private Concession: “It Was Actually Alan”",
     "src": "kept",
-    "n": 0
+    "n": 208
    },
    {
     "seek": 2026,
     "time": "33:46",
     "title": "How Council Grove Really Got Its Name",
     "src": "kept",
-    "n": 0
+    "n": 165
+   },
+   {
+    "seek": 2510,
+    "time": "41:50",
+    "title": "What the 1873 Map and Old Photos Really Show",
+    "src": "mapped",
+    "n": 171
    },
    {
     "seek": 5078,
     "time": "1:24:38",
     "title": "The Saddlery Photo and Two Different Crowleys",
     "src": "kept",
-    "n": 0
+    "n": 354
    },
    {
     "seek": 6212,
     "time": "1:43:32",
     "title": "The Verdict on Jack",
     "src": "kept",
-    "n": 0
+    "n": 224
+   },
+   {
+    "seek": 6608,
+    "time": "1:50:08",
+    "title": "Logan’s Own Evidence Against Himself, and Part Two",
+    "src": "mapped",
+    "n": 177
    },
    {
     "seek": 7544,
     "time": "2:05:44",
     "title": "Closing Thoughts and a Message to Logan",
     "src": "kept",
-    "n": 0
+    "n": 152
    }
   ],
-  "dropped": [
-   "What the 1873 Map and Old Photos Really Show",
-   "Logan’s Own Evidence Against Himself, and Part Two"
-  ],
+  "dropped": [],
   "oldTitles": [
    "The Witness Nobody Has Found",
    "The Claim, and Why We Looked Into It",
@@ -2369,9 +2469,7 @@
  {
   "slug": "inner-whirled-17-moses",
   "rid": "reckjuwzbxjXXOvQA",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "1\t0:08 What's up everybody? Welcome back to Inner World. Stoked to be ",
    "2\t0:16 monthly shows if we can swing it uh all around. Like the conten",
@@ -2393,12 +2491,12 @@
    "2026-03-13 - Was Moses Actually Bacchus Decoding the Nile, the Ark and the Astro-Theology of Exodus (PLUS).txt"
   ],
   "words": [
-   0,
+   12224,
    24715
   ],
-  "phrasePairs": 0,
-  "clock": -56,
-  "anchorMedianErr": null,
+  "phrasePairs": 8255,
+  "clock": 10,
+  "anchorMedianErr": 2.8,
   "new": [
    {
     "seek": 0,
@@ -2412,97 +2510,108 @@
     "time": "3:09",
     "title": "Why This Work Matters in the Current Geopolitical Moment",
     "src": "kept",
-    "n": 0
+    "n": 160
    },
    {
     "seek": 742,
     "time": "12:22",
     "title": "Cyrus, the Persian Word for Sun, and the Trump Billboards",
     "src": "kept",
-    "n": 0
+    "n": 139
    },
    {
     "seek": 1377,
     "time": "22:57",
     "title": "Moses Called Mises in the Orphic Hymns: The Bacchus Connection",
     "src": "kept",
-    "n": 0
+    "n": 140
    },
    {
     "seek": 1481,
     "time": "24:41",
     "title": "The Egg of Typhon: The Ark as the Vessel of Rebirth",
     "src": "kept",
-    "n": 0
+    "n": 120
    },
    {
     "seek": 1574,
     "time": "26:14",
     "title": "The Hebrew Moshe Argument and the Earliest Inscription Problem",
     "src": "kept",
-    "n": 0
+    "n": 127
    },
    {
     "seek": 1864,
     "time": "31:04",
     "title": "The Fox News Moses Rock and the Carbon Dating Problem",
     "src": "kept",
-    "n": 0
+    "n": 159
    },
    {
     "seek": 2099,
     "time": "34:59",
     "title": "Bacchus Raised in Nysa: The Place Where the Nile Rises",
     "src": "kept",
-    "n": 0
+    "n": 78
    },
    {
     "seek": 2286,
     "time": "38:06",
     "title": "Cadmus and the Fake Fable Used to Date the Alphabet",
     "src": "kept",
-    "n": 0
+    "n": 142
    },
    {
     "seek": 2393,
     "time": "39:53",
     "title": "Moses and Bacchus Both Described as Divinely Beautiful",
     "src": "kept",
-    "n": 0
+    "n": 135
    },
    {
     "seek": 2495,
     "time": "41:35",
     "title": "Thaumasion: The Wonder-Worker as Title Across Cultures",
     "src": "kept",
-    "n": 0
+    "n": 93
+   },
+   {
+    "seek": 2705,
+    "time": "45:05",
+    "title": "The Magic Staff and the Parting of the Waters",
+    "src": "mapped",
+    "n": 178
    },
    {
     "seek": 3519,
     "time": "58:39",
     "title": "Christianity as Hydrolatry: The Trinity as Fire, Water and Air",
     "src": "kept",
-    "n": 0
+    "n": 178
    },
    {
     "seek": 3979,
     "time": "1:06:19",
     "title": "The Fish, the Anchor and the Boat: The Maritime Origins of Christ",
     "src": "kept",
-    "n": 0
+    "n": 178
+   },
+   {
+    "seek": 4107,
+    "time": "1:08:27",
+    "title": "Jacob Bryant on Sacred Fountains and Universal Water Worship",
+    "src": "mapped",
+    "n": 124
    },
    {
     "seek": 4517,
     "time": "1:15:17",
     "title": "Closing Thoughts on Solar Allegory and the Beauty of the System",
     "src": "kept",
-    "n": 0
+    "n": 163
    }
   ],
-  "dropped": [
-   "The Magic Staff and the Parting of the Waters",
-   "Jacob Bryant on Sacred Fountains and Universal Water Worship"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Welcome & Returning to Moses for Inner Whirled 17",
    "Why This Work Matters in the Current Geopolitical Moment",
@@ -2669,7 +2778,7 @@
   "slug": "brandy-gillmore",
   "rid": "recsv2h5r2IfzHY3B",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'Multiple Personality Disorder and the Cl' kept at 489, transcript says 333"
   ],
   "fhead": [
    "0:12 [music] I was willing to do anything, but nothing was working. My",
@@ -2692,12 +2801,12 @@
    "2026-06-10 - Doctors Said She'd Never Heal. Her Mind Proved Them Wrong. - Brandy Gillmore (PLUS).txt"
   ],
   "words": [
-   0,
+   11182,
    18996
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 7831,
+  "clock": 6,
+  "anchorMedianErr": 3.2,
   "new": [
    {
     "seek": 0,
@@ -2711,88 +2820,129 @@
     "time": "1:24",
     "title": "The Everyday Miracle of Self-Healing",
     "src": "kept",
-    "n": 0
+    "n": 253
+   },
+   {
+    "seek": 203,
+    "time": "3:23",
+    "title": "Two Accidents and Trying Everything: Nerve Ablations, Infusions and Injections",
+    "src": "mapped",
+    "n": 240
    },
    {
     "seek": 489,
     "time": "8:09",
     "title": "Multiple Personality Disorder and the Clue That Cracked the Code",
     "src": "kept",
-    "n": 0
+    "n": 207
    },
    {
     "seek": 595,
     "time": "9:55",
     "title": "Biophotons and the Idea of a Light-Based Internet in the Body",
     "src": "kept",
-    "n": 0
+    "n": 155
    },
    {
     "seek": 906,
     "time": "15:06",
     "title": "Qi, Reiki, and Energy Healing by Hand",
     "src": "kept",
-    "n": 0
+    "n": 217
    },
    {
     "seek": 1033,
     "time": "17:13",
     "title": "The Medical Study Devastation: We Don’t Expect You’ll Get Better",
     "src": "kept",
-    "n": 0
+    "n": 182
    },
    {
     "seek": 1171,
     "time": "19:31",
     "title": "But What About the Placebo? The Question That Restarted the Search",
     "src": "kept",
-    "n": 0
+    "n": 223
    },
    {
     "seek": 1296,
     "time": "21:36",
     "title": "Healing vs Being Healed: Conscious Belief Is Not Enough",
     "src": "kept",
-    "n": 0
+    "n": 215
    },
    {
     "seek": 1423,
     "time": "23:43",
     "title": "The Ingredients and Survivor’s Guilt: Brandy’s 9/11 Pattern",
     "src": "kept",
-    "n": 0
+    "n": 251
    },
    {
     "seek": 1691,
     "time": "28:11",
     "title": "The Anatomy of the Human Biofield: Where the Body Holds the Story",
     "src": "kept",
-    "n": 0
+    "n": 190
    },
    {
     "seek": 2077,
     "time": "34:37",
     "title": "Five Minutes to Pain-Free: The Tuning Fork Story",
     "src": "kept",
-    "n": 0
+    "n": 278
    },
    {
     "seek": 2418,
     "time": "40:18",
     "title": "Repeating Patterns and the Owie: Can We Attract Illness?",
     "src": "kept",
-    "n": 0
+    "n": 168
+   },
+   {
+    "seek": 2660,
+    "time": "44:20",
+    "title": "When People Insist It Can’t Be Trauma",
+    "src": "mapped",
+    "n": 189
+   },
+   {
+    "seek": 2780,
+    "time": "46:20",
+    "title": "The Gift Method and Patterns That Repeat",
+    "src": "mapped",
+    "n": 187
+   },
+   {
+    "seek": 2905,
+    "time": "48:25",
+    "title": "The Check Engine Light and What Wholeness Means",
+    "src": "mapped",
+    "n": 202
+   },
+   {
+    "seek": 2998,
+    "time": "49:58",
+    "title": "Chance’s Shoulder Injury and What Came After",
+    "src": "mapped",
+    "n": 240
+   },
+   {
+    "seek": 3179,
+    "time": "52:59",
+    "title": "Why Brandy Says the Injury Was Not the Gift",
+    "src": "mapped",
+    "n": 241
+   },
+   {
+    "seek": 6159,
+    "time": "1:42:39",
+    "title": "Closing Thanks and Where to Find Brandy",
+    "src": "mapped",
+    "n": 160
    }
   ],
-  "dropped": [
-   "Two Accidents and Trying Everything: Nerve Ablations, Infusions and Injections",
-   "When People Insist It Can’t Be Trauma",
-   "The Gift Method and Patterns That Repeat",
-   "The Check Engine Light and What Wholeness Means",
-   "Chance’s Shoulder Injury and What Came After",
-   "Why Brandy Says the Injury Was Not the Gift",
-   "Closing Thanks and Where to Find Brandy"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Coming Up In this Episode",
    "The Everyday Miracle of Self-Healing",
@@ -2945,9 +3095,7 @@
  {
   "slug": "inner-whirled-4",
   "rid": "recvt14G6Ad53RX5F",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "0:51 everybody to Inner World episode 4. It's been a little while sinc",
    "1:04 material here. We're going to be talking about potentially some o",
@@ -2969,12 +3117,12 @@
    "2024-04-25 - The Fallout of Historical Forgery - Inner Whirled Ep. 4 (PLUS).txt"
   ],
   "words": [
-   0,
+   3660,
    16024
   ],
-  "phrasePairs": 0,
+  "phrasePairs": 2929,
   "clock": 0,
-  "anchorMedianErr": null,
+  "anchorMedianErr": 2.7,
   "new": [
    {
     "seek": 0,
@@ -2988,75 +3136,80 @@
     "time": "2:02",
     "title": "Why the Renaissance faked so much",
     "src": "kept",
-    "n": 0
+    "n": 218
    },
    {
     "seek": 185,
     "time": "3:05",
     "title": "Did the Roman Empire even exist",
     "src": "kept",
-    "n": 0
+    "n": 235
    },
    {
     "seek": 348,
     "time": "5:48",
     "title": "How old alphabets expose fake inscriptions",
     "src": "kept",
-    "n": 0
+    "n": 162
    },
    {
     "seek": 442,
     "time": "7:22",
     "title": "What forgery does to your trust",
     "src": "kept",
-    "n": 0
+    "n": 214
    },
    {
     "seek": 606,
     "time": "10:06",
     "title": "Augustus and the one world tax",
     "src": "kept",
-    "n": 0
+    "n": 178
    },
    {
     "seek": 678,
     "time": "11:18",
     "title": "Seeding ideas through invented history",
     "src": "kept",
-    "n": 0
+    "n": 169
    },
    {
     "seek": 733,
     "time": "12:13",
     "title": "The face you deserve in old age",
     "src": "kept",
-    "n": 0
+    "n": 192
    },
    {
     "seek": 808,
     "time": "13:28",
     "title": "The creepy people running Hollywood",
     "src": "kept",
-    "n": 0
+    "n": 189
    },
    {
     "seek": 968,
     "time": "16:08",
     "title": "History propped up like show business",
     "src": "kept",
-    "n": 0
+    "n": 200
    },
    {
     "seek": 1037,
     "time": "17:17",
     "title": "The Renaissance invented classical culture",
     "src": "kept",
-    "n": 0
+    "n": 188
+   },
+   {
+    "seek": 1236,
+    "time": "20:36",
+    "title": "Introducing Tacitus and where to hear more",
+    "src": "mapped",
+    "n": 239
    }
   ],
-  "dropped": [
-   "Introducing Tacitus and where to hear more"
-  ],
+  "dropped": [],
   "oldTitles": [
    "The tip of the forgery iceberg",
    "Why the Renaissance faked so much",
@@ -3084,7 +3237,8 @@
   "slug": "nuke-hoax",
   "rid": "recxHlaEozfu8ngER",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'The Inside View From a Chemical-Biologic' kept at 712, transcript says 985",
+   "seeks out of order"
   ],
   "fhead": [
    "0:09 Welcome to the one within all to the universe podcast with a coup",
@@ -3107,12 +3261,12 @@
    "2026-03-21 - Are Nuclear Bombs Real Tamara Sheville and Brandon Thomas Decode the Nuke Hoax (PLUS).txt"
   ],
   "words": [
-   0,
+   15229,
    27141
   ],
-  "phrasePairs": 0,
-  "clock": -65,
-  "anchorMedianErr": null,
+  "phrasePairs": 9523,
+  "clock": 12,
+  "anchorMedianErr": 3.6,
   "new": [
    {
     "seek": 0,
@@ -3122,95 +3276,112 @@
     "n": 99
    },
    {
+    "seek": 267,
+    "time": "4:27",
+    "title": "Brandon Introduces Tamara and Their Mysterious Universe Episode",
+    "src": "mapped",
+    "n": 265
+   },
+   {
     "seek": 592,
     "time": "9:52",
     "title": "Nukes as Deterrent vs Nukes as Excuse for War",
     "src": "kept",
-    "n": 0
+    "n": 190
+   },
+   {
+    "seek": 718,
+    "time": "11:58",
+    "title": "Tamara's Background in Hazmat and Terrorism Response",
+    "src": "mapped",
+    "n": 174
    },
    {
     "seek": 712,
     "time": "11:52",
     "title": "The Inside View From a Chemical-Biological Response Team",
     "src": "kept",
-    "n": 0
+    "n": 195
    },
    {
     "seek": 1184,
     "time": "19:44",
     "title": "Belief as Acceptance Without Evidence",
     "src": "kept",
-    "n": 0
+    "n": 154
    },
    {
     "seek": 1455,
     "time": "24:15",
     "title": "The Nuclear Football as Hollywood MacGuffin",
     "src": "kept",
-    "n": 0
+    "n": 186
    },
    {
     "seek": 1560,
     "time": "26:00",
     "title": "Why the Priest Class Needed Government to Replace God",
     "src": "kept",
-    "n": 0
+    "n": 199
    },
    {
     "seek": 1699,
     "time": "28:19",
     "title": "Hiroshima Worked the First Time, Untested",
     "src": "kept",
-    "n": 0
+    "n": 145
    },
    {
     "seek": 2258,
     "time": "37:38",
     "title": "Galen Winsor Swimming in Nuclear Cooling Pools",
     "src": "kept",
-    "n": 0
+    "n": 113
    },
    {
     "seek": 2517,
     "time": "41:57",
     "title": "Alexander de Seversky's Three-Day Survey of Hiroshima",
     "src": "kept",
-    "n": 0
+    "n": 172
    },
    {
     "seek": 2637,
     "time": "43:57",
     "title": "Mustard Gas Symptoms vs Radiation Symptoms",
     "src": "kept",
-    "n": 0
+    "n": 152
    },
    {
     "seek": 2988,
     "time": "49:48",
     "title": "The Demon Core Accidents at Los Alamos",
     "src": "kept",
-    "n": 0
+    "n": 109
+   },
+   {
+    "seek": 3232,
+    "time": "53:52",
+    "title": "Subcritical vs Supercritical: Three Mile Island, Chernobyl, Fukushima",
+    "src": "mapped",
+    "n": 127
    },
    {
     "seek": 3393,
     "time": "56:33",
     "title": "The Microwave Analogy: Does Radiation Linger?",
     "src": "kept",
-    "n": 0
+    "n": 136
    },
    {
     "seek": 4213,
     "time": "1:10:13",
     "title": "Critical Thinking Beyond the Camp Labels",
     "src": "kept",
-    "n": 0
+    "n": 240
    }
   ],
-  "dropped": [
-   "Brandon Introduces Tamara and Their Mysterious Universe Episode",
-   "Tamara's Background in Hazmat and Terrorism Response",
-   "Subcritical vs Supercritical: Three Mile Island, Chernobyl, Fukushima"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Welcome & Meeting Tamara Sheville and Brandon Thomas",
    "The Synchronicity of How This Episode Came Together",
