@@ -6,10 +6,13 @@ on:
     - cron: "0 9 * * *"
   workflow_dispatch:        # lets you run it by hand from the Actions tab
   push:
+    branches: [main]   # a pushed draft branch must not rebuild and commit the index onto itself
     paths:
       - "scripts/build_index.py"
       - "scripts/build_plus_index.py"
       - "scripts/build_episode_files.py"
+      - "scripts/tag_subjects.py"
+      - "data/subject-overrides.json"
       - ".github/workflows/build-index.yml"
 
 permissions:
@@ -41,6 +44,13 @@ jobs:
         env:
           AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
         run: python scripts/build_episode_files.py
+
+      # Search phase 1 (2026-12-03): adds subject tags to episodes-index.json
+      # from each episode's own file. Needs no token, and on any error it
+      # leaves the index exactly as build_index.py wrote it.
+      - name: Add subject tags
+        continue-on-error: true
+        run: python scripts/tag_subjects.py
 
       # Separate step on purpose: this one needs no Airtable token and must
       # not be able to take the free /episodes index down with it.
