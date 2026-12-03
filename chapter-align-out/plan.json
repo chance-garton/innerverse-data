@@ -3,7 +3,8 @@
   "slug": "john-mchugh-rock-art",
   "rid": "rec0DV5sNWhDOup3E",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'Did rock faces teach us the constellatio' kept at 1644, transcript says 1590",
+   "anchor 'The butterfly that landed on our faces' kept at 8307, transcript says 8250"
   ],
   "fhead": [
    "WEBVTT",
@@ -26,12 +27,12 @@
    "2023-10-31 - John McHugh - Maps of Human Consciousness - Southwest American Rock Art Through the Ages (PLUS).txt"
   ],
   "words": [
-   0,
+   13960,
    20855
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 9728,
+  "clock": 4,
+  "anchorMedianErr": 9.3,
   "new": [
    {
     "seek": 0,
@@ -45,76 +46,87 @@
     "time": "4:40",
     "title": "The archaeologist who lives in two worlds",
     "src": "kept",
-    "n": 0
+    "n": 145
    },
    {
     "seek": 621,
     "time": "10:21",
     "title": "Why Utah might really mean Judah",
     "src": "kept",
-    "n": 0
+    "n": 168
    },
    {
     "seek": 1036,
     "time": "17:16",
     "title": "The pueblos everyone abandoned by 1300",
     "src": "kept",
-    "n": 0
+    "n": 140
    },
    {
     "seek": 1644,
     "time": "27:24",
     "title": "Did rock faces teach us the constellations",
     "src": "kept",
-    "n": 0
+    "n": 142
    },
    {
     "seek": 1929,
     "time": "32:09",
     "title": "How desert varnish reveals the age",
     "src": "kept",
-    "n": 0
+    "n": 189
    },
    {
     "seek": 2226,
     "time": "37:06",
     "title": "What it took to kill a mammoth",
     "src": "kept",
-    "n": 0
+    "n": 183
    },
    {
     "seek": 2776,
     "time": "46:16",
     "title": "The wobble that ended the ice age",
     "src": "kept",
-    "n": 0
+    "n": 149
    },
    {
     "seek": 3181,
     "time": "53:01",
     "title": "Ghost figures and doorways in the rock",
     "src": "kept",
-    "n": 0
+    "n": 196
    },
    {
     "seek": 3749,
     "time": "1:02:29",
     "title": "Are the snakes really flash floods",
     "src": "kept",
-    "n": 0
+    "n": 140
+   },
+   {
+    "seek": 7358,
+    "time": "2:02:38",
+    "title": "Are kachinas angels by another name",
+    "src": "mapped",
+    "n": 155
+   },
+   {
+    "seek": 7895,
+    "time": "2:11:35",
+    "title": "Are these symbols innate or culturally shared",
+    "src": "mapped",
+    "n": 227
    },
    {
     "seek": 8307,
     "time": "2:18:27",
     "title": "The butterfly that landed on our faces",
     "src": "kept",
-    "n": 0
+    "n": 195
    }
   ],
-  "dropped": [
-   "Are kachinas angels by another name",
-   "Are these symbols innate or culturally shared"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Is history a circle or a line",
    "The archaeologist who lives in two worlds",
@@ -559,28 +571,28 @@
   "slug": "isabel-friend-water-is-life",
   "rid": "rec4BWXAW4JicwVSp",
   "flags": [
-   "error: missing transcript: free False, plus False"
+   "error: missing free transcript"
   ]
  },
  {
   "slug": "michelle-gibson-philanthropists-odd-fellows-sanitary-fairs",
   "rid": "rec4ErRAYw8NWRr3p",
   "flags": [
-   "error: missing transcript: free False, plus False"
+   "error: missing free transcript"
   ]
  },
  {
   "slug": "michael-alberta",
   "rid": "rec4KuVOE7Uj3Y9Gm",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "inner-whirled-6",
   "rid": "rec4yL51jmajDAvX3",
   "flags": [
-   "no anchors to calibrate; used audio offset",
+   "anchor 'Picking Up Robert Taylor's Lectures' kept at 599, transcript says 4",
    "seeks out of order"
   ],
   "fhead": [
@@ -604,12 +616,12 @@
    "2024-07-11 - The Devil In the Details - Inner Whirled 6 (PLUS).txt"
   ],
   "words": [
-   0,
+   3134,
    23081
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 2386,
+  "clock": -4,
+  "anchorMedianErr": 3.5,
   "new": [
    {
     "seek": 0,
@@ -623,77 +635,77 @@
     "time": "9:59",
     "title": "Picking Up Robert Taylor's Lectures",
     "src": "kept",
-    "n": 0
+    "n": 172
    },
    {
     "seek": 102,
     "time": "1:42",
     "title": "Blaming Everything On Fallen Angels",
     "src": "kept",
-    "n": 0
+    "n": 213
    },
    {
     "seek": 208,
     "time": "3:28",
     "title": "Victimhood As The Cancer Of Society",
     "src": "kept",
-    "n": 0
+    "n": 197
    },
    {
     "seek": 317,
     "time": "5:17",
     "title": "Original Sin And Dust To Dust",
     "src": "kept",
-    "n": 0
+    "n": 152
    },
    {
     "seek": 435,
     "time": "7:15",
     "title": "The Creator And Destroyer Split Apart",
     "src": "kept",
-    "n": 0
+    "n": 187
    },
    {
     "seek": 458,
     "time": "7:38",
     "title": "Why Paul's Letter Makes No Sense",
     "src": "kept",
-    "n": 0
+    "n": 190
    },
    {
     "seek": 619,
     "time": "10:19",
     "title": "Taylor On The Beggarly Gospel",
     "src": "kept",
-    "n": 0
+    "n": 206
    },
    {
     "seek": 707,
     "time": "11:47",
     "title": "Eusebius And The Egyptian Therapeutae",
     "src": "kept",
-    "n": 0
+    "n": 135
    },
    {
     "seek": 810,
     "time": "13:30",
     "title": "This Is Not A Satanism Pitch",
     "src": "kept",
-    "n": 0
+    "n": 181
    },
    {
     "seek": 925,
     "time": "15:25",
     "title": "Horns As Rays Of The Sun",
     "src": "kept",
-    "n": 0
+    "n": 161
    },
    {
     "seek": 1072,
     "time": "17:52",
     "title": "Who Is Really Behind Scripture",
     "src": "kept",
-    "n": 0
+    "n": 193
    }
   ],
   "dropped": [],
@@ -727,14 +739,14 @@
   "slug": "inner-whirled-7",
   "rid": "rec5y74Wp1yjL711F",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "mark-gober-cosmos",
   "rid": "rec7z2gk7jGKVciY4",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
@@ -1024,21 +1036,21 @@
   "slug": "marizelle-arce-terrain-doctor",
   "rid": "recBvHPnz6QmCE5oE",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "eileen-mckusick-self-talk-electric-health",
   "rid": "recD0CVH0at5en0Hm",
   "flags": [
-   "error: missing transcript: free False, plus False"
+   "error: missing free transcript"
   ]
  },
  {
   "slug": "dylan-saccoccio-godsacre",
   "rid": "recDYN6MIaLbB81Lh",
   "flags": [
-   "error: missing transcript: free False, plus False"
+   "error: missing free transcript"
   ]
  },
  {
@@ -1169,22 +1181,20 @@
   "slug": "jack-kelley-atlantis",
   "rid": "recJSnhePOuyNi67p",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "steve-falconer-scamtarctica",
   "rid": "recKPZCi0J70je5Wk",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "teri-hunter",
   "rid": "recKuf8HdOlCYJXEr",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "WEBVTT",
    "1",
@@ -1206,12 +1216,12 @@
    "2023-07-17 - Teri Hunter - Meet Your Team of Spirit Guides - Tapping In To Psychic Intuition, Reiki, & Astrology (PLUS).txt"
   ],
   "words": [
-   0,
+   11946,
    21895
   ],
-  "phrasePairs": 0,
-  "clock": 133,
-  "anchorMedianErr": null,
+  "phrasePairs": 9962,
+  "clock": -132,
+  "anchorMedianErr": 4.5,
   "new": [
    {
     "seek": 0,
@@ -1225,75 +1235,80 @@
     "time": "6:55",
     "title": "How Teri Fell Into This Work",
     "src": "kept",
-    "n": 0
+    "n": 193
    },
    {
     "seek": 680,
     "time": "11:20",
     "title": "Building a Symbol Language With Spirit",
     "src": "kept",
-    "n": 0
+    "n": 200
    },
    {
     "seek": 975,
     "time": "16:15",
     "title": "Write Your Questions and Never Say Them",
     "src": "kept",
-    "n": 0
+    "n": 238
    },
    {
     "seek": 1345,
     "time": "22:25",
     "title": "Master Guides and Heavenly Hosts",
     "src": "kept",
-    "n": 0
+    "n": 205
    },
    {
     "seek": 1760,
     "time": "29:20",
     "title": "Biofield Anatomy as an Intuitive Language",
     "src": "kept",
-    "n": 0
+    "n": 264
    },
    {
     "seek": 2310,
     "time": "38:30",
     "title": "The Party Trick and Real Trust",
     "src": "kept",
-    "n": 0
+    "n": 196
    },
    {
     "seek": 2493,
     "time": "41:33",
     "title": "Dread Before 9/11 and Learning From John Edward",
     "src": "kept",
-    "n": 0
+    "n": 211
    },
    {
     "seek": 2688,
     "time": "44:48",
     "title": "The Filing Cabinet of Your Memories",
     "src": "kept",
-    "n": 0
+    "n": 206
    },
    {
     "seek": 3136,
     "time": "52:16",
     "title": "A Sign Hidden in Field of Dreams",
     "src": "kept",
-    "n": 0
+    "n": 239
    },
    {
     "seek": 3515,
     "time": "58:35",
     "title": "Automatic Writing and Talking in the Zone",
     "src": "kept",
-    "n": 0
+    "n": 255
+   },
+   {
+    "seek": 3899,
+    "time": "1:04:59",
+    "title": "Letting Go of Things You Have Outgrown",
+    "src": "mapped",
+    "n": 237
    }
   ],
-  "dropped": [
-   "Letting Go of Things You Have Outgrown"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Meet the Ambassador of Angels",
    "How Teri Fell Into This Work",
@@ -1313,7 +1328,8 @@
   "slug": "stellium7",
   "rid": "recM1srzXL6OZoyvJ",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'A growing earth and dividing suns' kept at 2563, transcript says 2406",
+   "anchor 'Does cracking joints make light' kept at 2959, transcript says 2910"
   ],
   "fhead": [
    "WEBVTT",
@@ -1336,12 +1352,12 @@
    "2024-10-14 - Mike Wilkerson - Stellium7's Investigations - Petra-Genesis, Fractal Fossils and Titanology 101 (PLUS).txt"
   ],
   "words": [
-   0,
+   13011,
    25623
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 9671,
+  "clock": -2,
+  "anchorMedianErr": 4.3,
   "new": [
    {
     "seek": 0,
@@ -1355,75 +1371,80 @@
     "time": "4:55",
     "title": "How he became the titan guy",
     "src": "kept",
-    "n": 0
+    "n": 164
+   },
+   {
+    "seek": 665,
+    "time": "11:05",
+    "title": "Hidden meaning, fractals and cosmic eggs",
+    "src": "mapped",
+    "n": 200
    },
    {
     "seek": 1005,
     "time": "16:45",
     "title": "The mainstream story of petrogenesis",
     "src": "kept",
-    "n": 0
+    "n": 176
    },
    {
     "seek": 1243,
     "time": "20:43",
     "title": "Mount St. Helens layers in hours",
     "src": "kept",
-    "n": 0
+    "n": 157
    },
    {
     "seek": 1387,
     "time": "23:07",
     "title": "Does gravity really forbid giants",
     "src": "kept",
-    "n": 0
+    "n": 197
    },
    {
     "seek": 1994,
     "time": "33:14",
     "title": "Air as water, pressure and gigantism",
     "src": "kept",
-    "n": 0
+    "n": 208
    },
    {
     "seek": 2563,
     "time": "42:43",
     "title": "A growing earth and dividing suns",
     "src": "kept",
-    "n": 0
+    "n": 214
    },
    {
     "seek": 2959,
     "time": "49:19",
     "title": "Does cracking joints make light",
     "src": "kept",
-    "n": 0
+    "n": 208
    },
    {
     "seek": 3470,
     "time": "57:50",
     "title": "Ten anatomical features in an hour",
     "src": "kept",
-    "n": 0
+    "n": 234
    },
    {
     "seek": 7726,
     "time": "2:08:46",
     "title": "Heart stones, bezoars and geodes",
     "src": "kept",
-    "n": 0
+    "n": 130
    },
    {
     "seek": 8366,
     "time": "2:19:26",
     "title": "Pareidolia as a power, not a problem",
     "src": "kept",
-    "n": 0
+    "n": 204
    }
   ],
-  "dropped": [
-   "Hidden meaning, fractals and cosmic eggs"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Rebuking the dead universe myth",
    "How he became the titan guy",
@@ -1614,9 +1635,7 @@
  {
   "slug": "clint-richardson-private-bloodlines",
   "rid": "recPqHaslqJACEsHb",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "WEBVTT",
    "1",
@@ -1638,12 +1657,12 @@
    "2023-06-12 - Clint Richardson - Secret Royal Bloodlines & Legal Facts of the Private vs. Patriot Myth Pirates (PLUS).txt"
   ],
   "words": [
-   0,
+   13484,
    33180
   ],
-  "phrasePairs": 0,
-  "clock": 126,
-  "anchorMedianErr": null,
+  "phrasePairs": 9850,
+  "clock": -118,
+  "anchorMedianErr": 8.9,
   "new": [
    {
     "seek": 0,
@@ -1657,76 +1676,87 @@
     "time": "7:15",
     "title": "The mural at the Mormon genealogy center",
     "src": "kept",
-    "n": 0
+    "n": 154
    },
    {
     "seek": 637,
     "time": "10:37",
     "title": "Are presidential rivals always cousins?",
     "src": "kept",
-    "n": 0
+    "n": 154
    },
    {
     "seek": 823,
     "time": "13:43",
     "title": "Why the family trust never loses anything",
     "src": "kept",
-    "n": 0
+    "n": 182
    },
    {
     "seek": 902,
     "time": "15:02",
     "title": "The Treaty of Westphalia and the republic trick",
     "src": "kept",
-    "n": 0
+    "n": 133
    },
    {
     "seek": 1175,
     "time": "19:35",
     "title": "Is there only one state, sitting in Washington?",
     "src": "kept",
-    "n": 0
+    "n": 129
    },
    {
     "seek": 1788,
     "time": "29:48",
     "title": "Is citizenship a form of indentured servitude?",
     "src": "kept",
-    "n": 0
+    "n": 155
    },
    {
     "seek": 2462,
     "time": "41:02",
     "title": "What res publica actually meant",
     "src": "kept",
-    "n": 0
+    "n": 148
    },
    {
     "seek": 3184,
     "time": "53:04",
     "title": "The research that vanished overnight",
     "src": "kept",
-    "n": 0
+    "n": 196
    },
    {
     "seek": 3402,
     "time": "56:42",
     "title": "White persons and the purity of blood",
     "src": "kept",
-    "n": 0
+    "n": 166
+   },
+   {
+    "seek": 4290,
+    "time": "1:11:30",
+    "title": "Sovereign paperwork gurus as a confidence game",
+    "src": "mapped",
+    "n": 175
+   },
+   {
+    "seek": 4426,
+    "time": "1:13:46",
+    "title": "The word Gentile and the meaning of nation",
+    "src": "mapped",
+    "n": 143
    },
    {
     "seek": 5252,
     "time": "1:27:32",
     "title": "Starting a religion of no beliefs",
     "src": "kept",
-    "n": 0
+    "n": 156
    }
   ],
-  "dropped": [
-   "Sovereign paperwork gurus as a confidence game",
-   "The word Gentile and the meaning of nation"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Reopening the bloodline can of worms",
    "The mural at the Mormon genealogy center",
@@ -1746,22 +1776,20 @@
   "slug": "james-frosch-family-fungi-2025",
   "rid": "recSmlOhFAuKpnDPG",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "dylan-saccoccio-spirit-whirled",
   "rid": "recW0Ta0gpzFTnco6",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "symbolic-studies-kabbalah",
   "rid": "recWCnAtsFf1JHFsT",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "WEBVTT",
    "1",
@@ -1783,12 +1811,12 @@
    "2023-05-29 - Mario Garza - Symbolic Studies & Kabbalah - The Tree of Life, The Sefirot, and Qliphothic Roots (PLUS).txt"
   ],
   "words": [
-   0,
+   15305,
    31513
   ],
-  "phrasePairs": 0,
-  "clock": 129,
-  "anchorMedianErr": null,
+  "phrasePairs": 11002,
+  "clock": -126,
+  "anchorMedianErr": 2.6,
   "new": [
    {
     "seek": 0,
@@ -1802,77 +1830,94 @@
     "time": "4:40",
     "title": "Kabbalah with a grain of salt",
     "src": "kept",
-    "n": 0
+    "n": 198
    },
    {
     "seek": 521,
     "time": "8:41",
     "title": "The Tree of Life as roadmap",
     "src": "kept",
-    "n": 0
+    "n": 220
    },
    {
     "seek": 804,
     "time": "13:24",
     "title": "Hunting for the oldest tree diagram",
     "src": "kept",
-    "n": 0
+    "n": 250
    },
    {
     "seek": 1369,
     "time": "22:49",
     "title": "Kenneth Grant and the Nightside of Eden",
     "src": "kept",
-    "n": 0
+    "n": 216
    },
    {
     "seek": 1609,
     "time": "26:49",
     "title": "Why Daath points to the north",
     "src": "kept",
-    "n": 0
+    "n": 199
    },
    {
     "seek": 2077,
     "time": "34:37",
     "title": "The High Priestess hides the tree",
     "src": "kept",
-    "n": 0
+    "n": 202
    },
    {
     "seek": 2446,
     "time": "40:46",
     "title": "Where Buddhism and Judaism overlap",
     "src": "kept",
-    "n": 0
+    "n": 161
    },
    {
     "seek": 2776,
     "time": "46:16",
     "title": "The Venus glyph over the tree",
     "src": "kept",
-    "n": 0
+    "n": 114
+   },
+   {
+    "seek": 3543,
+    "time": "59:03",
+    "title": "One reading: souls go east, then north",
+    "src": "mapped",
+    "n": 155
    },
    {
     "seek": 4155,
     "time": "1:09:15",
     "title": "What Mario thinks happens after death",
     "src": "kept",
-    "n": 0
+    "n": 199
+   },
+   {
+    "seek": 4518,
+    "time": "1:15:18",
+    "title": "Is Kabbalah gnosticism at its core?",
+    "src": "mapped",
+    "n": 176
    },
    {
     "seek": 5095,
     "time": "1:24:55",
     "title": "Tiamat and the mother split in two",
     "src": "kept",
-    "n": 0
+    "n": 139
+   },
+   {
+    "seek": 5239,
+    "time": "1:27:19",
+    "title": "Gilgul, Golgotha and the god of the whirlwind",
+    "src": "mapped",
+    "n": 136
    }
   ],
-  "dropped": [
-   "One reading: souls go east, then north",
-   "Is Kabbalah gnosticism at its core?",
-   "Gilgul, Golgotha and the god of the whirlwind"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Setting up the night's big topic",
    "Kabbalah with a grain of salt",
@@ -1892,21 +1937,21 @@
   "slug": "inner-whirled-12",
   "rid": "recXFfidOU69gOkbq",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "howdie-mickoski-holographic-khonsu",
   "rid": "recXcdOjqup9WiY4w",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "dominique-cordivari-epiastrology",
   "rid": "recZFHTVBp9ydYhLd",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'Epigenetics applied to your birth chart' kept at 1186, transcript says 1080"
   ],
   "fhead": [
    "WEBVTT",
@@ -1929,12 +1974,12 @@
    "2023-08-21 - Dominique Cordivari - Medical EpiAstrology - Cell Salts, Crystals, & Enhancing Astral Patterns (PLUS).txt"
   ],
   "words": [
-   0,
+   10761,
    21192
   ],
-  "phrasePairs": 0,
-  "clock": 132,
-  "anchorMedianErr": null,
+  "phrasePairs": 8280,
+  "clock": -128,
+  "anchorMedianErr": 2.6,
   "new": [
    {
     "seek": 0,
@@ -1948,75 +1993,80 @@
     "time": "6:26",
     "title": "The hidden meaning in a last name",
     "src": "kept",
-    "n": 0
+    "n": 178
    },
    {
     "seek": 604,
     "time": "10:04",
     "title": "Which sign rules which body part",
     "src": "kept",
-    "n": 0
+    "n": 215
    },
    {
     "seek": 721,
     "time": "12:01",
     "title": "Knee trouble and authority problems",
     "src": "kept",
-    "n": 0
+    "n": 191
    },
    {
     "seek": 1186,
     "time": "19:46",
     "title": "Epigenetics applied to your birth chart",
     "src": "kept",
-    "n": 0
+    "n": 158
    },
    {
     "seek": 1625,
     "time": "27:05",
     "title": "Neville Goddard and the power of desire",
     "src": "kept",
-    "n": 0
+    "n": 169
    },
    {
     "seek": 1715,
     "time": "28:35",
     "title": "Feeding your sun and caring for your moon",
     "src": "kept",
-    "n": 0
+    "n": 215
    },
    {
     "seek": 2020,
     "time": "33:40",
     "title": "The clap test for reading the body",
     "src": "kept",
-    "n": 0
+    "n": 229
    },
    {
     "seek": 2717,
     "time": "45:17",
     "title": "Dominique's own chart as a case study",
     "src": "kept",
-    "n": 0
+    "n": 214
+   },
+   {
+    "seek": 2839,
+    "time": "47:19",
+    "title": "A calcium fluoride case study",
+    "src": "mapped",
+    "n": 223
    },
    {
     "seek": 3045,
     "time": "50:45",
     "title": "What the twelve cell salts actually are",
     "src": "kept",
-    "n": 0
+    "n": 231
    },
    {
     "seek": 3492,
     "time": "58:12",
     "title": "The three houses of health",
     "src": "kept",
-    "n": 0
+    "n": 209
    }
   ],
-  "dropped": [
-   "A calcium fluoride case study"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Why health and astrology belong together",
    "The hidden meaning in a last name",
@@ -2159,9 +2209,7 @@
  {
   "slug": "parallel-mike",
   "rid": "recbqIbR6HCbbOE5G",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "WEBVTT",
    "1",
@@ -2183,12 +2231,12 @@
    "2023-05-22 - Parallel Mike - Preparing Parallel Systems - Alchenomics, Precious Metals, & Wealth Mindsets (PLUS).txt"
   ],
   "words": [
-   0,
+   13962,
    27524
   ],
-  "phrasePairs": 0,
-  "clock": 0,
-  "anchorMedianErr": null,
+  "phrasePairs": 10775,
+  "clock": 2,
+  "anchorMedianErr": 3.2,
   "new": [
    {
     "seek": 0,
@@ -2202,69 +2250,80 @@
     "time": "3:33",
     "title": "Growing up as a gangster's son",
     "src": "kept",
-    "n": 0
+    "n": 212
    },
    {
     "seek": 724,
     "time": "12:04",
     "title": "Waking up to fiat money and debt",
     "src": "kept",
-    "n": 0
+    "n": 185
    },
    {
     "seek": 1174,
     "time": "19:34",
     "title": "The alchemy hidden inside economics",
     "src": "kept",
-    "n": 0
+    "n": 228
    },
    {
     "seek": 1432,
     "time": "23:52",
     "title": "Twyman on money feeding on the young",
     "src": "kept",
-    "n": 0
+    "n": 201
    },
    {
     "seek": 1788,
     "time": "29:48",
     "title": "What money and wealth really mean",
     "src": "kept",
-    "n": 0
+    "n": 190
+   },
+   {
+    "seek": 2137,
+    "time": "35:37",
+    "title": "Extractors versus the second tier of society",
+    "src": "mapped",
+    "n": 231
    },
    {
     "seek": 2392,
     "time": "39:52",
     "title": "Metals, planets and the tarot",
     "src": "kept",
-    "n": 0
+    "n": 203
    },
    {
     "seek": 2907,
     "time": "48:27",
     "title": "Does gold carry meaning and morality?",
     "src": "kept",
-    "n": 0
+    "n": 178
    },
    {
     "seek": 3380,
     "time": "56:20",
     "title": "Mike on the trick of existential debt",
     "src": "kept",
-    "n": 0
+    "n": 219
+   },
+   {
+    "seek": 7874,
+    "time": "2:11:14",
+    "title": "Chance wraps up the conversation",
+    "src": "mapped",
+    "n": 169
    },
    {
     "seek": 8381,
     "time": "2:19:41",
     "title": "Pensions and the illusion of security",
     "src": "kept",
-    "n": 0
+    "n": 190
    }
   ],
-  "dropped": [
-   "Extractors versus the second tier of society",
-   "Chance wraps up the conversation"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Moving from dependence to independence",
    "Growing up as a gangster's son",
@@ -2283,28 +2342,28 @@
   "slug": "robert-fludd-marty-leeds-steven-young",
   "rid": "recc1ycS15MFjiQoS",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "inner-whirled-14",
   "rid": "recdU0UBWkrTvuznR",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "matthew-wood-shamanic-herbal",
   "rid": "recdhBNDRP3ealuzH",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
   "slug": "jacob-diaz-undercover-virologist",
   "rid": "reciVOApsOTSR7Qhf",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
@@ -2467,7 +2526,7 @@
   "slug": "matt-landman-unmasking-truth",
   "rid": "reco9HAzFPm1xCq8f",
   "flags": [
-   "no anchors to calibrate; used audio offset"
+   "anchor 'Tennis Court Rules Read Aloud' kept at 2347, transcript says 2301"
   ],
   "fhead": [
    "WEBVTT",
@@ -2490,12 +2549,12 @@
    "2020-06-11 - Matt Landman - Unmasking The Truth and Breaking The Hex On Our Breath (PLUS).txt"
   ],
   "words": [
-   0,
+   13656,
    27181
   ],
-  "phrasePairs": 0,
+  "phrasePairs": 11655,
   "clock": 0,
-  "anchorMedianErr": null,
+  "anchorMedianErr": 0.4,
   "new": [
    {
     "seek": 0,
@@ -2509,77 +2568,77 @@
     "time": "8:20",
     "title": "Matt Landman Returns to the Show",
     "src": "kept",
-    "n": 0
+    "n": 209
    },
    {
     "seek": 949,
     "time": "15:49",
     "title": "Matt's Fight Against Sun Dimming",
     "src": "kept",
-    "n": 0
+    "n": 205
    },
    {
     "seek": 1149,
     "time": "19:09",
     "title": "How Silver Blocks Radio Waves",
     "src": "kept",
-    "n": 0
+    "n": 249
    },
    {
     "seek": 1488,
     "time": "24:48",
     "title": "Why Matt Swears by Grounding",
     "src": "kept",
-    "n": 0
+    "n": 218
    },
    {
     "seek": 2088,
     "time": "34:48",
     "title": "Turning to the Mask Question",
     "src": "kept",
-    "n": 0
+    "n": 186
    },
    {
     "seek": 2347,
     "time": "39:07",
     "title": "Tennis Court Rules Read Aloud",
     "src": "kept",
-    "n": 0
+    "n": 179
    },
    {
     "seek": 2530,
     "time": "42:10",
     "title": "Matt's Stand on Showing His Face",
     "src": "kept",
-    "n": 0
+    "n": 248
    },
    {
     "seek": 2986,
     "time": "49:46",
     "title": "Mouth Breathing and Breath Quality",
     "src": "kept",
-    "n": 0
+    "n": 244
    },
    {
     "seek": 3097,
     "time": "51:37",
     "title": "Why Chance Calls the Slogan a Hex",
     "src": "kept",
-    "n": 0
+    "n": 236
    },
    {
     "seek": 3523,
     "time": "58:43",
     "title": "Controlled Opposition in Modern Activism",
     "src": "kept",
-    "n": 0
+    "n": 185
    },
    {
     "seek": 8896,
     "time": "2:28:16",
     "title": "Chance's Closing Thoughts and Recap",
     "src": "kept",
-    "n": 0
+    "n": 211
    }
   ],
   "dropped": [],
@@ -2603,7 +2662,7 @@
   "slug": "crrow777-tragedy-of-lazarus",
   "rid": "recpBsfPCTRjV2F1U",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  },
  {
@@ -2753,9 +2812,7 @@
  {
   "slug": "mike-wann-syncromystic",
   "rid": "recvCQpZj1K7wjKjJ",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "WEBVTT",
    "1",
@@ -2777,12 +2834,12 @@
    "2023-08-14 - Mike Wann - Syncromystic Storytelling - A Thirty-Three Night Cross Continental Adventure (PLUS).txt"
   ],
   "words": [
-   0,
+   11975,
    21168
   ],
-  "phrasePairs": 0,
-  "clock": 132,
-  "anchorMedianErr": null,
+  "phrasePairs": 8477,
+  "clock": -130,
+  "anchorMedianErr": 9.0,
   "new": [
    {
     "seek": 0,
@@ -2796,75 +2853,80 @@
     "time": "6:29",
     "title": "Why Synchromysticism Is More Than A Buzzword",
     "src": "kept",
-    "n": 0
+    "n": 230
    },
    {
     "seek": 697,
     "time": "11:37",
     "title": "Mysticism And Synchronicity As A Compass",
     "src": "kept",
-    "n": 0
+    "n": 132
    },
    {
     "seek": 1078,
     "time": "17:58",
     "title": "Reality As A Self Fulfilling Prophecy",
     "src": "kept",
-    "n": 0
+    "n": 206
    },
    {
     "seek": 1382,
     "time": "23:02",
     "title": "Two Greek Words For Time",
     "src": "kept",
-    "n": 0
+    "n": 171
    },
    {
     "seek": 1635,
     "time": "27:15",
     "title": "An Invitation From The Freemasons",
     "src": "kept",
-    "n": 0
+    "n": 175
    },
    {
     "seek": 1912,
     "time": "31:52",
     "title": "The Day After Everything Fell Apart",
     "src": "kept",
-    "n": 0
+    "n": 133
    },
    {
     "seek": 2190,
     "time": "36:30",
     "title": "Carrying River Water Across The Country",
     "src": "kept",
-    "n": 0
+    "n": 205
    },
    {
     "seek": 2622,
     "time": "43:42",
     "title": "Christopher Nolan Films Keep Finding Him",
     "src": "kept",
-    "n": 0
+    "n": 172
    },
    {
     "seek": 3119,
     "time": "51:59",
     "title": "Forrest Gump Lookout Point In Monument Valley",
     "src": "kept",
-    "n": 0
+    "n": 231
    },
    {
     "seek": 3465,
     "time": "57:45",
     "title": "I Am Become Time, Destroyer Of Worlds",
     "src": "kept",
-    "n": 0
+    "n": 184
+   },
+   {
+    "seek": 4025,
+    "time": "1:07:05",
+    "title": "Abaris: The Shaman Who Flew On An Arrow",
+    "src": "mapped",
+    "n": 138
    }
   ],
-  "dropped": [
-   "Abaris: The Shaman Who Flew On An Arrow"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Throwing I Ching Coins Before We Start",
    "Why Synchromysticism Is More Than A Buzzword",
@@ -3172,9 +3234,7 @@
  {
   "slug": "paranoid-american-nlp",
   "rid": "recxlECqmu2uJE4am",
-  "flags": [
-   "no anchors to calibrate; used audio offset"
-  ],
+  "flags": [],
   "fhead": [
    "WEBVTT",
    "1",
@@ -3196,12 +3256,12 @@
    "2023-08-07 - Thomas Gorence - NLP & Mind Control - The Techniques of Neuro-Linguistic Programming (PLUS).txt"
   ],
   "words": [
-   0,
+   12345,
    21508
   ],
-  "phrasePairs": 0,
-  "clock": 124,
-  "anchorMedianErr": null,
+  "phrasePairs": 9140,
+  "clock": -122,
+  "anchorMedianErr": 2.2,
   "new": [
    {
     "seek": 0,
@@ -3215,75 +3275,80 @@
     "time": "6:30",
     "title": "How people see, hear, and feel",
     "src": "kept",
-    "n": 0
+    "n": 230
    },
    {
     "seek": 630,
     "time": "10:30",
     "title": "The occult roots of NLP",
     "src": "kept",
-    "n": 0
+    "n": 207
    },
    {
     "seek": 896,
     "time": "14:56",
     "title": "Confidence, crowds, and the con man",
     "src": "kept",
-    "n": 0
+    "n": 217
    },
    {
     "seek": 1079,
     "time": "17:59",
     "title": "How anchoring hijacks your senses",
     "src": "kept",
-    "n": 0
+    "n": 254
    },
    {
     "seek": 1615,
     "time": "26:55",
     "title": "Stories buried inside stories",
     "src": "kept",
-    "n": 0
+    "n": 242
+   },
+   {
+    "seek": 1949,
+    "time": "32:29",
+    "title": "Could anchoring close up your sinuses?",
+    "src": "mapped",
+    "n": 193
    },
    {
     "seek": 2186,
     "time": "36:26",
     "title": "MKUltra, mesmerism, and hypnosis",
     "src": "kept",
-    "n": 0
+    "n": 192
    },
    {
     "seek": 2798,
     "time": "46:38",
     "title": "Reframing traffic as a family reunion",
     "src": "kept",
-    "n": 0
+    "n": 212
    },
    {
     "seek": 3100,
     "time": "51:40",
     "title": "Flooding the mind to slip past defenses",
     "src": "kept",
-    "n": 0
+    "n": 227
    },
    {
     "seek": 3404,
     "time": "56:44",
     "title": "Build a memory palace at your door",
     "src": "kept",
-    "n": 0
+    "n": 216
    },
    {
     "seek": 3850,
     "time": "1:04:10",
     "title": "The Clockwork Orange conditioning",
     "src": "kept",
-    "n": 0
+    "n": 214
    }
   ],
-  "dropped": [
-   "Could anchoring close up your sinuses?"
-  ],
+  "dropped": [],
   "oldTitles": [
    "Welcome to the NLP rabbit hole",
    "How people see, hear, and feel",
@@ -3303,14 +3368,14 @@
   "slug": "michelle-gibson-world-biofield",
   "rid": "recz5uB6vltJoE48u",
   "flags": [
-   "error: missing transcript: free False, plus False"
+   "error: missing free transcript"
   ]
  },
  {
   "slug": "doctor-craig-koniver",
   "rid": "reczZWsvUhG7PukeQ",
   "flags": [
-   "error: missing transcript: free True, plus False"
+   "error: missing plus transcript"
   ]
  }
 ]
