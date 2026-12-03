@@ -20,7 +20,10 @@ Hand corrections go in data/subject-overrides.json:
   {"<slug>": {"add": ["subject"], "remove": ["subject"]}}
 They win over the rule and over the old site's tags.
 
-Never fails the build: any error leaves episodes-index.json as it was.
+It also copies the tags into episodes/_corpus.json as "Subject Tags", which
+the episode pages' Related episodes read.
+
+Never fails the build: any error leaves the files as they were.
 """
 
 import json
@@ -224,6 +227,21 @@ def main():
 
     with open(INDEX_PATH, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, separators=(",", ":"))
+
+    # The episode pages' Related episodes read the corpus, not the index:
+    # give each corpus row the same tags as "Subject Tags" (2026-12-03).
+    corpus_path = os.path.join(EP_DIR, "_corpus.json")
+    if os.path.exists(corpus_path):
+        tags_by_slug = {e["slug"]: e["tags"] for e in index["episodes"]}
+        with open(corpus_path, encoding="utf-8") as fh:
+            corpus = json.load(fh)
+        for rec in corpus.get("records", []):
+            f = rec.get("fields") or {}
+            t = tags_by_slug.get(f.get("Slug"))
+            if t:
+                f["Subject Tags"] = t
+        with open(corpus_path, "w", encoding="utf-8") as fh:
+            json.dump(corpus, fh, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     tagged = sum(1 for e in index["episodes"] if e["tags"])
     print(f"Subject tags: {added} added, {tagged} of {len(index['episodes'])} episodes tagged")
 
