@@ -43,8 +43,35 @@ def norm(w):
     return re.sub(r"[^a-z0-9]", "", w.lower().replace("’", "'"))
 
 
+CUE = re.compile(r"^(?:(\d+):)?(\d+):(\d+(?:[.,]\d+)?)\s*-->\s*(?:(\d+):)?(\d+):(\d+(?:[.,]\d+)?)", re.M)
+
+
+def cue_words(txt):
+    out = []
+    hits = list(CUE.finditer(txt))
+    for k, m in enumerate(hits):
+        g = m.groups()
+        t0 = int(g[0] or 0) * 3600 + int(g[1]) * 60 + float(g[2].replace(",", "."))
+        t1 = int(g[3] or 0) * 3600 + int(g[4]) * 60 + float(g[5].replace(",", "."))
+        end = hits[k + 1].start() if k + 1 < len(hits) else len(txt)
+        lines = [l for l in txt[m.end():end].splitlines() if l.strip() and not l.strip().isdigit()]
+        seg = re.sub(r"<[^>]+>", " ", " ".join(lines))
+        ws = [w for w in (norm(x) for x in seg.split()) if w]
+        for i, w in enumerate(ws):
+            out.append((t0 + (t1 - t0) * i / max(1, len(ws)), w))
+    # rolling captions repeat words: drop a word equal to one of the previous 12
+    ded = []
+    for t, w in out:
+        if len(ded) >= 3 and any(ded[-j][1] == w for j in range(1, 2)):
+            continue
+        ded.append((t, w))
+    return ded
+
+
 def words(txt):
     """List of (time, word): each stamp's text spread evenly to the next stamp."""
+    if CUE.search(txt):
+        return cue_words(txt)
     hits = list(STAMP.finditer(txt))
     out = []
     for k, m in enumerate(hits):
@@ -113,10 +140,13 @@ def main():
             PC = json.loads(f.get("Plus Chapters JSON") or "[]")
             ft = (f.get("Transcript File") or [{}])[0]
             pt = (f.get("Plus Transcript File") or [{}])[0]
-            if not ft.get("url") or not pt.get("url"):
-                raise ValueError("missing transcript: free %s, plus %s" % (bool(ft.get("url")), bool(pt.get("url"))))
+            if not ft.get("url"):
+                raise ValueError("missing free transcript")
             ftx = get(ft["url"], False).decode("utf-8-sig", "replace")
-            ptx = get(pt["url"], False).decode("utf-8-sig", "replace")
+            if pt.get("url"):
+                ptx = get(pt["url"], False).decode("utf-8-sig", "replace")
+            else:
+                raise ValueError("missing plus transcript")
             head = lambda t: [l.strip()[:70] for l in t.splitlines() if l.strip()][:6]
             item["fhead"], item["phead"] = head(ftx), head(ptx)
             item["files"] = [ft.get("filename"), pt.get("filename")]
