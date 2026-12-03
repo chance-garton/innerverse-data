@@ -1,0 +1,29 @@
+name: Chapter align (read only)
+
+# Temporary analysis for the members' free-chapter title rebuild. Runs only on
+# pushes to its own branch, writes nothing to Airtable, keeps the plan as an
+# artifact. Delete the branch when the rebuild is done.
+on:
+  push:
+    branches: [claude/chapter-align]
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Align
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+        run: python scripts/chapter_align.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chapter-align
+          path: chapter-align-out/
