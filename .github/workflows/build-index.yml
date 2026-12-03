@@ -6,6 +6,7 @@ on:
     - cron: "0 9 * * *"
   workflow_dispatch:        # lets you run it by hand from the Actions tab
   push:
+    branches: [main]   # a pushed draft branch must not rebuild and commit the index onto itself
     paths:
       - "scripts/build_index.py"
       - "scripts/build_plus_index.py"
