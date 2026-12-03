@@ -114,9 +114,14 @@ def main():
             ft = (f.get("Transcript File") or [{}])[0]
             pt = (f.get("Plus Transcript File") or [{}])[0]
             if not ft.get("url") or not pt.get("url"):
-                raise ValueError("missing transcript")
-            fw = words(get(ft["url"], False).decode("utf-8-sig", "replace"))
-            pw = words(get(pt["url"], False).decode("utf-8-sig", "replace"))
+                raise ValueError("missing transcript: free %s, plus %s" % (bool(ft.get("url")), bool(pt.get("url"))))
+            ftx = get(ft["url"], False).decode("utf-8-sig", "replace")
+            ptx = get(pt["url"], False).decode("utf-8-sig", "replace")
+            head = lambda t: [l.strip()[:70] for l in t.splitlines() if l.strip()][:6]
+            item["fhead"], item["phead"] = head(ftx), head(ptx)
+            item["files"] = [ft.get("filename"), pt.get("filename")]
+            fw, pw = words(ftx), words(ptx)
+            item["words"] = [len(fw), len(pw)]
             P = pairs(fw, pw)
             item["phrasePairs"] = len(P)
             bt = {b["title"]: b["seek"] for b in B}
