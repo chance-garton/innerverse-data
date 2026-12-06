@@ -1,0 +1,58 @@
+name: Build shorts list
+
+# Reels in the app and on the website (2026-12-06): scripts/build_shorts.py reads the
+# channel's Shorts feed and each new Short's page, matches it to its full episode, and
+# writes shorts.json. Every 3 hours, so a new Short shows up the same day.
+# On any branch but main it only builds and keeps the result as a run artifact.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/build_shorts.py"
+      - "data/shorts-overrides.json"
+      - "data/shorts-seed.json"
+      - ".github/workflows/shorts.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build shorts.json
+        run: python scripts/build_shorts.py
+
+      - name: Keep the result (branches)
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: shorts
+          path: |
+            shorts.json
+            data/shorts-work.json
+
+      - name: Commit if changed (main only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name  "innerverse-index-bot"
+          git config user.email "actions@github.com"
+          git add -A shorts.json data/shorts-work.json
+          if git diff --cached --quiet; then
+            echo "No change to the shorts list."
+          else
+            git commit -m "Rebuild shorts list ($(date -u +%Y-%m-%d))"
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          fi

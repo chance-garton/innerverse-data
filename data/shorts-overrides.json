@@ -1,0 +1,4 @@
+{
+ "note": "Hand fixes for the Reels list. Key = the Short's YouTube id. {\"episode\": \"<free slug>\"} sets its full episode, {\"episode\": \"\"} means none, {\"hide\": true} keeps it out of the app and site.",
+ "shorts": {}
+}
