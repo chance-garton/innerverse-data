@@ -64,6 +64,7 @@ SHOWS = {
     "marvelous demystifiers",
     "chance guest spots",
     "innerverse plus+",
+    "inner circle",  # 2026-12-07: Chance's members-only solo podcast, a selectable show on /plus
 }
 
 # "Redundant" /plus entries: free-only episodes that had a /plus page for
