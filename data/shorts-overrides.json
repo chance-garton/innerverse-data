@@ -1,4 +1,104 @@
 {
  "note": "Hand fixes for the Reels list. Key = the Short's YouTube id. {\"episode\": \"<free slug>\"} sets its full episode, {\"episode\": \"\"} means none, {\"sessions\": true} sends it to the Biofield Tuning sessions page, {\"hide\": true} keeps it out of the app and site.",
- "shorts": {}
+ "shorts": {
+  "jthqLoZsOS0": {
+   "episode": "inner-whirled-28"
+  },
+  "XXK3BFUHLs0": {
+   "episode": "atoms-dont-exist"
+  },
+  "Y9OZipx6uEE": {
+   "episode": "tartaria-chance-garton-fkn"
+  },
+  "nUt9sRRQCHI": {
+   "episode": "meg-moonbeam"
+  },
+  "oW-ewXJshJ8": {
+   "episode": "inner-whirled-26"
+  },
+  "jFCUjg6kWYU": {
+   "episode": "golden-orphism-book"
+  },
+  "y5o37xV6pe8": {
+   "episode": "baals-pyramid-scheme"
+  },
+  "pBRZPfBQQiA": {
+   "episode": "topher-gardner-elementals-gathering"
+  },
+  "I7MDgUZsg1c": {
+   "episode": "mike-winner-ai"
+  },
+  "79MGvCG3-vc": {
+   "episode": "mike-winner-ai"
+  },
+  "06kEkvueRvk": {
+   "episode": "edith-ubuntu-chan"
+  },
+  "0MhCIW_nCrE": {
+   "episode": "inner-whirled-19"
+  },
+  "gTqRUK6zQP0": {
+   "episode": "inner-whirled-19"
+  },
+  "DA_WTG7C8bg": {
+   "episode": "marizelle-arce-2026"
+  },
+  "A3aD6QlIWK8": {
+   "episode": "chronspiracists-cosmic-egg"
+  },
+  "zWtmZOQiwQQ": {
+   "episode": "marizelle-arce-2026"
+  },
+  "WhUKxqDRDWo": {
+   "episode": "resonature"
+  },
+  "XZVrJYAlx8g": {
+   "episode": "topher-gardner-elementals-gathering"
+  },
+  "gLk-8CLAIik": {
+   "episode": "inner-whirled-3"
+  },
+  "8_dM0CcBw08": {
+   "episode": "steve-falconer-scamtarctica"
+  },
+  "iU0sslgSeVw": {
+   "episode": "inner-whirled-7"
+  },
+  "B2uvA6WEAOc": {
+   "episode": "abraham-and-sarah-decoded"
+  },
+  "CGlzaroifwc": {
+   "episode": "vibe-rant-154"
+  },
+  "mpU-s9QGAbI": {
+   "episode": "crrow777-acceptable-year"
+  },
+  "MNTDY4UDvUM": {
+   "episode": "jacob-diaz-undercover-virologist"
+  },
+  "6GAatlMVohc": {
+   "episode": "matthew-wood-shamanic-herbal"
+  },
+  "MeT0ZYgzbMA": {
+   "episode": "robert-fludd-marty-leeds-steven-young"
+  },
+  "q6RRyd0jfQw": {
+   "episode": "vibe-rant-154"
+  },
+  "WmrR36WzdL0": {
+   "episode": "marvelous-demystifiers-19"
+  },
+  "xtcRMekrsTQ": {
+   "episode": "marvelous-demystifiers-19"
+  },
+  "vxhJ_bdruko": {
+   "sessions": true
+  },
+  "pixvTzlGJfw": {
+   "episode": "kyle-denton-herbal-dentistry"
+  },
+  "7sxhRoqHV2w": {
+   "sessions": true
+  }
+ }
 }
