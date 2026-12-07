@@ -138,6 +138,11 @@ def main():
     # episodes: which slug owns each YouTube video, and the guest list for the fallback
     index = load(os.path.join(ROOT, "episodes-index.json"), {}).get("episodes", [])
     listed = {e["slug"]: e for e in index}
+    # members-only episodes with no free page (Inner Circle): a Short can link there too (2026-12-07)
+    plus_only = {}
+    for e in load(os.path.join(ROOT, "plus-index.json"), {}).get("episodes", []):
+        if e.get("slug") and e["slug"] not in listed and (e.get("freeSlug") or e["slug"]) not in listed:
+            plus_only[e["slug"]] = dict(e, title=re.sub(r"\s*\(PLUS\)\s*$", "", e.get("title") or ""))
     by_video = {}
     for f in glob.glob(os.path.join(ROOT, "episodes", "*.json")):
         slug = os.path.basename(f)[:-5]
@@ -235,7 +240,7 @@ def main():
                     if re.search(r"\b" + re.escape(g.lower()) + r"\b", text):
                         ep, how = min(guests[g], key=lambda e: day_gap(e.get("date"), made))["slug"], "guest"
                         break
-        e = listed.get(ep) if ep else None
+        e = (listed.get(ep) or plus_only.get(ep)) if ep else None
         # a Short about Biofield Tuning sessions with no episode leads to the sessions page instead
         txt = (s.get("title", "") + " " + s.get("desc", "")).lower()
         sessions = bool(o.get("sessions")) or ((not e) and "biofield" in txt and bool(
@@ -249,6 +254,7 @@ def main():
             "episodeTitle": e["title"] if e else "",
             "match": how if e else "",
             "sessions": sessions,
+            **({"plusOnly": True} if e and ep in plus_only else {}),
         })
     rows.sort(key=lambda r: (r["date"], r["id"]), reverse=True)
 
