@@ -65,10 +65,13 @@ def yt_id(url):
 
 
 def clean_title(t):
-    # hashtags are for YouTube search, not for a card ("#shorts", "#astrology")
-    t = re.sub(r"(?:\s*#[\wÀ-ɏ]+)+\s*$", "", t or "").strip()
-    t = re.sub(r"\s+#[\w]+(?=\s)", "", t)
-    return re.sub(r"\s{2,}", " ", t).strip() or (t or "").strip()
+    # hashtags are for YouTube search, not for a card: a run of them at the end goes ("#shorts #astrology"),
+    # one inside the sentence keeps its word ("What #Plants and #Herbs" reads "What Plants and Herbs")
+    t = (t or "").strip()
+    t = re.sub(r"(?:[\s,]*#\w+)+[\s,]*$", "", t)
+    t = re.sub(r"#(\w+)", r"\1", t)
+    t = re.sub(r"\s*[–—]\s*", ", ", t)  # no em or en dashes reach a card
+    return re.sub(r"\s{2,}", " ", t).strip(" ,")
 
 
 def read_feed():
@@ -110,6 +113,13 @@ def read_page(vid):
     if not info.get("title") and not info.get("date"):
         raise RuntimeError("page had no video details (blocked or removed)")
     return info
+
+
+def day_gap(a, b):
+    try:
+        return abs((datetime.fromisoformat((a or "")[:10]) - datetime.fromisoformat((b or "")[:10])).days)
+    except ValueError:
+        return 99999
 
 
 def iso_utc(s):
@@ -160,10 +170,14 @@ def main():
 
     now = datetime.now(timezone.utc)
     pages = fails = 0
+
+    # a "related video" that is not one of the episodes is YouTube's own suggestion, not Chance's link
+    def has_episode(x):
+        return bool(x.get("related")) and x["related"] in by_video
     for s in sorted(have.values(), key=lambda x: x.get("date") or "9999", reverse=True):
         checked = iso_utc(s.get("checked") or "")
         made = iso_utc(s.get("date") or "")
-        due = (not checked) or (not s.get("related") and made and now - made < timedelta(days=60)
+        due = (not checked) or (not has_episode(s) and made and now - made < timedelta(days=60)
                                 and now - checked > timedelta(days=RECHECK_DAYS))
         if not due or pages >= MAX_PAGES:
             continue
@@ -203,15 +217,29 @@ def main():
         elif s.get("related") and s["related"] in by_video:
             ep, how = by_video[s["related"]], "related"
         else:
-            text = (s.get("title", "") + " " + s.get("desc", "")).lower()
-            made = (s.get("date") or "")[:10]
-            for g in sorted(guests, key=len, reverse=True):
-                if re.search(r"\b" + re.escape(g.lower()) + r"\b", text):
-                    eps = sorted(guests[g], key=lambda e: e.get("date") or "")
-                    before = [e for e in eps if (e.get("date") or "") <= made] if made else []
-                    ep, how = (before[-1] if before else eps[-1])["slug"], "guest"
+            desc = s.get("desc", "")
+            # a link to the full episode in the description (YouTube or the site)
+            for v in re.findall(r"(?:youtu\.be/|[?&]v=|/live/|/embed/)([\w-]{11})", desc):
+                if v in by_video:
+                    ep, how = by_video[v], "link"
                     break
+            if not ep:
+                for sl in re.findall(r"innerversepodcast\.com/(?:episodes|plus)/([\w-]+)", desc):
+                    if sl in listed:
+                        ep, how = sl, "link"
+                        break
+            if not ep:
+                text = (s.get("title", "") + " " + desc).lower()
+                made = (s.get("date") or "")[:10]
+                for g in sorted(guests, key=len, reverse=True):
+                    if re.search(r"\b" + re.escape(g.lower()) + r"\b", text):
+                        ep, how = min(guests[g], key=lambda e: day_gap(e.get("date"), made))["slug"], "guest"
+                        break
         e = listed.get(ep) if ep else None
+        # a Short about Biofield Tuning sessions with no episode leads to the sessions page instead
+        txt = (s.get("title", "") + " " + s.get("desc", "")).lower()
+        sessions = bool(o.get("sessions")) or ((not e) and "biofield" in txt and bool(
+            re.search(r"\b(book|booking|session|sessions|calendly|ceremony|discount|code)\b", txt)))
         rows.append({
             "id": s["id"],
             "title": clean_title(s.get("title", "")),
@@ -220,6 +248,7 @@ def main():
             "episode": ep if e else "",
             "episodeTitle": e["title"] if e else "",
             "match": how if e else "",
+            "sessions": sessions,
         })
     rows.sort(key=lambda r: (r["date"], r["id"]), reverse=True)
 

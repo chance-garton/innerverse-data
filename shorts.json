@@ -1,7 +1,7 @@
 {
-"generated":"2026-12-07T00:06:04Z",
+"generated":"2026-12-07T00:09:06Z",
 "count":177,
-"matched":130,
+"matched":140,
 "shorts":[
 {
 "id":"HQErfLsWgrw",
@@ -10,7 +10,8 @@
 "seconds":23,
 "episode":"the-empire-of-baal-2",
 "episodeTitle":"The Empire of Baal Part 2: The Celts, Beltane & the Phoenician Connection",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"guNvkHb93Sg",
@@ -19,7 +20,8 @@
 "seconds":48,
 "episode":"astrotheology-101",
 "episodeTitle":"What Connects Christianity, Tarot & the Stars? Astrotheology 101 with Chance Garton & Meg Moonbeam",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"a8lueh1YBcY",
@@ -28,7 +30,8 @@
 "seconds":29,
 "episode":"matt-landman-satan-sun-dimming",
 "episodeTitle":"They Named a Sun-Dimming Experiment SATAN | Matt Landman",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"pixvTzlGJfw",
@@ -37,7 +40,8 @@
 "seconds":44,
 "episode":"astroherbalism-scorpio",
 "episodeTitle":"Scorpio Herbs: Boundary Medicine of Death & Rebirth | Astro-Herbalism",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"alNcJz5bMB8",
@@ -46,7 +50,8 @@
 "seconds":41,
 "episode":"matt-landman-satan-sun-dimming",
 "episodeTitle":"They Named a Sun-Dimming Experiment SATAN | Matt Landman",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"2wtxRsvP-vw",
@@ -55,7 +60,8 @@
 "seconds":59,
 "episode":"matt-landman-satan-sun-dimming",
 "episodeTitle":"They Named a Sun-Dimming Experiment SATAN | Matt Landman",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"oJtSDg9fk-U",
@@ -64,7 +70,8 @@
 "seconds":43,
 "episode":"what-is-biofield-tuning",
 "episodeTitle":"Biofield Tuning Sessions & Tuning Fork Sound Healing Explained",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"o4kezWadQVY",
@@ -73,7 +80,8 @@
 "seconds":57,
 "episode":"dawn-lester-terrain-parenting",
 "episodeTitle":"What Really Makes Kids Sick? Dawn Lester on Terrain Parenting",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"zQsvOGjmB2s",
@@ -82,7 +90,8 @@
 "seconds":56,
 "episode":"what-is-biofield-tuning",
 "episodeTitle":"Biofield Tuning Sessions & Tuning Fork Sound Healing Explained",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"d0d_NLfFtaw",
@@ -91,7 +100,8 @@
 "seconds":33,
 "episode":"what-is-biofield-tuning",
 "episodeTitle":"Biofield Tuning Sessions & Tuning Fork Sound Healing Explained",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"I0-yhFNHp-0",
@@ -100,7 +110,8 @@
 "seconds":18,
 "episode":"kyle-denton-herbal-dentistry",
 "episodeTitle":"The Tooth Truths Most Dentists Won't Admit, with Kyle Denton of Tippecanoe Herbs",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"KFQ_DOrxHwo",
@@ -109,16 +120,18 @@
 "seconds":58,
 "episode":"astrotheology-101",
 "episodeTitle":"What Connects Christianity, Tarot & the Stars? Astrotheology 101 with Chance Garton & Meg Moonbeam",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"rDynWTtiUQg",
 "title":"Fear is a clue that they're lying to you",
 "date":"2026-09-28",
 "seconds":37,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"nathanoakley1980",
+"episodeTitle":"Nathan Oakley: Why the Globe Needs a Flat Earth",
+"match":"link",
+"sessions":false
 },
 {
 "id":"mv5b814SZss",
@@ -127,7 +140,8 @@
 "seconds":59,
 "episode":"nathanoakley1980",
 "episodeTitle":"Nathan Oakley: Why the Globe Needs a Flat Earth",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"jthqLoZsOS0",
@@ -136,16 +150,18 @@
 "seconds":44,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"7sxhRoqHV2w",
 "title":"“The Change Was Immediate” | Her Biofield Tuning Experience",
 "date":"2026-08-11",
 "seconds":60,
-"episode":"nuke-hoax",
-"episodeTitle":"Are Nuclear Bombs Real? Tamara Sheville and Brandon Thomas Decode the Nuke Hoax",
-"match":"guest"
+"episode":"tamara-sheville",
+"episodeTitle":"Can You Prove Earth Is Round? Tamara Sheville's Level Plane Poems",
+"match":"guest",
+"sessions":false
 },
 {
 "id":"LbOkXGHZHbo",
@@ -154,7 +170,8 @@
 "seconds":34,
 "episode":"atoms-dont-exist",
 "episodeTitle":"You Can't Prove Atoms Exist, w/ PhD Steven Young (Hedflux) & Marty Leeds (Gnostic Academy)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"XXK3BFUHLs0",
@@ -163,7 +180,8 @@
 "seconds":23,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"G59q2Tj79Yo",
@@ -172,7 +190,8 @@
 "seconds":24,
 "episode":"atoms-dont-exist",
 "episodeTitle":"You Can't Prove Atoms Exist, w/ PhD Steven Young (Hedflux) & Marty Leeds (Gnostic Academy)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"Y9OZipx6uEE",
@@ -181,7 +200,8 @@
 "seconds":26,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"EueKv768r9U",
@@ -190,7 +210,8 @@
 "seconds":28,
 "episode":"inner-whirled-27",
 "episodeTitle":"They Lied About Tartaria: Insane Asylums and the 1800s Reset Evidence Explained",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"eNbYmZVCK9U",
@@ -199,7 +220,8 @@
 "seconds":35,
 "episode":"inner-whirled-27",
 "episodeTitle":"They Lied About Tartaria: Insane Asylums and the 1800s Reset Evidence Explained",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"68Yd-LuaM_s",
@@ -208,7 +230,8 @@
 "seconds":60,
 "episode":"inner-whirled-27",
 "episodeTitle":"They Lied About Tartaria: Insane Asylums and the 1800s Reset Evidence Explained",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"WCwrFi1PEw0",
@@ -217,7 +240,8 @@
 "seconds":37,
 "episode":"meg-moonbeam",
 "episodeTitle":"Secret Superpowers In Your Chart: Chiron, Natal Eclipses, & Advanced Astrology with Meg Moonbeam",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"FYa07vqUxWc",
@@ -226,7 +250,8 @@
 "seconds":51,
 "episode":"meg-moonbeam",
 "episodeTitle":"Secret Superpowers In Your Chart: Chiron, Natal Eclipses, & Advanced Astrology with Meg Moonbeam",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"nUt9sRRQCHI",
@@ -235,7 +260,8 @@
 "seconds":28,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"eJRcyubak3s",
@@ -244,7 +270,8 @@
 "seconds":60,
 "episode":"meg-moonbeam",
 "episodeTitle":"Secret Superpowers In Your Chart: Chiron, Natal Eclipses, & Advanced Astrology with Meg Moonbeam",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"avO0Hwxa1eI",
@@ -253,7 +280,8 @@
 "seconds":32,
 "episode":"astroherbalism-cancer",
 "episodeTitle":"Cancer Season Herbs: Linden, Willow, Marshmallow, Aloe | Astro Herbalism",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"oW-ewXJshJ8",
@@ -262,7 +290,8 @@
 "seconds":38,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"wXqda93xvwg",
@@ -271,7 +300,8 @@
 "seconds":41,
 "episode":"chris-crutchfield",
 "episodeTitle":"The Internet of Bodies Wants To Hijack Your Biofield | Chris Crutchfield, Biopsy of a Psyop, 67",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"2CsPMCf-XGU",
@@ -280,7 +310,8 @@
 "seconds":28,
 "episode":"chris-crutchfield",
 "episodeTitle":"The Internet of Bodies Wants To Hijack Your Biofield | Chris Crutchfield, Biopsy of a Psyop, 67",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"bH7fpfjygUM",
@@ -289,7 +320,8 @@
 "seconds":21,
 "episode":"chris-crutchfield",
 "episodeTitle":"The Internet of Bodies Wants To Hijack Your Biofield | Chris Crutchfield, Biopsy of a Psyop, 67",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"jFCUjg6kWYU",
@@ -298,7 +330,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"IrIzQOcEBas",
@@ -307,7 +340,8 @@
 "seconds":28,
 "episode":"jason-quitt-shining-island",
 "episodeTitle":"The Real Atlantis: Fall of the Pole Star & World Cataclysms | Jason Quitt on The Shining Island",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"VpugJtCfNjE",
@@ -316,7 +350,8 @@
 "seconds":31,
 "episode":"jason-quitt-shining-island",
 "episodeTitle":"The Real Atlantis: Fall of the Pole Star & World Cataclysms | Jason Quitt on The Shining Island",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"X6ZVHei8k2M",
@@ -325,7 +360,8 @@
 "seconds":26,
 "episode":"jason-quitt-shining-island",
 "episodeTitle":"The Real Atlantis: Fall of the Pole Star & World Cataclysms | Jason Quitt on The Shining Island",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"hcaOW9fFDaY",
@@ -334,16 +370,18 @@
 "seconds":58,
 "episode":"jason-quitt-shining-island",
 "episodeTitle":"The Real Atlantis: Fall of the Pole Star & World Cataclysms | Jason Quitt on The Shining Island",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"QbznsrAoAug",
 "title":"The heresy of independent thought 🧠",
 "date":"2026-06-02",
 "seconds":33,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"revelation-mind-war-inner-whirled-23",
+"episodeTitle":"The Bible's Scariest Book Is a Forgery: Revelation Mind War",
+"match":"link",
+"sessions":false
 },
 {
 "id":"9XB4-XYZGDw",
@@ -352,7 +390,8 @@
 "seconds":39,
 "episode":"mike-winner-ai",
 "episodeTitle":"The AI Mirror: Decoding the Black Magic of Artificial Intelligence | Mike Winner (TerrainTV)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"g7mgpCA4gtw",
@@ -361,7 +400,8 @@
 "seconds":30,
 "episode":"mike-winner-ai",
 "episodeTitle":"The AI Mirror: Decoding the Black Magic of Artificial Intelligence | Mike Winner (TerrainTV)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"hBAHHdx70Rs",
@@ -370,7 +410,8 @@
 "seconds":59,
 "episode":"12-gates-new-jerusalem-zodiac-inner-whirled-22",
 "episodeTitle":"The Manger Cave, the Virgin Mary and the 12 Zodiac Gates of New Jerusalem",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"5X2N7UOamFM",
@@ -379,7 +420,8 @@
 "seconds":56,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":true
 },
 {
 "id":"jzzp9aOQKRk",
@@ -388,7 +430,8 @@
 "seconds":59,
 "episode":"symbolic-studies-wheel",
 "episodeTitle":"Mario Garza (Symbolic Studies) | The Wheel, the Bull, and the Chariot That Doesn’t Move",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"AhF0nVGSANw",
@@ -397,7 +440,8 @@
 "seconds":60,
 "episode":"symbolic-studies-wheel",
 "episodeTitle":"Mario Garza (Symbolic Studies) | The Wheel, the Bull, and the Chariot That Doesn’t Move",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"84Mo1cn1J4U",
@@ -406,7 +450,8 @@
 "seconds":57,
 "episode":"symbolic-studies-wheel",
 "episodeTitle":"Mario Garza (Symbolic Studies) | The Wheel, the Bull, and the Chariot That Doesn’t Move",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"8xpYcsY2T40",
@@ -415,7 +460,8 @@
 "seconds":60,
 "episode":"the-empire-of-baal-2",
 "episodeTitle":"The Empire of Baal Part 2: The Celts, Beltane & the Phoenician Connection",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"NRH94qH2eBI",
@@ -424,16 +470,18 @@
 "seconds":60,
 "episode":"the-empire-of-baal-2",
 "episodeTitle":"The Empire of Baal Part 2: The Celts, Beltane & the Phoenician Connection",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"cslVw3yadG0",
-"title":"Pay Baal — The Bull God Inside Everyday English",
+"title":"Pay Baal, The Bull God Inside Everyday English",
 "date":"2026-05-05",
 "seconds":60,
 "episode":"the-empire-of-baal-2",
 "episodeTitle":"The Empire of Baal Part 2: The Celts, Beltane & the Phoenician Connection",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"Ok0g8HJfxdQ",
@@ -442,7 +490,8 @@
 "seconds":59,
 "episode":"liev-dalton-beyond-terrain",
 "episodeTitle":"Liev Dalton | Beyond Germ Theory: Terrain Medicine, Trauma & the Healing Trap",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"oNxxeZFpa_M",
@@ -451,7 +500,8 @@
 "seconds":60,
 "episode":"liev-dalton-beyond-terrain",
 "episodeTitle":"Liev Dalton | Beyond Germ Theory: Terrain Medicine, Trauma & the Healing Trap",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"CZkLEE--jXM",
@@ -460,7 +510,8 @@
 "seconds":60,
 "episode":"liev-dalton-beyond-terrain",
 "episodeTitle":"Liev Dalton | Beyond Germ Theory: Terrain Medicine, Trauma & the Healing Trap",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"C04oTa8lWvQ",
@@ -469,7 +520,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":true
 },
 {
 "id":"lPe7D2qcTmI",
@@ -478,7 +530,8 @@
 "seconds":60,
 "episode":"liev-dalton-beyond-terrain",
 "episodeTitle":"Liev Dalton | Beyond Germ Theory: Terrain Medicine, Trauma & the Healing Trap",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"oZH-cjYecYw",
@@ -487,7 +540,8 @@
 "seconds":60,
 "episode":"baals-pyramid-scheme",
 "episodeTitle":"Ba'al's Pyramid Scheme, Fake History & The Hidden Empire | Chance Garton on Forbidden Knowledge News",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"yqqhb62GpfE",
@@ -496,7 +550,8 @@
 "seconds":60,
 "episode":"baals-pyramid-scheme",
 "episodeTitle":"Ba'al's Pyramid Scheme, Fake History & The Hidden Empire | Chance Garton on Forbidden Knowledge News",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"y5o37xV6pe8",
@@ -505,7 +560,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"pBRZPfBQQiA",
@@ -514,7 +570,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"I7MDgUZsg1c",
@@ -523,7 +580,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"79MGvCG3-vc",
@@ -532,7 +590,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"_de2Z0yKSJE",
@@ -541,7 +600,8 @@
 "seconds":60,
 "episode":"inner-whirled-20",
 "episodeTitle":"Mary In the Old Testament, Virgo at the Red Sea, & Rev. Taylor's Persecution",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"3grmcXHUpek",
@@ -550,7 +610,8 @@
 "seconds":60,
 "episode":"inner-whirled-20",
 "episodeTitle":"Mary In the Old Testament, Virgo at the Red Sea, & Rev. Taylor's Persecution",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"7HlfPe6ad0s",
@@ -559,7 +620,8 @@
 "seconds":60,
 "episode":"edith-ubuntu-chan",
 "episodeTitle":"Your 6th Sense Is Your 1st Sense: Edith Ubuntu Chan on the New Luminous Human and Psychic Children",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"06kEkvueRvk",
@@ -568,7 +630,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"R-6GtedRfUU",
@@ -577,7 +640,8 @@
 "seconds":60,
 "episode":"edith-ubuntu-chan",
 "episodeTitle":"Your 6th Sense Is Your 1st Sense: Edith Ubuntu Chan on the New Luminous Human and Psychic Children",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"0MhCIW_nCrE",
@@ -586,7 +650,8 @@
 "seconds":56,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"KonkfQUrWpw",
@@ -595,7 +660,8 @@
 "seconds":57,
 "episode":"inner-whirled-19",
 "episodeTitle":"Baal: The Universal Priesthood of Bull, Lord, and Bullion | Bible Etymology Decoded",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"0LWVrnJGqyU",
@@ -604,7 +670,8 @@
 "seconds":60,
 "episode":"inner-whirled-19",
 "episodeTitle":"Baal: The Universal Priesthood of Bull, Lord, and Bullion | Bible Etymology Decoded",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"gTqRUK6zQP0",
@@ -613,7 +680,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"Xb3kieDiv-E",
@@ -622,7 +690,8 @@
 "seconds":60,
 "episode":"inner-whirled-19",
 "episodeTitle":"Baal: The Universal Priesthood of Bull, Lord, and Bullion | Bible Etymology Decoded",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"DA_WTG7C8bg",
@@ -631,7 +700,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"v-8DHN30hmU",
@@ -640,7 +710,8 @@
 "seconds":60,
 "episode":"resonature",
 "episodeTitle":"Integrating Fields - The Biofield, Herbalism and Divination with Chance Garton on Resonature Podcast (Kyle Denton)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"A3aD6QlIWK8",
@@ -649,7 +720,8 @@
 "seconds":57,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"hVGwPz1rXQE",
@@ -658,7 +730,8 @@
 "seconds":59,
 "episode":"marizelle-arce-2026",
 "episodeTitle":"The Black Death Wasn't a Plague: Dr. Marizelle Arce on Germ Theory, Pleomorphism & Medical History",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"zWtmZOQiwQQ",
@@ -667,7 +740,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"WhUKxqDRDWo",
@@ -676,7 +750,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"UpDje6QLVOg",
@@ -685,16 +760,18 @@
 "seconds":60,
 "episode":"marizelle-arce-2026",
 "episodeTitle":"The Black Death Wasn't a Plague: Dr. Marizelle Arce on Germ Theory, Pleomorphism & Medical History",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"2096B3zwpo4",
 "title":"The Most INSANE Part of Moses' Story",
 "date":"2026-03-28",
 "seconds":60,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"inner-whirled-18",
+"episodeTitle":"The Astrotheology of Moses and Aaron: Hydrolatry, the Dog Star, and the Bible's Priesthood Lineage",
+"match":"link",
+"sessions":false
 },
 {
 "id":"tSEKZQJt7NY",
@@ -703,7 +780,8 @@
 "seconds":60,
 "episode":"inner-whirled-18",
 "episodeTitle":"The Astrotheology of Moses and Aaron: Hydrolatry, the Dog Star, and the Bible's Priesthood Lineage",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"XZVrJYAlx8g",
@@ -712,7 +790,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"rt7tj2BxmOE",
@@ -721,7 +800,8 @@
 "seconds":60,
 "episode":"inner-whirled-18",
 "episodeTitle":"The Astrotheology of Moses and Aaron: Hydrolatry, the Dog Star, and the Bible's Priesthood Lineage",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"ve6q5Gpc0XU",
@@ -730,7 +810,8 @@
 "seconds":60,
 "episode":"vibe-rant-158-eileen-mckusick",
 "episodeTitle":"Can We Tune Into God? Exploring The Divine Field of Consciousness w/ Eileen McKusick, Topher & Kyle",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"stVb-5AviSc",
@@ -739,7 +820,8 @@
 "seconds":60,
 "episode":"nuke-hoax",
 "episodeTitle":"Are Nuclear Bombs Real? Tamara Sheville and Brandon Thomas Decode the Nuke Hoax",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"42RlYdxtVs4",
@@ -748,7 +830,8 @@
 "seconds":60,
 "episode":"nuke-hoax",
 "episodeTitle":"Are Nuclear Bombs Real? Tamara Sheville and Brandon Thomas Decode the Nuke Hoax",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"j-UE-tB0s8Q",
@@ -757,7 +840,8 @@
 "seconds":60,
 "episode":"nuke-hoax",
 "episodeTitle":"Are Nuclear Bombs Real? Tamara Sheville and Brandon Thomas Decode the Nuke Hoax",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"i7K4dfjtSuU",
@@ -766,7 +850,8 @@
 "seconds":60,
 "episode":"nuke-hoax",
 "episodeTitle":"Are Nuclear Bombs Real? Tamara Sheville and Brandon Thomas Decode the Nuke Hoax",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"5Qu0O1VMgTQ",
@@ -775,16 +860,18 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":true
 },
 {
 "id":"JMk1JWLWazY",
 "title":"They Lied About the Trinity…",
 "date":"2026-03-18",
 "seconds":60,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"inner-whirled-17-moses",
+"episodeTitle":"Moses and the Universal Myth of the World Reset",
+"match":"link",
+"sessions":false
 },
 {
 "id":"F17ZKVC_sas",
@@ -793,25 +880,28 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":true
 },
 {
 "id":"mGisddXM0qg",
 "title":"The Hidden Symbol Behind Ash Wednesday (Most Christians Don’t Know This)",
 "date":"2026-03-16",
 "seconds":60,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"inner-whirled-17-moses",
+"episodeTitle":"Moses and the Universal Myth of the World Reset",
+"match":"link",
+"sessions":false
 },
 {
 "id":"1xrsbgHG5jQ",
 "title":"Baptism Is Water Worship (Hydrolotry)",
 "date":"2026-03-13",
 "seconds":60,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"inner-whirled-17-moses",
+"episodeTitle":"Moses and the Universal Myth of the World Reset",
+"match":"link",
+"sessions":false
 },
 {
 "id":"liOJ8wXHr68",
@@ -820,7 +910,8 @@
 "seconds":60,
 "episode":"inner-whirled-17-moses",
 "episodeTitle":"Moses and the Universal Myth of the World Reset",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"vxhJ_bdruko",
@@ -829,7 +920,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"NkOM2Nufpig",
@@ -838,7 +930,8 @@
 "seconds":60,
 "episode":"nicholas-leach",
 "episodeTitle":"Germ Theory Is the Conspiracy: Nicholas Leach on Terrain Biology, the Biofield and Real Healing",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"RdB9K29Mlys",
@@ -847,7 +940,8 @@
 "seconds":60,
 "episode":"nicholas-leach",
 "episodeTitle":"Germ Theory Is the Conspiracy: Nicholas Leach on Terrain Biology, the Biofield and Real Healing",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"FpqW8HRdyvE",
@@ -856,7 +950,8 @@
 "seconds":60,
 "episode":"nicholas-leach",
 "episodeTitle":"Germ Theory Is the Conspiracy: Nicholas Leach on Terrain Biology, the Biofield and Real Healing",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"UaVzBLpthrs",
@@ -865,7 +960,8 @@
 "seconds":60,
 "episode":"nicholas-leach",
 "episodeTitle":"Germ Theory Is the Conspiracy: Nicholas Leach on Terrain Biology, the Biofield and Real Healing",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"2mzU18DnE6w",
@@ -874,16 +970,18 @@
 "seconds":60,
 "episode":"nicholas-leach",
 "episodeTitle":"Germ Theory Is the Conspiracy: Nicholas Leach on Terrain Biology, the Biofield and Real Healing",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"pZAx4Dklx98",
 "title":"Muses = Moses? The Saving Power of Song Revealed",
 "date":"2026-02-19",
 "seconds":60,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"inner-whirled-16-moses-astrotheology",
+"episodeTitle":"Moses and Jesus Share the Same Mother: Maris and the Astro-Theology of Exodus",
+"match":"link",
+"sessions":false
 },
 {
 "id":"hRTcQ1QbM5Q",
@@ -892,7 +990,8 @@
 "seconds":60,
 "episode":"inner-whirled-16-moses-astrotheology",
 "episodeTitle":"Moses and Jesus Share the Same Mother: Maris and the Astro-Theology of Exodus",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"_qf008toEow",
@@ -901,16 +1000,18 @@
 "seconds":60,
 "episode":"inner-whirled-16-moses-astrotheology",
 "episodeTitle":"Moses and Jesus Share the Same Mother: Maris and the Astro-Theology of Exodus",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"-lErIZ_JEEI",
 "title":"Inner Whirled Is Back! New Podcast Intro Teaser Short",
 "date":"2026-02-16",
 "seconds":60,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"inner-whirled-16-moses-astrotheology",
+"episodeTitle":"Moses and Jesus Share the Same Mother: Maris and the Astro-Theology of Exodus",
+"match":"link",
+"sessions":false
 },
 {
 "id":"wjuWCra5FLc",
@@ -919,7 +1020,8 @@
 "seconds":60,
 "episode":"inner-whirled-15",
 "episodeTitle":"Who Was Moses? Decoding the Ark, the River, and the Astro-Theology of the Bible's Lawgiver",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"q2K__WU3kGM",
@@ -928,7 +1030,8 @@
 "seconds":60,
 "episode":"jack-kelley-atlantis-puzzle",
 "episodeTitle":"Plato's Republic Was Atlantis's Enemy: Jack Kelley on The Atlantis Puzzle Book",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"X2wHRVsAUxE",
@@ -937,7 +1040,8 @@
 "seconds":60,
 "episode":"jack-kelley-atlantis-puzzle",
 "episodeTitle":"Plato's Republic Was Atlantis's Enemy: Jack Kelley on The Atlantis Puzzle Book",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"DylnYgms5u4",
@@ -946,7 +1050,8 @@
 "seconds":60,
 "episode":"jack-kelley-atlantis-puzzle",
 "episodeTitle":"Plato's Republic Was Atlantis's Enemy: Jack Kelley on The Atlantis Puzzle Book",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"-AKc9FGYktM",
@@ -955,7 +1060,8 @@
 "seconds":60,
 "episode":"jack-kelley-atlantis-puzzle",
 "episodeTitle":"Plato's Republic Was Atlantis's Enemy: Jack Kelley on The Atlantis Puzzle Book",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"I0qYeDMoXzU",
@@ -964,7 +1070,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"pUZ6G1KOtaI",
@@ -973,7 +1080,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"3Gq-oNwZIE0",
@@ -982,7 +1090,8 @@
 "seconds":60,
 "episode":"topher-gardner-elementals-gathering",
 "episodeTitle":"Topher Gardner | Finding The Balance: Elementals Gathering, BlackGold BioChar, & Fractal Remediation",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"XA2BB4MDJZc",
@@ -991,7 +1100,8 @@
 "seconds":60,
 "episode":"dawn-of-discernment-25-plato",
 "episodeTitle":"Why Would the \"Right\" Cancel Plato? Chance Garton on Dawn of Discernment | Ep. 25: Balance is Key",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"NZG7wCmJfa8",
@@ -1000,7 +1110,8 @@
 "seconds":60,
 "episode":"dawn-of-discernment-25-plato",
 "episodeTitle":"Why Would the \"Right\" Cancel Plato? Chance Garton on Dawn of Discernment | Ep. 25: Balance is Key",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"2vamFfr49KI",
@@ -1009,7 +1120,8 @@
 "seconds":60,
 "episode":"michael-wann",
 "episodeTitle":"You Are Here: Reading the Map of Time with Michael Wann",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"hKCiJjqW5Tc",
@@ -1018,7 +1130,8 @@
 "seconds":60,
 "episode":"marizelle-arce-terrain-doctor",
 "episodeTitle":"Are Germs Really the Enemy? Terrain Doctor Marizelle Arce DESTROYS Medical Myths",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"rW3a7Do6ajg",
@@ -1027,7 +1140,8 @@
 "seconds":59,
 "episode":"marizelle-arce-terrain-doctor",
 "episodeTitle":"Are Germs Really the Enemy? Terrain Doctor Marizelle Arce DESTROYS Medical Myths",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"AyxM0p-yfVU",
@@ -1036,7 +1150,8 @@
 "seconds":60,
 "episode":"marizelle-arce-terrain-doctor",
 "episodeTitle":"Are Germs Really the Enemy? Terrain Doctor Marizelle Arce DESTROYS Medical Myths",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"J6dweZaeZzE",
@@ -1045,7 +1160,8 @@
 "seconds":59,
 "episode":"christopher-mcintosh-call-of-the-old-gods",
 "episodeTitle":"The Call of the Old Gods: Paganism & the Cosmic Archetypal Psyche | Dr. Christopher McIntosh",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"Ep_LYlRhTj8",
@@ -1054,7 +1170,8 @@
 "seconds":60,
 "episode":"doctor-craig-koniver",
 "episodeTitle":"The Future of REAL Medicine: What's Next? with Doctor Craig Koniver",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"vpUS-4xLKbA",
@@ -1063,7 +1180,8 @@
 "seconds":59,
 "episode":"doctor-craig-koniver",
 "episodeTitle":"The Future of REAL Medicine: What's Next? with Doctor Craig Koniver",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"Wsz45DH2xxU",
@@ -1072,7 +1190,8 @@
 "seconds":53,
 "episode":"doctor-craig-koniver",
 "episodeTitle":"The Future of REAL Medicine: What's Next? with Doctor Craig Koniver",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"zZdruS8SSuM",
@@ -1081,7 +1200,8 @@
 "seconds":59,
 "episode":"tree-of-knowledge-sonja-testerman",
 "episodeTitle":"InnerVerse x The Tree of Knowledge Swapcast Chance Garton & Sonja Testerman",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"aWtOuoE2v44",
@@ -1090,7 +1210,8 @@
 "seconds":59,
 "episode":"brandon-sterling",
 "episodeTitle":"Transmute Time into Wealth: The Alchemy of Money with Brandon Sterling",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"krFOld2LtFg",
@@ -1099,7 +1220,8 @@
 "seconds":59,
 "episode":"vibe-rant-88",
 "episodeTitle":"Taurus Astro-Herbalism with Kyle Denton (Tippecanoe Herbs) & Michelle Lundquist",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"tcozq3Jent0",
@@ -1108,7 +1230,8 @@
 "seconds":59,
 "episode":"brandon-sterling",
 "episodeTitle":"Transmute Time into Wealth: The Alchemy of Money with Brandon Sterling",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"gLk-8CLAIik",
@@ -1117,7 +1240,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"3PzWw2iD9-c",
@@ -1126,16 +1250,18 @@
 "seconds":60,
 "episode":"noahs-ark-decoded",
 "episodeTitle":"Noah's Ark Decoded: Why Every Flood Myth in World Mythology Is the Same Story",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"z4DhIk9wYXE",
 "title":"John the Baptist's Templar Secret Revealed",
 "date":"2025-05-01",
 "seconds":59,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"noahs-ark-decoded",
+"episodeTitle":"Noah's Ark Decoded: Why Every Flood Myth in World Mythology Is the Same Story",
+"match":"link",
+"sessions":false
 },
 {
 "id":"MqpDEZrbxYA",
@@ -1144,7 +1270,8 @@
 "seconds":53,
 "episode":"theory-praxis",
 "episodeTitle":"Theory & Praxis: Why Philosophers Never Say What They Mean, with Slick Dissident",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"zJpWYRfRUCg",
@@ -1153,7 +1280,8 @@
 "seconds":60,
 "episode":"inner-whirled-7",
 "episodeTitle":"Better the Devil You Know: Decoding the Book of Job, Apollo and the Astro-Theology of Reverend Taylor",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"qNyh06OuzIQ",
@@ -1162,7 +1290,8 @@
 "seconds":60,
 "episode":"steve-falconer-scamtarctica",
 "episodeTitle":"Cosmic Secrets: Antarctica, the Sun, and the Ultimate Cover-Up with Steve Falconer",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"8_dM0CcBw08",
@@ -1171,7 +1300,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"iU0sslgSeVw",
@@ -1180,7 +1310,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"u9VHsynQmbY",
@@ -1189,7 +1320,8 @@
 "seconds":50,
 "episode":"vibe-rant-150",
 "episodeTitle":"The King of the World (with Mario Garza of Symbolic Studies, & PK)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"KCRYIlpv_5Y",
@@ -1198,7 +1330,8 @@
 "seconds":53,
 "episode":"vibe-rant-147",
 "episodeTitle":"Jesus & Chill-iads with Marty Leeds (Gnostic Academy) & Topher Gardner (BioCharisma)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"Vhck64-ap98",
@@ -1207,25 +1340,28 @@
 "seconds":60,
 "episode":"vibe-rant-147",
 "episodeTitle":"Jesus & Chill-iads with Marty Leeds (Gnostic Academy) & Topher Gardner (BioCharisma)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"jLAp8lfUTDY",
-"title":"THEY LIED About Infinity — The TRUTH Is Metaphysical!",
+"title":"THEY LIED About Infinity, The TRUTH Is Metaphysical!",
 "date":"2025-04-18",
 "seconds":59,
 "episode":"vibe-rant-149",
 "episodeTitle":"The Great Whiteboard Brotherhood vs. The Infinite Paradox",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"Dkut6aDJu9Q",
-"title":"SECRET ORIGINS OF ACTORS — Priests Wore the Stars",
+"title":"SECRET ORIGINS OF ACTORS, Priests Wore the Stars",
 "date":"2025-04-17",
 "seconds":60,
 "episode":"decoding-pontifex-maximus",
 "episodeTitle":"The Priest as Mediator: Decoding Pontifex Maximus, Moses, and Hermes Through Astro-Theology",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"imekEwCGS98",
@@ -1234,7 +1370,8 @@
 "seconds":60,
 "episode":"vibe-rant-111",
 "episodeTitle":"What Every Pain in Your Body Is Trying to Tell You (Complete Energy Anatomy Map)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"d9bqOGPl8gk",
@@ -1243,7 +1380,8 @@
 "seconds":60,
 "episode":"vibe-rant-158-eileen-mckusick",
 "episodeTitle":"Can We Tune Into God? Exploring The Divine Field of Consciousness w/ Eileen McKusick, Topher & Kyle",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"B2uvA6WEAOc",
@@ -1252,7 +1390,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"fCbGog8eAE0",
@@ -1261,7 +1400,8 @@
 "seconds":58,
 "episode":"james-frosch-family-fungi-2025",
 "episodeTitle":"Transform Your Life with Nature | James Frosch on Fungi & Homesteading",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"dqpb0QkeNcU",
@@ -1270,7 +1410,8 @@
 "seconds":60,
 "episode":"melchizedek-decoded",
 "episodeTitle":"Who Was Melchizedek, The King of Salem?",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"CGlzaroifwc",
@@ -1279,7 +1420,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"bPFJcESHP98",
@@ -1288,7 +1430,8 @@
 "seconds":58,
 "episode":"robert-fludd-marty-leeds-steven-young",
 "episodeTitle":"A Great Fludd of Truth From a Wonderful Mind with Marty Leeds and Steven Young",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"Sjt7djPzloE",
@@ -1297,7 +1440,8 @@
 "seconds":57,
 "episode":"vibe-rant-155",
 "episodeTitle":"The Reign of Quantity & the Truth About Our Time with Mario Garza of Symbolic Studies",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"XXANfXWzG7I",
@@ -1306,7 +1450,8 @@
 "seconds":58,
 "episode":"mark-gober-cosmos",
 "episodeTitle":"Science is a House of Cards? The 96% \"Dark Matter\" Delusion | Upside Down Cosmos with Mark Gober",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"EUUYmbuS9EI",
@@ -1315,7 +1460,8 @@
 "seconds":58,
 "episode":"theory-praxis",
 "episodeTitle":"Theory & Praxis: Why Philosophers Never Say What They Mean, with Slick Dissident",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"ZwcALp2ZlHs",
@@ -1324,7 +1470,8 @@
 "seconds":58,
 "episode":"jack-kelley-atlantis",
 "episodeTitle":"Atlantis Was Never in the Atlantic Ocean: Jack Kelley on The Atlantis Puzzle Documentary",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"76iv8iZSjbM",
@@ -1333,7 +1480,8 @@
 "seconds":59,
 "episode":"vibe-rant-157",
 "episodeTitle":"Dis-Inverting Physics w/ Mark Gober & Topher Gardner",
-"match":"guest"
+"match":"guest",
+"sessions":false
 },
 {
 "id":"OdWNwoovsJo",
@@ -1342,25 +1490,28 @@
 "seconds":59,
 "episode":"steven-young-elements",
 "episodeTitle":"The Five Forgotten Elements: Astonishing Alchemical Knowledge with Steven Young",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"CKZJRePpR3A",
-"title":"The Hidden Link Between Noah & Bacchus—Esoteric Truth Revealed",
+"title":"The Hidden Link Between Noah & Bacchus, Esoteric Truth Revealed",
 "date":"2025-04-03",
 "seconds":58,
 "episode":"noahs-ark-decoded",
 "episodeTitle":"Noah's Ark Decoded: Why Every Flood Myth in World Mythology Is the Same Story",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"dduNVo_0tR8",
-"title":"The Demiurge & The Flood – A Hidden Creation Code?",
+"title":"The Demiurge & The Flood, A Hidden Creation Code?",
 "date":"2025-04-02",
 "seconds":59,
-"episode":"",
-"episodeTitle":"",
-"match":""
+"episode":"noahs-ark-decoded",
+"episodeTitle":"Noah's Ark Decoded: Why Every Flood Myth in World Mythology Is the Same Story",
+"match":"link",
+"sessions":false
 },
 {
 "id":"7MHqRGnT3Tc",
@@ -1369,7 +1520,8 @@
 "seconds":60,
 "episode":"inner-whirled-14",
 "episodeTitle":"Amen's Hidden Meaning: The Secret God Ammon & Ancient Astrotheology",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"NhKTGc1EypI",
@@ -1378,7 +1530,8 @@
 "seconds":59,
 "episode":"vibe-rant-158-eileen-mckusick",
 "episodeTitle":"Can We Tune Into God? Exploring The Divine Field of Consciousness w/ Eileen McKusick, Topher & Kyle",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"BYKIpXXKDDY",
@@ -1387,7 +1540,8 @@
 "seconds":56,
 "episode":"inner-whirled-14",
 "episodeTitle":"Amen's Hidden Meaning: The Secret God Ammon & Ancient Astrotheology",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"vAxa79Vg2GI",
@@ -1396,7 +1550,8 @@
 "seconds":58,
 "episode":"vibe-rant-155",
 "episodeTitle":"The Reign of Quantity & the Truth About Our Time with Mario Garza of Symbolic Studies",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"BOdHY0MHqis",
@@ -1405,7 +1560,8 @@
 "seconds":58,
 "episode":"vibe-rant-158-eileen-mckusick",
 "episodeTitle":"Can We Tune Into God? Exploring The Divine Field of Consciousness w/ Eileen McKusick, Topher & Kyle",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"WYG4mub9t_0",
@@ -1414,7 +1570,8 @@
 "seconds":51,
 "episode":"inner-whirled-12",
 "episodeTitle":"The Surprising Reasons Why Jesus Is Called Lord, Revealed",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"_I6SG5Ly5iU",
@@ -1423,7 +1580,8 @@
 "seconds":44,
 "episode":"vibe-rant-155",
 "episodeTitle":"The Reign of Quantity & the Truth About Our Time with Mario Garza of Symbolic Studies",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"3z_QG5X8_DA",
@@ -1432,7 +1590,8 @@
 "seconds":43,
 "episode":"robert-fludd-marty-leeds-steven-young",
 "episodeTitle":"A Great Fludd of Truth From a Wonderful Mind with Marty Leeds and Steven Young",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"tSaJZ7EVcnM",
@@ -1441,7 +1600,8 @@
 "seconds":56,
 "episode":"crrow777-acceptable-year",
 "episodeTitle":"Reckoning The Acceptable Year & Revealing The 12 Tribes with Crrow777",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"mpU-s9QGAbI",
@@ -1450,7 +1610,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"MNTDY4UDvUM",
@@ -1459,7 +1620,8 @@
 "seconds":46,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"PdoE5kg-x-c",
@@ -1468,7 +1630,8 @@
 "seconds":57,
 "episode":"robert-fludd-marty-leeds-steven-young",
 "episodeTitle":"A Great Fludd of Truth From a Wonderful Mind with Marty Leeds and Steven Young",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"6GAatlMVohc",
@@ -1477,7 +1640,8 @@
 "seconds":57,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"40nfBkINHs4",
@@ -1486,7 +1650,8 @@
 "seconds":59,
 "episode":"jacob-diaz-undercover-virologist",
 "episodeTitle":"Powerful Pleomorphs: Never Murder Your Germs Again with Jacob Diaz",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"MeT0ZYgzbMA",
@@ -1495,7 +1660,8 @@
 "seconds":45,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"YW-M60SgkVM",
@@ -1504,7 +1670,8 @@
 "seconds":59,
 "episode":"ghost-doctor-chris",
 "episodeTitle":"Chris Bores | The Ghost Doctor's Case Files: Haunting Behavior Psychology & The Mental Cosmos",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"8c6xp76YmdA",
@@ -1513,7 +1680,8 @@
 "seconds":53,
 "episode":"matthew-wood-shamanic-herbal",
 "episodeTitle":"Unlock Your Medicine Powers with Shamanic Herbal Teacher Matthew Wood",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"q6RRyd0jfQw",
@@ -1522,7 +1690,8 @@
 "seconds":57,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"3XN8qFOCPE8",
@@ -1531,16 +1700,18 @@
 "seconds":58,
 "episode":"rj-spina-ascend-frequencies",
 "episodeTitle":"RJ Spina | A Guide to Ascend the Frequencies, & Higher Mind Healing of Permanent Paralysis",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"Xs1rVrxEhgs",
-"title":"What and Express Energy? #Astroherbalism,",
+"title":"What Plants and Herbs Express Sagittarius Energy?",
 "date":"2023-12-07",
 "seconds":60,
-"episode":"clive-de-carle-secret-health-club",
-"episodeTitle":"Clive de Carle  Health Supplement Secrets Methylene Blue, Detoxing Metal, & Other Essentials",
-"match":"guest"
+"episode":"vibe-rant-68",
+"episodeTitle":"AstroHerbalism 2: Sagittarius, with Kyle (Tippecanoe Herbs), Michelle & Mario",
+"match":"link",
+"sessions":false
 },
 {
 "id":"pgym3i6_D2c",
@@ -1549,7 +1720,8 @@
 "seconds":59,
 "episode":"david-mathisen-ophiuchus",
 "episodeTitle":"David Mathisen & Mario Garza | Ophiuchus Astrotheology: The Wisdom Gate to Higher Self",
-"match":"guest"
+"match":"link",
+"sessions":false
 },
 {
 "id":"TWdWL_siLyw",
@@ -1558,7 +1730,8 @@
 "seconds":59,
 "episode":"vibe-rant-111",
 "episodeTitle":"What Every Pain in Your Body Is Trying to Tell You (Complete Energy Anatomy Map)",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"WmrR36WzdL0",
@@ -1567,7 +1740,8 @@
 "seconds":59,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"xtcRMekrsTQ",
@@ -1576,7 +1750,8 @@
 "seconds":60,
 "episode":"",
 "episodeTitle":"",
-"match":""
+"match":"",
+"sessions":false
 },
 {
 "id":"3ArFOVKwpkM",
@@ -1585,7 +1760,8 @@
 "seconds":59,
 "episode":"john-mchugh-rock-art",
 "episodeTitle":"John McHugh | Maps of Human Consciousness: Southwest American Rock Art Through the Ages",
-"match":"related"
+"match":"related",
+"sessions":false
 },
 {
 "id":"cuPwWMTGHlw",
@@ -1594,7 +1770,8 @@
 "seconds":59,
 "episode":"shaone-musical-modes",
 "episodeTitle":"The Seven Musical Modes Are Planetary, Zodiac, and Alchemical Keys | shaOne & Slick Dissident",
-"match":"related"
+"match":"related",
+"sessions":false
 }
 ]
 }
