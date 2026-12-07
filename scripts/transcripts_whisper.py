@@ -141,22 +141,31 @@ def download(url, dest):
             time.sleep(5 * 2 ** attempt)
 
 
+CHUNK = 1800  # seconds of audio decoded and transcribed at a time, so a 6 hour show fits in memory
+
+
 def transcribe(model, path, guests):
     import numpy as np
-    pcm = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1",
-                          "-ar", "16000", "-"], check=True, stdout=subprocess.PIPE).stdout
-    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
     prompt = "The InnerVerse podcast with Chance Garton."
     if guests:
         prompt += " Guest: " + ", ".join(guests) + "."
-    segs, info = model.transcribe(audio, beam_size=1, condition_on_previous_text=False, vad_filter=True,
-                                  initial_prompt=prompt)
-    out = []
-    for s in segs:
-        txt = s.text.strip()
-        if txt:
-            out.append((s.start, s.end, txt))
-    return out, info.duration
+    length = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                                  check=True, capture_output=True, text=True).stdout.strip() or 0)
+    out, t = [], 0.0
+    while t < length:
+        pcm = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-ss", str(t), "-t", str(CHUNK), "-i", path,
+                              "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], check=True, stdout=subprocess.PIPE).stdout
+        audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+        del pcm
+        segs, _ = model.transcribe(audio, beam_size=1, condition_on_previous_text=False, vad_filter=True,
+                                   initial_prompt=prompt)
+        for s in segs:
+            txt = s.text.strip()
+            if txt:
+                out.append((t + s.start, t + s.end, txt))
+        del audio
+        t += CHUNK
+    return out, length
 
 
 def layout(segs):
@@ -286,6 +295,11 @@ def cmd_collect(args):
             shutil.copy(built, os.path.join(dest_dir, item["slug"] + ".json"))
         results.append(item)
         print("%-4s %s %s" % (item["status"].upper(), item["slug"], "; ".join(item.get("reasons") or [])))
+    # Keep earlier runs' results for rows this run did not touch.
+    prev_path = os.path.join(dest_dir, "_whisper_report.json")
+    if os.path.exists(prev_path):
+        done = {r["slug"] for r in results}
+        results += [r for r in json.load(open(prev_path, encoding="utf-8")).get("results", []) if r["slug"] not in done]
     report = {
         "generated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "mode": args.mode,
