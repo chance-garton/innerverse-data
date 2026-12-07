@@ -1,0 +1,168 @@
+{
+ "generated": "2026-12-07T21:51:11Z",
+ "mode": "test",
+ "model": "small.en",
+ "passed": 2,
+ "failed": 4,
+ "results": [
+  {
+   "slug": "marvelous-demystifiers-21",
+   "title": "Loki S1 Finale, Part 1: The Tarot Tower at the End of Time",
+   "date": "2023-12-05",
+   "duration": "4h 10m",
+   "runtime": 15000,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/marvelous-demystifiers-21.mp3",
+   "shows": [
+    "Marvelous Demystifiers"
+   ],
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "model": "small.en",
+   "audioSeconds": 15003,
+   "maxStampGap": 67,
+   "paragraphs": 417,
+   "words": 36657,
+   "firstSeek": 210,
+   "lastSeek": 14960,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 210s (60 s or more)"
+   ],
+   "seconds": 1086
+  },
+  {
+   "slug": "vibe-rant-137",
+   "title": "Auryn Power with Michelle Lundquist (Healing Home) & Mario Garza (Symbolic Studies)",
+   "date": "2024-07-28",
+   "duration": "2h 30m",
+   "runtime": 9000,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/vibe-rant-137.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Michelle Lundquist",
+    "Mario Garza"
+   ],
+   "model": "small.en",
+   "audioSeconds": 9053,
+   "maxStampGap": 193,
+   "paragraphs": 257,
+   "words": 24962,
+   "firstSeek": 0,
+   "lastSeek": 8983,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 721
+  },
+  {
+   "slug": "dental-shaman",
+   "title": "Marc Mortiboys | Meet the Dental Shaman: Holistic Oral Regeneration and Teeth In the Biofield",
+   "date": "2024-07-03",
+   "duration": "1h 27m",
+   "runtime": 5220,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/dental-shaman.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Marc Mortiboys"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5241,
+   "maxStampGap": 220,
+   "paragraphs": 142,
+   "words": 14735,
+   "firstSeek": 88,
+   "lastSeek": 4999,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ],
+   "seconds": 386
+  },
+  {
+   "slug": "inner-whirled-14",
+   "title": "Amen's Hidden Meaning: The Secret God Ammon & Ancient Astrotheology",
+   "date": "2025-03-28",
+   "duration": "1h 24m",
+   "runtime": 5040,
+   "offset": 199.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/inner-whirled-14.mp3",
+   "shows": [
+    "Inner Whirled"
+   ],
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5100,
+   "maxStampGap": 209,
+   "paragraphs": 123,
+   "words": 12637,
+   "firstSeek": 0,
+   "lastSeek": 4831,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 426
+  },
+  {
+   "slug": "keith-parker-field-dynamics",
+   "title": "Your Thoughts Are Literally Changing Your Energy Field: Keith Parker on Field Dynamics",
+   "date": "2023-12-12",
+   "duration": "1h 21m",
+   "runtime": 4860,
+   "offset": 87.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/keith-parker-field-dynamics.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Keith Parker"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4907,
+   "maxStampGap": 283,
+   "paragraphs": 133,
+   "words": 13081,
+   "firstSeek": 0,
+   "lastSeek": 4577,
+   "status": "fail",
+   "reasons": [
+    "ends at 4577s, 283s before the 4860s runtime (short coverage)"
+   ],
+   "seconds": 661
+  },
+  {
+   "slug": "michael-wann",
+   "title": "You Are Here: Reading the Map of Time with Michael Wann",
+   "date": "2025-11-08",
+   "duration": "1h 10m",
+   "runtime": 4200,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/michael-wann.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Michael Wann"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4206,
+   "maxStampGap": 66,
+   "paragraphs": 116,
+   "words": 10532,
+   "firstSeek": 165,
+   "lastSeek": 4181,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 165s (60 s or more)"
+   ],
+   "seconds": 404
+  }
+ ]
+}
