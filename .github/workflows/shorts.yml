@@ -1,0 +1,48 @@
+name: Build shorts list
+
+# Reels in the app and on the website (2026-12-06): scripts/build_shorts.py reads the
+# channel's Shorts feed and each new Short's page, matches it to its full episode, and
+# writes shorts.json. Every 3 hours, so a new Short shows up the same day.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/build_shorts.py"
+      - "data/shorts-overrides.json"
+      - "data/shorts-seed.json"
+      - ".github/workflows/shorts.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build shorts.json
+        run: python scripts/build_shorts.py
+
+      # A test branch gets its own result committed to it; it reaches the app and site only from main.
+      - name: Commit if changed
+        run: |
+          git config user.name  "innerverse-index-bot"
+          git config user.email "actions@github.com"
+          git add -A shorts.json data/shorts-work.json
+          if git diff --cached --quiet; then
+            echo "No change to the shorts list."
+          else
+            git commit -m "Rebuild shorts list ($(date -u +%Y-%m-%d))"
+            for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME" && break; sleep 5; done
+          fi
