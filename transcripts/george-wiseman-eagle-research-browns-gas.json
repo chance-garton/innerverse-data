@@ -1,0 +1,802 @@
+[
+{
+"seek": 0,
+"text": "Welcome to the One Within All, back to the InnerVerse podcast. I'm your host, Chance. And I'm really excited to be talking today with George Wiseman. He's the creator of the AquaCure, which is a device that generates hydrogen and adds it to gas and water in order to help our body take in this number one champion all time, number one leader of the periodic table, possibly the most important molecule in our entire realm of existence as a building block for everything life, everything created."
+},
+{
+"seek": 33,
+"text": "So George has got a really awesome story about how he came into the invention of this machine. He's also just generally an amazing inventor, has a lot of really creative ideas and books on his websites. You can see what he's doing at eagle-research.com. And for the Brown's gas machine that you may have heard him speak about on podcasts like Crows Triple Seven and The Higher Side Chats, you can find that at eagle-research.life."
+},
+{
+"seek": 61,
+"text": "And we'll have all that linked in the show notes. There's a whole lot of stuff to get into here. I'm interested in some conversation on free energy, on health, on, you know, healing the scars of our nutrition deficient lifestyles over the past, you know, the entire life that we've all lived. There's so much we can do from helping our parents live later into their lives with this cool machine or possibly helping the world get through the apocalyptic times of food scarcity and nutrition depleted soil."
+},
+{
+"seek": 93,
+"text": "So there's much on the agenda. Really excited to get into it with the intrepid inventor and hydrogenic genius, George Wiseman. Welcome to the show, my man. I'm very happy to be here. Thank you. Thank you for having me on. Yeah, yeah, we got to give thanks to Ben Balderson. You guys had a really awesome conversation on Odin's Alchemy, and he put us in touch."
+},
+{
+"seek": 116,
+"text": "It's always nice to swap guests with friends like Ben. So if you're listening to the to the premiere of this episode, Ben, thanks a lot. You might be in the chat. But before we get started, man, I'm not even sure where we want to begin. Is there something that you would like to kick off with in terms of introducing yourself and your work, your websites, your your history as an inventor?"
+},
+{
+"seek": 140,
+"text": "OK, well, we only have two hours, so I'll make this quick. OK. All right. First off, I grew up on a cattle ranch. A lot of people see me with the cowboy hat and stuff. It isn't just for show. You can take a boy out of the country, but you just never take the country out of the boy, I guess. But in any case, while we were there, that particular ranch was far back in the woods."
+},
+{
+"seek": 165,
+"text": "It was a day trip to go to town, so we only went to town once a month. So and usually that was just dad and mom. The kids stayed home and kept on working. We'd get up at four o'clock in the morning and work until can't see. There was no electricity. We had an outhouse. There was no running water in the house. All this kind of thing."
+},
+{
+"seek": 182,
+"text": "It was we just we grew up like it was in the 1800s. And I'm 64 now, so it was it was anyway. So during the however, we set up a shop that that built a shop on the ranch. He actually was born in Montana and he bought a shop in the middle or ranches in the middle of British Columbia, Canada. And so eventually he moved the family to Canada."
+},
+{
+"seek": 208,
+"text": "And what he had done is bought five different ranches at the time and put them together. So we had this one larger ranch and everything was decrepit. It all had to be rebuilt. So we were doing all that in the process. Like I was saying, he built a shop. And I learned as a young child to fix pretty much anything. And as a as I was growing up, I didn't like repairing things more than necessary."
+},
+{
+"seek": 231,
+"text": "So I would usually fix it better than it was new. And engineers typically like I'm also a certified automotive technician. And one of our complaints as a technician is the engineers that design the cars don't ever work on the cars. The guys that have to work on they make them for assembly line assembly. But then when you go to work on the car, it's almost it's a lot more difficult than it needs to be."
+},
+{
+"seek": 253,
+"text": "So I design machines. I learned to design things that were easy to work on, easy to replace, easy to repair, all that kind of stuff. And this is important as we as we continue. As as I got older and started to get interested in girls, I I didn't get off the ranch very much because as soon as we got out of school, I had to go home and do chores and what have you."
+},
+{
+"seek": 276,
+"text": "But the I I kind of saw the girls like money. And I was thinking, all right, well, to make myself attractive because I'm not particularly attractive otherwise. And I I thought I would make some money and I figured a prospector or an inventor was pretty much the ways that I can make money because I could see ranching didn't make money."
+},
+{
+"seek": 296,
+"text": "It was a good lifestyle. It was very healthy lifestyle, but ranching didn't make money. So I tried prospecting for a while, but I'm lazy. So it was a lot of hard work. And I did find some stuff and it was it was good and learned how to pan gold and all of that. I know about that. My dad's a professional treasure hunter, actually."
+},
+{
+"seek": 317,
+"text": "So he has a lot of experience with gold panning and metal detecting. And the best he'll do is find like a gold ring on a creek bed. Yes. So in that case, skipping all over that and getting closer to what we're doing, I learned to I because I could fix things. I started my own business in 1984 when I discovered that I had to write off my income somehow against for tax reasons and what have you."
+},
+{
+"seek": 346,
+"text": "And my first product that I put out was something called a carburetor enhancer. And what it was was and it's a whole long story. Interesting kind of a story. I accidentally got 94 miles to the gallon in a 74 GMC pickup truck. So that's a story in and of itself. And I didn't know how that was done until later when I was I had a 1977 Velary at station wagon and that I was experimenting with with fuel savers."
+},
+{
+"seek": 379,
+"text": "And when I when I was putting vapor fuel into the engine, you have to be able to cut back on the fuel from the carburetor. And the because in order to balance out the fuel, so you don't have a too rich air fuel mixture with so less fuel or more fuel in from the vapor and less fuel in from the carburetor. So. In order to do that, I put a vacuum onto from the intake manifold."
+},
+{
+"seek": 401,
+"text": "I put a vacuum onto the carburetor float bowl so that it would hold back some fuel. It wouldn't allow the fuel to drain into the engine because the vacuum was was holding it back. And that worked really well. And so I was able to easily balance the the vapor and the regular fuel system at the Velary. And as I was doing it, experimenting, my vapor system wasn't working the way I wanted it to."
+},
+{
+"seek": 423,
+"text": "So I shut it off. But I forgot to shut off this balancing circuit, which I eventually called the carburetor enhancer. And I noticed that I was still getting 30 percent greater fuel mileage than baseline. And then I shut off that vacuum attachment and the base of the vehicle went back to baseline. So I I turned it on again, 30 percent greater."
+},
+{
+"seek": 444,
+"text": "Oh, that's interesting. I've always in all my inventing. I've I've usually made more money from the side effects of my research, like the things I discovered as I was going along, than I actually have from the main line of research. So this carburetor enhancer became my first product that I put out. And and I really started that business on only twenty dollars back then."
+},
+{
+"seek": 468,
+"text": "And I've never looked back since I've never worked for anybody since that particular time, just a self-employed inventor. And now in my 60s, I'm actually there was some pretty lean years there. But I was I'm actually to where I wanted to be when I was a kid. That's funny. But yeah, I'm on my third wife now. The so I worked out finding girls."
+},
+{
+"seek": 492,
+"text": "Yeah, that's right. It did. So the but to get back to the ninety four mile per gallon thing. What I had done, I realized later, because I remember these things as I'm as I'm and recall back on to things. What I had done was that before I was taking that particular trip, I had been messing with the vacuum lines. And I accidentally hook one of the vacuum lines to a wrong place on the carburetor and suddenly got fantastic gas mileage."
+},
+{
+"seek": 521,
+"text": "But I didn't know. And later, when I came back home and I sorted things out and put the vacuum lines the way they were supposed to be, I didn't have the high mileage anymore. But because I put things the way they were supposed to be, I didn't realize that at the time that that's what ended up causing it. So in any case, I've I've invented several different fuel savers and and they're listed on my website."
+},
+{
+"seek": 541,
+"text": "So but because fuel prices dropped back in 2008, 2009, I pretty much let most of that lapse. And I started concentrating more on the Brown's gas for health purposes. So getting back to Brown's gas in the would it be about it was the late 80s. I I discovered or I heard about this thing called Brown's gas. And supposedly you could weld plastic to titanium."
+},
+{
+"seek": 570,
+"text": "And as a inventor, I look into all the different kinds of welding techniques and things. And so I decided I wanted that in my own shop. And so I went out to get a quote and I found the people I was recording me were telling me it was three hundred thousand dollars to get one of these machines, which would produce enough Brown's gas to run in a torch."
+},
+{
+"seek": 591,
+"text": "That was way out of my budget. Still pretty much out of my budget. So I decided to and that's an 80s money. So that's pretty severe. Yeah, that's right. That's an 80s money. And it was still worth more than it is now. OK, so the I decided I'd build my own. I understood electrolysis. I gathered all the information I could from around the world."
+},
+{
+"seek": 613,
+"text": "And I put it together and designed a machine that I built. And when it was finally in a room to test against the three hundred thousand dollar machine, it was twice as efficient. In other words, it made the same amount of gas with half the electricity and it was half the weight and half the size of the of the commercial model."
+},
+{
+"seek": 633,
+"text": "So I started selling those for like three thousand dollars, which, by the way, was way undersold. And like in that business kind of went belly up. I should have been selling them for like nine thousand dollars, but I certainly didn't have to sell them for three hundred thousand dollars. So in any case, those are those are called the water torches because they were converting water into a fuel to fuel a regular acetylene torch."
+},
+{
+"seek": 659,
+"text": "And we had quite a bit of fun with that. By the way, in the meantime, I have been using Brown's gas for increasing the combustion efficiency of automobiles as well. And we can get into that at some point, how is possible. But so the gas is highly, highly combustible, basically. Definitely. And but when you're burning it in an internal combustion engine, we're burning it as a catalyst, not as a as a fuel."
+},
+{
+"seek": 684,
+"text": "The Brown's gas helps break apart the molecular bonds of the fuel into its constituent atoms so it can recombine into water and carbon dioxide. But the and it helps break apart those bonds as a catalytic action. So in any case, but if you try to burn it as a fuel, it takes more energy from the engine, from the alternator to make the Brown's gas."
+},
+{
+"seek": 706,
+"text": "Then you get back from the engine because it's only 25 percent efficient when you actually burn it as a fuel. So this technology can't self run on water, but the water, if you will, can increase the efficiency of combustion of the fossil fuel so that you really get the gains there. All right. But in 1996, a customer had one of these water torches, these 1200s that I was building."
+},
+{
+"seek": 733,
+"text": "And for some reason, I have no idea why. He decided to just bubble it in water, like just bubble the gas in water and and put that water on a melanoma on his forehead. He soaked a cotton ball and put it in a plastic cap and taped it on there. And then just occasionally during the day, he would re-soak the cotton ball and put it on there."
+},
+{
+"seek": 755,
+"text": "I guess desperate times call for desperate measures. He did this. And in three weeks time, the melanoma was gone completely. There was no trace that had ever had existed. And he he didn't send me pictures, but he did tell me what he had done. And I didn't believe him. I I I was used to this as being a combustible gas. I couldn't understand why a person would use it for health purposes."
+},
+{
+"seek": 781,
+"text": "It just didn't make any sense to me. I was an alternative energy researcher. I am still. And we. I had no no clue that it would have a health purpose now with alternative energy. I'm also rubbing shoulders with alternative health, like the same kind of people go to the various symposiums and gather together. So I had some idea of the alternative health kind of things, but I still didn't believe this guy."
+},
+{
+"seek": 810,
+"text": "And and I apologize. Because what I did it because I'm supposedly an open minded inventor and this was a possible use of the gas. I sent out to the thousands of people that I contacts I had an email using a lot of email those days to contact people. And it turns out that a lot of these people that had various versions of browns gas machines started reporting back to me health gains because they decided sure they would try it themselves."
+},
+{
+"seek": 840,
+"text": "Just in this case, mostly just bubbling the browns gas in water and then drinking the browns gas bubbled water like that. So it turns out that it is very helpful to have the hydrogen in the water. And particularly browns gas, because browns gas contains six different constituents, not just hydrogen. Now, it molecularly atomically, it is two thirds hydrogen to one third oxygen."
+},
+{
+"seek": 871,
+"text": "But the but the hydrogen and oxygen atoms form different combinations. And one of the combinations is still water H2O that has extra electrons attached to it. So the water forms a gaseous form of water that is electrically and negatively charged because it has extra electrons. And that's that's what's called the plasma."
+},
+{
+"seek": 894,
+"text": "You've got your four states of matter. You've got your liquid. I'm sorry. Your solid, your liquid, your gas and your plasma. So you can form in the browns gas electrolyzer. It forms this plasma. So you get not only the hydrogen, but you also get the electrically expanded water, say, and that's that's about 30 percent more therapeutically advantageous than just getting pure hydrogen."
+},
+{
+"seek": 915,
+"text": "OK, so on with what's going on. By 2005, my customers had convinced me to try to drink the bubbled water. So from 1996 to 2005, I did not think the Browns gas bubbled water myself, even though lots of people, hundreds of people were telling me that it was healthful and efficacious. You're a tough man to convince. I'm supposed to be an inspector, you know, that's right."
+},
+{
+"seek": 945,
+"text": "That isn't the end of the story. So what happened was between 2005 and 2007, I was drinking the water and I didn't get sick. And that was enough to convince me that it was helpful for me and to recommend it. So then I built a tabletop electrolyzer called the E.R. 50 that people could bubble the water and get the benefits."
+},
+{
+"seek": 968,
+"text": "And I sold thousands of those that was. And then the people started asking me, can we inhale the gas? And again, I was used to using it as a combustible fuel. I was used to knowing that it's an explosive gas. I didn't think it was wise to inhale an explosive gas into your lungs, even if it was healthy, like if there's no toxic thing about the gas at all."
+},
+{
+"seek": 992,
+"text": "But it did inhale explosive gas, because if a spark lit it, I didn't want people's lungs to have an explosion in them. Well, so then this went on for years where I was advising people not to inhale. And I'm very, very sorry. I was wrong. OK, I was wrong. My wife likes it when I say that. When I'm when I rise, it's words you can say, because as soon as you realize you're wrong, then you get to be right."
+},
+{
+"seek": 1017,
+"text": "Yeah, well, you just admit it right as quickly as possible. I was wrong in December of 2016. One of my customers, again, when people feeding me information, which, by the way, I'm kind of the top of an information pyramid. Lots of people are feeding me information. And then I kind of sorted out and I and I disseminate it."
+},
+{
+"seek": 1036,
+"text": "So everybody thinks I'm a genius, but really, I'm not. I'm just, you know, I know how that is. I keep listening to show they give me the cliff notes on their research. And so I get to be hip to a lot of stuff that I wouldn't have time to look into all at once. That's exactly right. So anyway, this guy sent me a video of a Korean hydrogen bar where they were using Brown's gas to give people inhalation treatments."
+},
+{
+"seek": 1060,
+"text": "And just a nice, comfortable chair in the Brown's gas machine sitting there. They come in off the street, like we buy a cup of coffee, sit down, have a 10 minute inhalation treatment. And at that point, they were able to. And so they were doing that. And I realized that I was wrong. I why I was wrong. Because there's something called a lower combustion limit."
+},
+{
+"seek": 1085,
+"text": "If you can keep the hydrogen in the air less than four point seven percent hydrogen in the air, it's not combustible. And the scientific research is and at this point is thousands of studies. At that point, there weren't very many, but hydrogen is really catching on. So the scientific research is showing two percent hydrogen in the intake breath is therapeutically beneficial."
+},
+{
+"seek": 1108,
+"text": "So all you have to do is make sure that there's not four point seven percent or greater hydrogen in your intake breath. And you're good to go. The explosion, even if the gas did explode in the machine, for example, the explosion would never go into your lungs and you're absolutely safe. No problem whatsoever. And we've got experimental evidence proving that."
+},
+{
+"seek": 1130,
+"text": "So that people would be inhaling with cannula, similar to this. You just put it on that, wrap it over your ears, and you'd be inhaling the Brown's gas, but at a small enough amount that the rest of your breath, the large amount of your breath makes it so it's less than that four point seven percent. OK. So I wasn't able to do anything about that in December of 2016, because at that point, I was the full time 24 seven caretaker of my late wife, and she was."
+},
+{
+"seek": 1164,
+"text": "She it was it was really, really, really bad. I had to carry her to the bathroom and she couldn't even roll over in bed without assistance. And she'd lost most of her hair and she was blind by that point. It was very severe lupus. And she ended up dying of the side effects of the lupus because of nephratic edema is called, where the kidneys aren't putting out enough of the water."
+},
+{
+"seek": 1190,
+"text": "And it would cause the water to be retained in the body. And the water around her heart got so much that her heart couldn't beat anymore. So she died in March of 2016. Excuse me. It was December 2015 that the video was sent. It was March of 2016 that my wife died. And it was it was really, really a bad time for me. But it was also interesting in that she would never even drink the browns gas bubbled water."
+},
+{
+"seek": 1224,
+"text": "And she certainly I hadn't inhaled at that point, but I don't think she ever would have inhaled it either because she just had her own choices and things. And and everybody needs to be able to make their own choices. So in any case, the after I got over the initial shock enough that I could even move anymore, I started."
+},
+{
+"seek": 1245,
+"text": "I just threw myself into my research. I remember this guy, this Korean thing, and I rigged up my tabletop electrolyzer, the ER 50, so that I could inhale the gas. And I have that on video that very first time that I inhaled. I set up a camera in front of myself and I thought. You know what, if if something happens and I'll at least have a video record of my stupidity."
+},
+{
+"seek": 1269,
+"text": "So the I I I did that and people can go and see and they and if they look, they can see I actually look younger now than I did then back in 2016. If it's it's on my YouTube channel. So in any case, I did that and I had I didn't sleep at all that night. I I'm I'm used to sleeping against a rock. I grew up in a 24 square foot, 24 by 24 house cabin, and there were nine of us in there, mom and dad and seven kids and the dogs and the cats."
+},
+{
+"seek": 1306,
+"text": "And and all of that. I'm used to sleeping whenever whatever noise doesn't bother me or anything like that. But I was absolutely wide awake. It wasn't a coffee buzz. It was an alertness. I would just alert all night. I couldn't sleep, which was very disconcerting. It wasn't really negative, but it was disconcerting. Was this like relaxed, though?"
+},
+{
+"seek": 1328,
+"text": "Oh, yeah, yeah. It wasn't it wasn't like anxiety or anything like that. Absolutely, because I like to say that the the best state of mind is alert and relaxed. But most of us in the West, all caffeinated and underrested, we're tired and wired. So we want to get away from tired and wired and to alert and relaxed. Yes. So I actually use that effect now."
+},
+{
+"seek": 1351,
+"text": "At the time, what I started to do is inhaling in the mornings. So by the time it was time to go to sleep, the hydrogen had dissipated enough that I slept OK. And then once my body got used to the hydrogen, I could inhale it all day. I inhale at least four hours a day and up to eight hours a day. And we can get into more of that after."
+},
+{
+"seek": 1370,
+"text": "But in this case, we I proved to myself that the inhalation was very beneficial. And I can't even remember all the things now. I'd have to look at a list. That improved on my body. Now, up until this time, I was drinking the hydrogen rich water, and I had not gotten sick since 2005. So from 2005 to 2016 and still, I haven't gotten sick."
+},
+{
+"seek": 1393,
+"text": "The even with all the craziness that's going on out there. But the but I didn't. I was still I still my neuropathies were increasing, like I'd lost a feeling in the palm of my left hand. I had lost a feeling in the shins of the front of my legs. I had scars. I had I was wearing glasses. I had tinnitus. I had just a heart murmur, this sort of thing."
+},
+{
+"seek": 1421,
+"text": "So the key thing to remember about this hydrogen for health is that hydrogen is our major macro nutrient, macro nutrient, not not what they're considering to be nutrients and important now, like magnesium and vitamin C and all those kind of things. Those are all micronutrients when you consider hydrogen, because hydrogen, our bodies are comprised of 62 percent hydrogen by volume, not by weight, but by volume."
+},
+{
+"seek": 1450,
+"text": "We're 62 percent hydrogen, 24 percent oxygen, 12 percent carbon and two percent everything else. So hydrogen is the major macro nutrient. And if you don't get enough hydrogen, it's been like as we've been researching this again, I'm an alternative energy researcher. But I just stumbled into this because people, including God, convinced me that this was what I had to do."
+},
+{
+"seek": 1477,
+"text": "So coming back to the. Nutrition, if you don't get enough hydrogen, your body starts shutting down extraneous systems. Like if you're out in the cold, your body will start shutting off blood circulation to your limbs to preserve core temperature. Your body knows how to survive. These bodies are absolutely amazing that we live in."
+},
+{
+"seek": 1499,
+"text": "So the what happens is it first shuts off the regeneration systems. So you scar and you don't heal as quickly. If anyone has a scar on their body, they are hydrogen deficient. It's as simple as that. Then the next thing the body starts shutting off is the immune systems. You have several different kinds of immune systems in your body and they aren't immediately life threatening."
+},
+{
+"seek": 1521,
+"text": "So if you don't have enough hydrogen, your body starts shutting off those. And then if you still don't have enough hydrogen, your organs start to fail and you die. So when I started inhaling, one of the first things that happened was my heart murmur, which I'd had for at least 50 years, was was gone. I got an annual physical and the and the heart murmur that I had all my life practically wasn't there anymore."
+},
+{
+"seek": 1546,
+"text": "So my heart healed. And then and that was in how much time of inhaling? At that point, that was about six or eight months for that. The very first thing that I noticed. It's not overnight, right? Your body takes time to build this back up. No, no, no, definitely. Time is absolutely important. In fact, I've been I've been inhaling since March of 2016 and I'm still noticing things like relatively recently."
+},
+{
+"seek": 1570,
+"text": "I noticed that I got my balance back. I didn't even really realize I was losing my balance, but I'd have to sit on my on the bed to put on my pants and shoes. And and I and I in the shower, I'd have to lean up against the wall in order to bathe without falling over if I was washing my toes and stuff. But the but now I can just dork it up and wash my toes."
+},
+{
+"seek": 1591,
+"text": "And and I didn't even realize I wasn't leaning against a wall anymore. That that kind of thing. So that that happened over a period of years. But so gradually at first, there's there's several things that happen. The very first thing that happened with me was I lost my psoriasis. I didn't realize that the thick peeling or the thick skin thick white skin on my elbows, knees and feet was psoriasis."
+},
+{
+"seek": 1614,
+"text": "And I I just thought it was calluses, because when I grew up on a cattle ranch, I always had thick skin calluses. So when the I didn't even pay any attention to it. But that stuff started to peel off like a snake shedding its skin, like big pieces of skin were just peeling off me, which I found very disconcerting. And but underneath it was baby, smooth, beautiful skin."
+},
+{
+"seek": 1639,
+"text": "So I thought, OK, it seems to be all right. And and so anyway, that disappeared first. And then as it as it went on, various other things were happening. But the next thing I noticed was that my warts and my kind of planters were on my foot and and hand warts and the and the warts completely disappeared. Now warts are a virus."
+},
+{
+"seek": 1665,
+"text": "And they and I'd had these viruses again for 40 or 50 years. So the yeah, I think another drink here. So 40 or 50 years, I'd had these viruses. And then all of a sudden, I noticed that they were gone. And my my hand warts were gone and my and my planters were it was gone. So I decided so I thought, oh, my goodness. That's pretty amazing."
+},
+{
+"seek": 1696,
+"text": "And then shortly after that, again, we're talking months of time. It didn't heal right away. I noticed that a scar that I had on my forehead, which was about one centimeter squared or a half inch squared, was gone. That was a surprise. And then I looked over my body and other scars. I grew up on a cattle ranch. I had quite a few."
+},
+{
+"seek": 1719,
+"text": "But even some relatively large scars were so so far gone, you couldn't even see where they were anymore. So my body's regeneration system, stem cells and stuff like that had come back into effect. And I started to get all these things were healing. And of course, in my tinnitus, that that took the longest. And it isn't completely gone even now."
+},
+{
+"seek": 1741,
+"text": "If I get under stress, I can still hear it a little hiss. But it was bad enough. I was having trouble hearing people speak because of the ringing in my ears. And that dissipated. So, again, there's there's a long list of things. If you look at the video on on YouTube, you'll see that my mustache and beard were pretty much exact, pure white at that point."
+},
+{
+"seek": 1763,
+"text": "But my my hair has turned gray and I got some color back. And I stopped losing my hair. Some of it has grown back, but not enough, you'd be able to notice it in a video like this. But the I've been able to it is like the the aging stopped. And I now look like I did when I was like 15 years ago. It bears probably low on the body's priority list for, you know, life preservation."
+},
+{
+"seek": 1789,
+"text": "And so if you're at the point where hair is coming back and getting color again, all the other systems are probably doing well. Yes. And I think that if people do the start inhaling the browns gas at a very young age, they their life expectancy will be considerably longer because the rodent tests with mice and rats are showing a 30 to 50 percent life extension, healthful life extension."
+},
+{
+"seek": 1816,
+"text": "So you're not just living and can't do anything. These are vibrant, healthy for very much longer. So you can imagine that'd be amazing in for people. You can you can do so much more because, shoot, we spend the first third of our life learning what we know how to do. And then we spend another 20 years kind of building into being effective in life."
+},
+{
+"seek": 1843,
+"text": "And then and then you got maybe 10 years of effectiveness. And then you retire. You know what I'm saying? Whereas if you could put another 30 or 40 years of lifespan on a person, how much more could you accomplish? Actually accomplish should be amazing. It'd be exponential. It would. That's that's a good way of looking at it, because all this other stuff, you haven't really done anything."
+},
+{
+"seek": 1863,
+"text": "And then you could do so much more. OK. Yeah, I'm 32. I'm just starting to get the hang of like how to be helpful as a human being. Exactly, exactly. And so at this point, you start actually doing something with your life that is that is meaningful to all of civilization and helping people and that kind of thing. And so you've got 20 years of doing or maybe 30 of doing that."
+},
+{
+"seek": 1888,
+"text": "And and hopefully a lot more because you're in a position to learn and do and and evidently, if you go walking in the snow, you're taking care of yourself much better than the people that are out there playing their video games and what have you. Yeah, yeah, I love I love getting grounded. That's an important daily thing."
+},
+{
+"seek": 1905,
+"text": "I mean, this whole what we're talking about is all relating back to the electric body and electric health. And the Brown's gas machine works on electrolysis. So some of these concepts are on my list of things to interrogate you about after we get through talking about the actual machine and the health benefits and the particularly interested in maybe from where we're at going into the testing for safety, because that was the first thing I tried to get my dad interested in this before we came on the air."
+},
+{
+"seek": 1940,
+"text": "I was talking to him about it. He's a little bit younger than you, actually. I think he's 62. And he's like, well, I would want to be sure that there's a safety test because, you know, he'll he'll eat Taco Bell, but he's afraid that inhaling hydrogen gas might not be safe. So so, you know, is there anything you can say about that other than having tested it on yourself?"
+},
+{
+"seek": 1960,
+"text": "I know you just mentioned that there's been a lot of studies and I don't think he's he's particularly the type that would go and look at them and read them. But maybe if I can tell them that they exist, that that would be helpful. OK, yes. First of all, they use hydrogen even now in heart surgery and things like that, because the hydrogen helps keep the various organs healthy for a lot longer when they're oxygen deprived and what have you."
+},
+{
+"seek": 1988,
+"text": "But if you go to a place called Molecular Hydrogen Institute, that's a very long word, dot com. All one word, molecular hydrogen institute dot com. Tyler LeBaron is a doctor who specialized in hydrogen for health. Back in 2006, 2007, he consulted with me when he was still an intern. And then after that, he went to Japan and worked with a doctor over there that was specializing in hydrogen for health."
+},
+{
+"seek": 2018,
+"text": "And now he's pretty much our North American expert for hydrogen for health. And he has this website, Molecular Hydrogen Institute dot com, where you can look and see the hydrogen studies and and articles and a vast collection of the information that you're just now thinking that your dad would like to know exists. OK, personally, I try to concentrate on Brown's gas, not just hydrogen."
+},
+{
+"seek": 2045,
+"text": "So in my I made another website called Eagle Dash Research dot life. So instead of dot com, it's dot life, L.I.F.E. And the and on that, I put more Brown's gas related, specifically Brown's gas related. Now, whatever hydrogen can do, Brown's gas can do better because it contains electricity. Here we go back with your grounding in such because the electrically expanded water portion of Brown's gas as extra electrons, those electrons are immediately bioavailable."
+},
+{
+"seek": 2081,
+"text": "So as you're inhaling the gas, you're actually inhaling not only the building block of life, which is the hydrogen, but you're inhaling the something to do with it, likely the energy to do with it. If you go to build a brick house, for example, you have a pile of bricks. Some organizing factor and energy has to take each brick and put it where it belongs for the for the house to be built."
+},
+{
+"seek": 2103,
+"text": "The same thing happens in our body as our as our spirit knows how to heal as our bodies know how to heal. They still need energy to do that. And a lot of people who are sick have depleted their energy reserves and their energy generation systems have become compromised. So by inhaling the energy directly with the gas, you accelerate the the healing capability of the gas."
+},
+{
+"seek": 2128,
+"text": "And there's a study going on right now in Germany, which I'm sponsoring, that's showing with zebrafish that the healing capability is about 30 percent better than hydrogen alone. The healing capability of Brown's gas is about 30 percent faster than the than using hydrogen alone. So that gives a better bit better understanding."
+},
+{
+"seek": 2149,
+"text": "And then if you go to my website, there's a page called Plants Don't Lie. You can actually just look that up, Google it or search with DuckDuckGo, which I prefer over Google and just go for Plants Don't Lie. And it'll pop up that article where you can look on my website and you'll see some very interesting things. For example, when you give Brown's gas water to plants in soil, they grow about three times faster."
+},
+{
+"seek": 2181,
+"text": "But if you give Brown's gas water to hydroponic plants, they grow about 10 times faster. Isn't that interesting? So the the plants really require that hydrogen. And incidentally, I put a little video on the bottom having to do with fish showing that fish grow about three times faster. If you bubble their water instead of just using a regular air nitrogen mixture to bubble in the water, you use the Brown's gas to bubble in the water and they grow about three times faster."
+},
+{
+"seek": 2212,
+"text": "And again, because they have the hydrogen, the hydrogen available and I believe the electrically expanded water. Plus, if you're using it to heal things, it heals a lot faster, like burns and scars and such. If you have a burn and you treat it with the Brown's gas right from the start, there's a really good chance it will not scar really bad burn and it'll heal about three times faster."
+},
+{
+"seek": 2234,
+"text": "It's what we're discovering. So, yes, to answer your dad's concerns, there are. Those are resources that you can look for to see that hydrogen really does a good job. So one thing I've done for a while is occasionally I'll buy water that has molecular hydrogen added to it. But, you know, these come in like 16 ounce packets."
+},
+{
+"seek": 2255,
+"text": "You're paying like two bucks for it. And I wonder if despite the fact that I know hydrogen has amazing effects in the body in my kind of wasting money on that relative to the effectiveness of the Brown's gas version, because I mean, I think you've kind of answered the question in terms of how much more helpful it is before it to have the electricity component added, you know, the oomph to actually do something with the building blocks."
+},
+{
+"seek": 2283,
+"text": "But is that type of a product just sort of like a money grubbing activity for a company to capitalize on the new interesting research about hydrogen? Or is there something still worthwhile about that? And like maybe I know there's devices that will add molecular hydrogen to water. There's one from SecretEnergy.com. I've got a guy named Sevin Bomar that just made a less expensive one he calls Hydrolux, but it's still not Brown's gas."
+},
+{
+"seek": 2314,
+"text": "But is that something useful? I'm curious about water in general, too, because you mentioned that you're doing the bubbled water in distilled water. Do you have any thoughts? This is kind of a multifaceted question. But do you have any thoughts about distilled water as opposed to mineralized water in terms of what's good for the body or alkaline versus more pH neutral water?"
+},
+{
+"seek": 2339,
+"text": "Because that's kind of a polarizing topic. Hopefully your questions, you've you've written them down because I can't remember them all. Sure. Yeah, I kind of hit you with a lot right there. Let's talk about water. So let's let's start with distilled water and mineralized water. Mineralized water you should be giving to plants, because generally the minerals in water are not bioavailable."
+},
+{
+"seek": 2360,
+"text": "Most of the minerals that we need for our body we get from plants. The plants have already pre-processed the minerals into something that does become more bioavailable to our body. Now, that's not to say that we can't get minerals directly, but it's a lot harder for the body. For example, you don't get iron from sucking on nails."
+},
+{
+"seek": 2377,
+"text": "You get iron from eating spinach and kelp and maybe kale and things like that. I just got a cast iron skillet. Does that work? No, no, because they say that's like a selling point. It's it's not bad. But the iron, what would I call elemental iron instead of bioavailable iron? It doesn't necessarily do any your body any good."
+},
+{
+"seek": 2403,
+"text": "It doesn't necessarily do it any harm either, though all some things will. And everything has to be in balance. For example, if you get too much calcium, not enough magnesium and such, you'll you'll throw things out of balance. And so it'll end up with a magnesium magnesium deficiency, even if you ordinarily would have had enough because you're getting too much calcium."
+},
+{
+"seek": 2420,
+"text": "All right. So getting back to the water, putting these things or having these things in the water, like lime and things that make a high pH isn't isn't necessarily good. And they discovered again, if you go to the Molecular Hydrogen Institute dot com, there is a technology called ionizer technology, which split water into low and high pH streams."
+},
+{
+"seek": 2443,
+"text": "And that's been around for about 40 years. And they did note that this these electrolyzers, which they're calling ionizers, had health benefits on the on the high pH side. So the it became a common knowledge, which was unfortunately incorrect, that the high pH water was helpful for you because it had these various minerals in it and such."
+},
+{
+"seek": 2468,
+"text": "But it didn't know what's happening is or it wasn't or rather it was, but not for the reason they say. OK. So in any given quantity of water, you have high pH and low pH constituents. And the as it goes through this ionizer, it separated those constituents out. So it didn't add anything as far as constituents is concerned."
+},
+{
+"seek": 2492,
+"text": "But you ended up with things that had alkaline metals or minerals and what have you as the high pH and then acidic type things for the low pH. And the acidic things weren't necessarily good for you. But and they were saying the high the high pH ones were. It turns out that it had absolutely nothing to do with the minerals at all."
+},
+{
+"seek": 2512,
+"text": "When they when they took away the minerals and left the hydrogen, which was incidentally put in the water because the alkaline stuff went off with the cathode and the acidic stuff went off with the anode. Anode was putting oxygen in the water and the cathode was putting hydrogen in the water. So when they were drinking the high pH water, they were actually drinking high concentrations of hydrogen in the water."
+},
+{
+"seek": 2538,
+"text": "And they and what they the scientists finally, just a couple of years ago, did the experiments that they should have done 30 years earlier and took away the pH, but left the hydrogen. The health benefits were retained. When they took away the hydrogen and left the pH, the health benefits disappeared. It was entirely the hydrogen that was giving the health benefits of this water."
+},
+{
+"seek": 2562,
+"text": "Here, alkaline water salespeople tell you that today. Today, they're they're repositioning themselves because they've seen the and and of course, the ionizers that made the most hydrogen were the ones that were the most effective. But they didn't know that until these scientific experiments were done. So personally, I have since 2005 drank 97 percent of my fluid intake is distilled water."
+},
+{
+"seek": 2588,
+"text": "I don't drink coffee or tea or or any of those kind of things. I do distilled water and I get my vitamins and minerals from my food. I drink like I eat organic food as much as possible and and try try to have a very nutritious diet. So the and I've improved on that over the years. Like at first, I was still eating, you know, junk food and what have you."
+},
+{
+"seek": 2608,
+"text": "But I I can really feel it now that I haven't done it for a while. And my body is more attuned to feeling when when there's things that aren't necessarily good for me. So they are in organic for like five or six years. And at this point, like the other stuff doesn't even my body doesn't even register it as food when I look at it."
+},
+{
+"seek": 2631,
+"text": "It's good. Very good. Yes, it was very hard to get over some of these addictions that I had for the treats and candies and what have you. Very difficult. I think sugar is is really the gateway drug personally. Yeah, the hardest core drugs are the ones that are available on every corner. Seriously. And they're causing most of the health issues in America."
+},
+{
+"seek": 2656,
+"text": "Well, pretty much around the world, wherever these things are available. And it just it just escalates from that, like all the diabetes and many of the ailments. And when you're in the hospital, I serve that to you on a tray while they're fixing you. I am really disappointed with allopathic medicine these days. And as far as nutrition goes, when I went to agriculture college, which was another one of my degrees, the they spent quite a lot of time on nutrition."
+},
+{
+"seek": 2686,
+"text": "And in agriculture college, you had I learned how to from apples to zebras. I could I could learn how to properly nourish any of those things. So in the mammalian section, I went to a hospital to talk about nutrition for one reason or another with the dietitian there. And I was absolutely astonished at how little she knew about actual nutrition."
+},
+{
+"seek": 2708,
+"text": "I at that point, my eyes were about this big. I couldn't I couldn't even talk to her because she didn't understand some of the basic concepts about nutrition and what was needed to nourish a body. So obviously, I yeah, hospital food. Now, sorry, they did this cheap stuff. And unfortunately, in my opinion, allopathic medicine is more attuned to mitigating symptoms than it is to curing disease with it, because I even found an article where they actually did a study and concluded that health was not financially beneficial."
+},
+{
+"seek": 2746,
+"text": "OK, health is not profitable. You have to keep the people sick and give them something that makes them feel better, but not actually cure them. So they keep taking the thing that feels better, makes them feel better. So treating symptoms instead of curing disease. And have you spoken to Clive Decarle before? Gentlemen from England."
+},
+{
+"seek": 2764,
+"text": "OK, cool. I love one of my favorite things. He says is your body is not low on pharmaceutical chemicals. And his whole thing is it's all about the nutrients. You get the right building blocks in there and you're set. So you guys definitely have a lot of alignment in your message. Yes. And anybody that actually starts to study what's actually going on ends up with, I would believe, similar conclusions."
+},
+{
+"seek": 2787,
+"text": "Again, I'm an alternative energy researcher. I've been kind of thrown into this alternative health aspect of what's going on, almost dragged into it by my customers and what have you. But being the kind of person I am, I decided to dive right in and make an optimized machine for health. And I believe my personal belief, comparing with 50 different other ones out there, there are a lot of different technologies."
+},
+{
+"seek": 2815,
+"text": "The AquaCure is the safest machine, also the most practical and the most functional. It can do the most health protocols. And it's practical in that it takes relatively little maintenance for what it needs. And it's the safest machine because I built redundancy safety in every step. So there is very little chance that anyone could hurt themselves or the machine and and just go on from there."
+},
+{
+"seek": 2844,
+"text": "Yeah, that's a good we got like 15 minutes left in first hour. A lot of people will still hear the second hour. But let's talk about that AquaCure, the, you know, use of the machine, the maintenance of the machine, the setup of the machine, what someone would expect if they actually did get one and what it's like using that on a daily basis."
+},
+{
+"seek": 2867,
+"text": "OK, let's just put a pin in that, since we only have 15 minutes. There was an additional thing in the timeline that I wanted to mention. OK, once I put out the ER 50 and I started getting the health benefits back from the people that were actually inhaling the gas, which, like I said, I got 10 times more benefit from the inhaling than I'd ever had from the drinking of the water."
+},
+{
+"seek": 2888,
+"text": "All these things about my body started to heal. I started getting testimonials back from people, the same sort of thing. And one of them, about three months in, was a woman who had lupus. And she said, in three weeks time, her lupus symptoms disappeared three weeks time. I had been battling, I and my late wife had been battling lupus for, depending on when you start the timeline between five and eight years."
+},
+{
+"seek": 2920,
+"text": "We'd been battling the lupus. If my late wife had been able to inhale the gas, I believe that she would have been cured. Her body would have healed. And she would have and that wonderful woman would still be here. Like, I can't even tell you how great she was. She was a multimedia artist. She was way advanced spiritually."
+},
+{
+"seek": 2942,
+"text": "She was just an incredible, incredible person. My life has been so much better because of her. So when this woman got back to me and said that in only three weeks time, her lupus symptoms were healed, it just laid me out. Like all the grief that I had felt from missing this woman was just it was almost too much to handle because I had in my own shop from 1986, the Brown's gas technology that could have and I believe would have cured this beautiful, wonderful person."
+},
+{
+"seek": 2983,
+"text": "And the only way that I could get myself back up off the floor was to to convince myself that I was going to make sure that I was going to have help as many other people as possible. And that's where it came for the AcquaCure. Eventually, I started with a relatively simple product and increased the efficiency and then went on from there."
+},
+{
+"seek": 3004,
+"text": "So that's my life mission. I am I am financially well off. I don't need to be doing this. I could I could just retire and sit on a beach somewhere. I'm doing this because it's what's needed to be done. I have to do it. I can't do anything else. I need I need to help as many people as possible. In honor of this wonderful woman."
+},
+{
+"seek": 3029,
+"text": "So now we can talk about the AcquaCure. Well, I just want to comment, because I've heard this part of your story, and it must be unimaginably difficult to go through that. But also, you know, the the creator puts blessings in even especially in the hardest experiences. So to me, it sounds almost like a comic book superhero origin story that you learned the most powerful way that you could learn the importance and value of the gift that you have to share with the world and are more inspired and motivated to do that than any financial gain or any idea of fame or, you know, affluence could ever inspire in you."
+},
+{
+"seek": 3071,
+"text": "So we must really right now. I just want to give thanks and honor to God and to your late wife for setting you up with that experience as difficult and hard to even imagine as it must be that now you're here. Now you're sharing this message. And so many people have been benefiting from what you do. I've heard many, many good results and stories from people who've gotten aqua cure machines."
+},
+{
+"seek": 3097,
+"text": "And I mean, it makes perfect sense to the simplest solutions are often right under our nose, and they're the most powerful. So I just want to really express my gratitude for, you know, you and for your late wife and for the creator for setting up this storyline for your experience in this incarnation so that you can be a champion for real help and real health."
+},
+{
+"seek": 3123,
+"text": "Thank you. I thank you. OK, so your question about the machines. Yes, yes. I know it probably takes a second to, like, collect yourself with all that because it's heavy duty. Yeah, yeah, when I relive it, it's it's tough. But life does go on and I do have a purpose and I am helping. And I know that she first of all, she's still with me in the spirit."
+},
+{
+"seek": 3152,
+"text": "And and there's been some interesting things happen in my life that shows that she's helping me from the other side, whatever, however she can. Something I want to talk about down the road in this conversation is how your spiritual life may have changed with both your wife's passing, but also the addition of inhaling Brown's gas, because from my experience, improvement of health also enriches spiritual experiences dramatically."
+},
+{
+"seek": 3176,
+"text": "So that's definitely part of the equation. I'd like to explore more after we talk about the machine itself. Yeah, actually, physically, emotionally, not spiritually, but emotionally, the Brown's gas helps as well. It's one of the side effects that I just recently discovered. Actually, I didn't realize it at the first, but it but a doctor pointed out to me, a doctor in Germany who had been studying these sort of things."
+},
+{
+"seek": 3201,
+"text": "When you're inhaling the Brown's gas, it's almost impossible to be depressed. This is a very interesting side effect. So anybody who's having this major anxiety and stress in their lives and such, the Brown's gas really does help. When I was in the throes of grief and I was simply inhaling the gas because I threw myself into my work and I didn't care if I lived or died."
+},
+{
+"seek": 3222,
+"text": "And there were times when I even was forgetting to breathe. I was my grief was crushing me so much that I would realize I would start to feel faint and my chest would hurt. And I realized I hadn't even taken a breath in a while. So I'd have to remember to breathe. And when I started inhaling the Brown's gas, that dissipated and it was gone."
+},
+{
+"seek": 3240,
+"text": "But I didn't realize that at the time. I only realized it now years later when the doctor said she's noticing with her patients that they don't with their depressed, their depression lifts almost immediately. So emotionally, the Brown's gas helps as well as physically. And I believe spiritually as well, we can get into that."
+},
+{
+"seek": 3259,
+"text": "So the Brown's gas machine, the aqua here, you pretty much it. There's videos online. If people email me, I can I can send the video so you can see exactly how to set it up and how to maintain it. But you're just simply adding water. It's turning water into hydrogen oxygen gas. So you have to add pure water every so often distilled water."
+},
+{
+"seek": 3280,
+"text": "And then every so 100 or more hours, you clean the machine because there's some sludge that forms in the machine and stuff like that. And that involves dumping it out, letting the sludge settle and then putting the electrolyte back in. The electrolyte is a lye water mixture, but it's only enough concentration that it's like liquid soap."
+},
+{
+"seek": 3300,
+"text": "It's almost identical to liquid soap. It's being used like people can buy these containers where they can squirt liquid soap. So the lye isn't dangerous, but you don't want to inhale it. So when the gas is being made, the lye stays in the machine. It's called a catalyst. It stays in the machine. Only the hydrogen and oxygen come out."
+},
+{
+"seek": 3320,
+"text": "But a teeny amount of water moisture comes out as well. And the lye can ride out on that little teeny amount of water moisture. So over time, it can build up in the liquid bubbler. So I have a little humidifier that takes that that condenses that water moisture out so that you can take that water and put it back into the machine."
+},
+{
+"seek": 3339,
+"text": "And then you have pure gas coming out of that. So that's the kind of the setup of it. And the nice thing about the way that I put it together, again, I like two first. I like doing two things at the same time. I've set it up so that you can be making your bubbled water to drink at the same time as inhaling the gas. So the gas goes through the drinking water first and puts its charge in it."
+},
+{
+"seek": 3362,
+"text": "And then you're drinking you're inhaling the gas after that. Which brings me back to why I make a machine rather than just selling bottled water. First of all, you can't inhale bottled water and you get 10 times the benefit from the inhalation than you possibly could from the drinking of the water. But you do need to drink water."
+},
+{
+"seek": 3380,
+"text": "And the water you drink should be hydrogen rich, in my opinion. Buying the hydrogen rich water in a packet, the hydrogen can actually go out of the packet. And I don't know what the dates are. There would be a stale date. But if you test the water you're getting in the packets, it's likely that you don't have as much hydrogen in there as you think or as they say you do, because the hydrogen can actually go right through the packet."
+},
+{
+"seek": 3403,
+"text": "If you have a water bottle like this one here, it's got a sealed lid. And you put the browns gas bubbled water in there. Half the goodness is gone in a day. OK, room temperature sealed bottle in a day is half gone. So the the packets of hydrogen rich water that you get are likely to have a lot less hydrogen in them after a few weeks than then you would think that they would have."
+},
+{
+"seek": 3431,
+"text": "So you're best off drinking the hydrogen rich water as soon as possible, because that's the optimum level. And I like to start my break of my day with drinking a liter or a quart of the hydrogen rich water and then do another quart sipping it through the day, depending on what's going on. And another thing is. And as you age, a lot of people lose the thirst."
+},
+{
+"seek": 3455,
+"text": "They don't get as thirsty. And it turns out that they feel hungry instead. So they end up eating food instead of drinking water. So I always recommend drinking at least a cup or more of water before eating, like 20 minutes before 20, 30 minutes before eating. That not only primes the body with the juices, the liquidity that you need for digestion, but it also takes care of that thirst."
+},
+{
+"seek": 3482,
+"text": "So you don't eat as much food because you were actually feeling thirsty, not hungry. And so that's the answer to some of the questions. Yeah, yeah. So it's not too difficult once it's all is the setup pretty easy once you receive the machine and get it going. You know, is this something a non genius inventor can make sure it works properly in their home?"
+},
+{
+"seek": 3506,
+"text": "That's kind of what I wanted to make sure everybody felt comfortable about. Yes, there is a learning curve, but it's like a Keurig machine, which has come out in the last few years. My mom can run one of those so she can do this. I don't even know how to run my wife's Keurig machine. OK, but but it's it's on the same level of a learning curve where you just got to know where to put the water, what buttons to push, that kind of thing."
+},
+{
+"seek": 3534,
+"text": "And and so she does her own thing. I can kind of do it now, but it's on that same kind of a level with running a Keurig machine. Yeah. OK, cool. So before we move over to our two, which will be available for people on my Patreon and on Rockfin, Rockfin being a big platform, it's kind of like the Netflix of of independent creators."
+},
+{
+"seek": 3559,
+"text": "So people that are already members there that follow you can find this conversation there, even if they weren't subscribed to me specifically. So before we move over to that second hour, and I have a lot of much, much more, what do we say, unique questions for you in terms of stuff I've heard you talk about in interviews for that section."
+},
+{
+"seek": 3581,
+"text": "But I wanted to make sure and give people your websites one more time. You kindly provided us with an interverse discount code. If you could mention that and anything you want to say to the first hour people before we depart over into the second segment. OK, so the interverse is just that. It's the discount code for 15 percent off of the AquaCare, which I'm very happy to give your listeners."
+},
+{
+"seek": 3611,
+"text": "So and it's spelled just like that, interverse. When you go to the website at I go to eagle dash research dot life website, just so you don't get confused with all the other thousands of pages of things that doesn't have anything to do with the AquaCare and and then click on the buying of the AquaCare and use the discount."
+},
+{
+"seek": 3633,
+"text": "Now, that'll take you directly to the page on the eagle dash research dot com website where the sales page is for the AquaCare. And currently, we do have a back order, but it's it and it's and it's unfortunate, but we we are increasing production. So hopefully that'll get taken care of relatively quickly. And what was some of the other things that the people might want to know?"
+},
+{
+"seek": 3659,
+"text": "Oh, I just wanted to make sure that you gave those websites and you said any closing thoughts for our free free hour audience before we move over. It's been a real pleasure getting to hear your story and this conversation. And I just love your energy, man. You definitely have the vibrant, youthful brilliance of somebody that's in amazing and immaculate health."
+},
+{
+"seek": 3682,
+"text": "And that's the biggest testimonial of anything that you could provide for us. Well, I feel good. I feel really good. I could be in better shape physically, and I've started working out a little bit because my wife says, you know, you you got to and and she's like that. They like strong ideas. Yes, they do that they can, you know, hold themselves up and and take care of matters when it's necessary."
+},
+{
+"seek": 3708,
+"text": "So but the main thing is I have no aches or pains. OK, like I had arthritis. One of the things was I had arthritis in my hands and I was starting to lose some of the functionality. And I have full, full movement, full functionality, zero pain anywhere in my body, no joints, no muscles, no anything. In fact, when I'm when I do sprain myself, there was a time I sprained my shoulder when I was pounding a post in a steel post."
+},
+{
+"seek": 3734,
+"text": "I normally would take about three weeks to heal a sprain that was that bad. Three days, three days, it was totally one hundred percent gone. So that pain is one another one of those things that disappears with the with the brown scabs. I think we could go on and on. But and I think that people really do want to listen to the next hour."
+},
+{
+"seek": 3754,
+"text": "Definitely. I think so, too. It's going to be very interesting. We have things on the table like energy research. And of course, more about the Brown's gas and maybe other healing modalities. So we'll head over there. And thanks, George, for this amazing first hour. It's been really good time and excited to keep going."
+},
+{
+"seek": 3835,
+"text": "Oh, damn, that was really good. What an amazing talk. That was the type of conversation that I really hope to have with George, because when you have a guy who goes around and makes it on the podcast circuit with a lot of shows, there's the risk of the same thing being repeated from show to show kind of a lot. And I know that plenty of you will be only hearing this for the first time or maybe the last time you heard it was quite a while back."
+},
+{
+"seek": 3862,
+"text": "And it's a good refresher. But I'm and I'm really excited that the interverse angle took things, at least in directions that I hadn't heard him speak on before. Maybe in some places he has because he does do a lot of shows. He's very much a tireless champion for this particular nutritional remedy for basically everything that could go wrong in a body."
+},
+{
+"seek": 3884,
+"text": "So I'm looking forward to exploring the modality myself and would be pretty stoked if somebody out there picked up one of these machines using the interverse code, which would give you a discount 15 percent off. Really generous. So thank you, George, for that, you know, and I can't fully advocate it without having tried it myself."
+},
+{
+"seek": 3906,
+"text": "So we know that if you are looking at this as some big snake oil sales pitch, I'm sorry, because I think this conversation was amazingly inspirational, regardless of where you come down on deciding to do aqua cure machine or not. You have a genius inventor. You have a deeply spiritual guy. And we talked a lot more about the spiritual side of things in our two."
+},
+{
+"seek": 3929,
+"text": "You have somebody with a very extremely heartfelt and sincere desire to help the world with George Wiseman. And the extreme trauma that he went through that brought him to this place of sort of like a superhero origin story to be so radically dedicated to bringing this information and this technology to the world. I've heard him say it in other places, and he said it on interverse that he would like everyone or lots of people to be building these machines for themselves to have."
+},
+{
+"seek": 3959,
+"text": "He wouldn't even consider it competition if other manufacturers were building them. It's like we just need more of them in the world. So that is a very good feeling message. And the truth is, I think health solutions are a nutritional base, like the real solutions, and that we should be focused on that and simple answers, usually the best."
+},
+{
+"seek": 3981,
+"text": "And what is simpler than hydrogen? It's literally the simplest atom that there is. And I never even thought about it before as a holy trinity until we were talking, but as a positive, negative, neutral, you know, proton, electron, neutron, that's hydrogen, one, one, one. That's super mercury, super holy trinity. Man, so there's a lot, but we got to make sure you all know what happened in the plus extension."
+},
+{
+"seek": 4007,
+"text": "If you're still here in 2022, not a member of InnerVerse Plus, either on Patreon or Rockfin, I don't know what you're doing. You're missing out on the good stuff, because we often don't really get into the wildest reaches of the talk until we've had an hour to warm up. And I don't gate you from the content to try to be like some money miser grubber, but we got to have an avenue for reciprocity here."
+},
+{
+"seek": 4033,
+"text": "What I'm doing is is not free. First of all, hosting this show, the the technology I use, the equipment that I need. None of that is free. I mean, not to complain about it, but it's quite a lot of money, actually, to provide a broadcast at the level that this show has gotten to in terms of like visual. What is it? The production value, right?"
+},
+{
+"seek": 4058,
+"text": "So it's a value for value thing. If you find that you really like what I do and the majority of it is free, you get vibrant two plus hour episodes totally free. I do, you know, those group divination Oracle sessions all the time. Those are totally free. And the first hour of the InnerVerse conversation totally free. So there's like only one part of that whole constellation of content that I'm asking for some reciprocity to access, which would be the plus extension, second hour conversations with the main show."
+},
+{
+"seek": 4088,
+"text": "And it's really worth it. I mean, you're you're talking five dollars a month for the Patreon, which is Patreon dot com slash InnerVerse or ten dollars a month for Rockfin. But on Rockfin, you get all these other creators content. So it's beautiful. So, you know, help me help you. Let's let's do this. I would love to have more people jump on and get access to the archives as we go into 2022, because it's not just this episode you get for that price of admission."
+},
+{
+"seek": 4113,
+"text": "You get all the ones that have come before. And if you want to just even do a month and then dip to check out the ones you're most interested in hearing, go for it. Do it now, because it's a lot easier to just listen to the whole show week to week rather than try to go back to the archives and start halfway through podcasts."
+},
+{
+"seek": 4130,
+"text": "You've already heard the first half of although most of them are probably worth listening to twice. So anyway, that's my pitch. I'd love to have more of you on on the plus extensions. It's really worth it. In this particular episode, I got my notes. They're kind of scattered, but I'll go through some of the things that we talked about in the hour, too."
+},
+{
+"seek": 4146,
+"text": "First of all, like how his spiritual life with his wife's passing changed and some really interesting after death communication stuff that came up in very emotional. I can tell that he's still like honestly traumatized about what happened. And that's understandable. I don't know if that type of thing ever fully heals. Like it's going to how could you ever talk about an experience like he went through with his wife and not feel the deep, deep sadness of your best friend being, you know, taken away from you or if that's the right way of putting it."
+},
+{
+"seek": 4182,
+"text": "So it's really hard, but also beautiful to hear of the way that the love transcends the boundaries of life and death. And, you know, that's just something I always want to talk about. And we we highlighted the positives of that experience as best we could, despite how hard it must have been. We also talked about. Let's see here the electrolysis process and this sludge that comes out of the Brown's gas machine that maybe has something to do with the idea of the expanding earth or growing land in the Electric Universe theory."
+},
+{
+"seek": 4217,
+"text": "So a cool continuation of the ideas that me and Ben Balderson have come up with in our conversations in recent episodes. We talked about new water, and that was an interesting concept for me. I've never heard of new water, like the actual creation of new water on a molecular level, and it's a blank slate to be programmed and potentially even in ways that are mind blowing."
+},
+{
+"seek": 4241,
+"text": "Like, well, we're talking like new water that could possibly generate, you know, do the lead to gold aspect of alchemy in a physical sense. The possibilities seem pretty off the chain. We discussed how the yeah, we discussed, let's see, we already got into the spiritual expansion aspect of getting healthier. That was part of it."
+},
+{
+"seek": 4263,
+"text": "We talked about the possibility of humans and the life on Earth having a better hydrogen levels in the past. And how that might have happened or what it might have looked like, why it's different now. We discussed this water in general a lot, like distilled water, alkaline water, mineralized water. We got into George's thoughts on other healing modalities, like using sound and light, which you guys know, I'm really into sound related topics, sound healing."
+},
+{
+"seek": 4294,
+"text": "And we discussed George's free energy research. And we could have talked more. That was a topic that will probably come up in a future conversation if I have him back on, which I would love to. So if you liked my talk with George and there's certain things that you'd like to hear him get into and you want to send me an email about that or hit me up on Telegram, I'll take note because if I had a good list of questions and directions to take a talk with him again, I would have him on again pretty soon."
+},
+{
+"seek": 4320,
+"text": "He's an awesome guy. Super inspirational. So that's some of the stuff you'll hear in the Plus extension. And oh, we've talked about even using the the hydrogenated Brown's gas water on your pets to improve their health and quality of life. So that's pretty awesome, too. A lot of good stuff there. I really hope that some of you use this episode as your springboard to jump into the plus content in the extended episodes."
+},
+{
+"seek": 4347,
+"text": "It is well worth it. And I'm really glad to be back from that long hiatus of taking a break from interverse episodes. This was the first time in a while that I got to have a one on one conversation with a genius that I've never talked to before. You know, we did already get Gabriel in for the first episode of the year."
+},
+{
+"seek": 4366,
+"text": "And he's no doubt a genius, but we're also buddies. So like we're talking all the time. Not that it isn't special to me. It totally is. But getting into the new and learning and all that, it's my favorite part of being a host. And this conversation was an example of why I love what I do and why I feel so so grateful that I led my life in the direction to be able to do what I love and do more of it and more of it."
+},
+{
+"seek": 4390,
+"text": "So this year is going to be just phenomenal, phenomenal. I have a strong feeling about that. And part of what is going to be so great about it is that is the first year that from the beginning, I am working with you, the listeners as clients to do sound healing sessions and one on one Oracle Card counseling. If any of that sounds cool and you would like to work with me and do a one hour sound healing session or a card spread to help you see your perspective and your mindset on life a little more clearly and get some good deep messages from higher self."
+},
+{
+"seek": 4424,
+"text": "Hit me up. Let's do it. Check my website or the links in the show description for more information about the sound healing process, because I talk about it so often. I will go into it in too much depth right now. But there was a recent five brands episode 20 that you can find on my YouTube or my Rockfin channel. We did a free group sound healing tune up."
+},
+{
+"seek": 4446,
+"text": "And I know that this is a powerful modality, so I can't say I'm fully surprised, but it was really pleasing to hear all the feedback from the people that tuned into that live sound healing and let me know the results of the experience and how effective it was. Also, people who tuned in not live told me it was effective."
+},
+{
+"seek": 4464,
+"text": "So I am already convinced that this is a powerful use of the technology of sound to help move stuck energy and get things flowing and improve our quality of life and emotional state, which leads to improvements in health. But it's still like, even though I know that it works, it's still like, wow, that's a pleasant surprise to hear just how well it works and how many people have worked for."
+},
+{
+"seek": 4487,
+"text": "So maybe I'll do another one of those in the near future. I really enjoy it. It's kind of a lot of setup and a lot of energy for me to make that happen. But you guys were really generous with the tips on the Rock fan page during the group sound healing session. So that kind of made it worth my while. I appreciate that a lot."
+},
+{
+"seek": 4507,
+"text": "Not that it isn't worth my while to do the service for free. I want you guys to get the experience. But when there's reciprocity, it's just beautiful. It makes me feel more inspired to keep doing it because I feel appreciated. And I'm a normal human being that likes to be recognized and appreciated and especially reciprocated financially for the work."
+},
+{
+"seek": 4526,
+"text": "So I love that. I appreciate you guys a lot. And looking forward to the future. Hit me up. Chance to InnerVerse podcast dot com. If you want to work together or you just want to put my eyes on some material or link me up with a cool guest or other podcaster that you want to see me collab with. Always helpful to get that feedback from people."
+},
+{
+"seek": 4546,
+"text": "And of course, we're on Telegram. We're going into the year strong with over 400 people in the group chat on the InnerVerse Telegram. And we have fun conversations in there every day. Lately, I've been kind of showing off my barefoot walking in the snow through the park, grounding daily practice. My feet are getting pretty tough, y'all."
+},
+{
+"seek": 4566,
+"text": "I've been doing this for a while, a couple of years now. So, you know, coming in there and compete. Let's compete on how long we can put our feet in the snow this winter and walk on the grass despite the wet coldness. And take it slow if you're going to do that. Don't get frostbite, but you're stronger than you think. And especially if you're using your breath to warm yourself up."
+},
+{
+"seek": 4588,
+"text": "What you can do is pretty amazing. So let's see, is there anything else housekeeping wise that I need to talk to you about while I've got you here? Once I start, it's fun. I'm in this flow of chatting to the empty room and to the screen. But I know you guys are hearing it later in the future. But I got nothing else for you."
+},
+{
+"seek": 4608,
+"text": "I guess we'll wrap it up. Big, big appreciation for you to tune in and check out what I'm doing. Don't forget on the Wednesday nights, we're doing Vibrant. Still, there was a great one last week with Mark Steeves from My Family Thinks I'm Crazy and Mike Winner called in for a good chunk of the time during that. And he's the co-host of Alpha Vedic podcast with Bear Lando."
+},
+{
+"seek": 4630,
+"text": "Watch out for some future collaborations with me and those guys. They are such a huge inspiration, especially on the electric health and the bioterrain model of health, which I still have a lot to learn about. You know, I don't like put myself on one side or another of a fence. Maybe there's still something pathogenic that exists."
+},
+{
+"seek": 4648,
+"text": "Maybe not, though. Don't want to argue about it. I just am here to learn. And anyway, watch out for that. There's a that's a really good Vibrant episode. I'm going to get it up on the RSS feed, too. But it's way better to check it out as a video. So apart from that, Wednesday nights, Weaving Spiders. Welcome. I'll be there every week that I possibly can."
+},
+{
+"seek": 4670,
+"text": "That's a YouTube channel. Weaving Spiders. Welcome. Look them up. Good friends of mine. The most fun ever. And I'm going to play us out with a song called Breathe. I felt appropriate. Breathe by Eric Prides, featuring the singer from Pendulum named Rob Swyer, who is an awesome singer. I really like the track. So stick around for after I'm done, Jibber jabbering at you."
+},
+{
+"seek": 4695,
+"text": "And you can hear the music and see the graphics that I made for the for the outro video. That's a fun extra thing that I like to do because I like to be creative and put my spin on every episode and not just do the same thing every week. I like that about the show. It may be a waste of time in some people's minds to make these graphics and go the extra mile."
+},
+{
+"seek": 4716,
+"text": "And some people might see it and be like, this is a shill. It's too high budget, but this is not high budget. This is me with like phone apps and Adobe After Effects and like a baseline skill level of self taught ability to put these things together. And I do it just for the fun because I find aesthetics to be really important."
+},
+{
+"seek": 4735,
+"text": "So if I didn't get to be creative with life and have that unique artistic spin on things, then I wouldn't really want to do what I was doing in the first place. It's kind of what I like most is art. And this lifestyle lets me do more art. So I'm super grateful about that. I love you all. Thanks for tuning in. I'll catch you guys on the flip."
+},
+{
+"seek": 4757,
+"text": "Enjoy the outro music. Don't forget, we can get together for sound healing. Oracle card counseling. Get on Telegram links to everything, all the ways you can support the show. You can get your supplements from Clive Decaro through my link. Support me that way. You can check out the stuff on secret energies shop metaphysical tool kits also linked in the show notes."
+},
+{
+"seek": 4778,
+"text": "And now, which will be for the first time and going forward, you can use the interverse code to get an aqua cure machine, which is expensive. I'm not going to lie. Those things are not cheap, but it should last forever. You can you can use it. A lot of people could use it, maybe like you and family members or a group of friends could go in on one and split the cost and and have something that could really, really benefit you."
+},
+{
+"seek": 4802,
+"text": "But you got to start now or start sooner than later, because as George was saying, it's not like, oh, it cures you tomorrow. It's an over time cumulative effect of your body having the nutrition it needs to build itself properly. And you know what? He's not wrong. We're 60 plus percent hydrogen. So taking in hydrogen makes a lot of sense."
+},
+{
+"seek": 4821,
+"text": "And I plan to at some point try this out myself. However, whatever I do, whatever it takes, I'm going to get myself one. Hopefully, my parents can get one and I can experiment with theirs and help them set it up, because I really want them to have it. Yeah, I don't even want to go into this, but my dad's been in the hospital with pneumonia after."
+},
+{
+"seek": 4843,
+"text": "What they call coded COVID being the thing that got him there. But what I happen to know is that he doesn't take care of his nutrition well. And so it makes perfect sense to me that this type of outcome and illness would eventually happen, especially in the winter, when our body goes through a detox phase anyway. So take care of yourselves, get the nutrition you need."
+},
+{
+"seek": 4864,
+"text": "Your body's not low on pharmaceutical chemicals. That stuff is not a cure. We need nutrition. We need the macro and micronutrients, the building blocks of our body for life. And the real alchemical great work is getting your personal cabinet of of chemistry, your body in order, all the things in the right place and the right measure. And yeah, it starts with it starts there."
+},
+{
+"seek": 4888,
+"text": "It starts with what we eat, of course. And that's enough preaching. I want you all healthy. I'm telling you, I'm telling you, like health is awesome. Health is wealth. I feel so strong, stronger than I've ever felt in my life. And my habits are better than they've ever been. And it feels good to feel good. The universe is energy."
+},
+{
+"seek": 4905,
+"text": "So your vibe is the only thing you have any control over. And it's what matters most. And it's what everything around you will reflect. So get your vibe right by getting your your nutrition right. That's step one. OK, let's play the outro music. Eric Prides, Breathe, awesome track. I've loved it for years. And you guys are the bomb."
+},
+{
+"seek": 4924,
+"text": "Much love. Talk to you soon. And let me know if you pick up an AquaCure or you've already been using it. I want to hear some testimonials from people. All right. Enough out of me. Bye bye."
+}
+]

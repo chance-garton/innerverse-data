@@ -1,0 +1,6299 @@
+{
+ "generated": "2026-12-07T21:52:47Z",
+ "mode": "apply",
+ "count": 400,
+ "readyBefore": 294,
+ "counts": {
+  "live with file": 337,
+  "already done": 0,
+  "guest spots": 43
+ },
+ "passed": 147,
+ "failed": 147,
+ "results": [
+  {
+   "slug": "inner-whirled-32",
+   "title": "Exposing the Astrological Errors of Fomenko's New Chronology",
+   "date": "2026-11-01",
+   "duration": "1h 36m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-11-01 - Exposing the Astrological Errors of Fomenkos New Chronology.txt",
+   "format": "A",
+   "maxStampGap": 147,
+   "paragraphs": 195,
+   "words": 15113,
+   "firstSeek": 0,
+   "lastSeek": 5735,
+   "runtimeSeconds": 5760,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "kyle-denton-herbal-dentistry",
+   "title": "The Tooth Truths Most Dentists Won't Admit, with Kyle Denton of Tippecanoe Herbs",
+   "date": "2026-10-25",
+   "duration": "1h 6m",
+   "audioOffset": 0,
+   "guests": [
+    "Kyle Denton"
+   ],
+   "file": "2026-10-25 - The Tooth Truths Most Dentists Wont Admit with Kyle Denton of Tippecanoe Herbs.txt",
+   "format": "A",
+   "maxStampGap": 144,
+   "paragraphs": 126,
+   "words": 12214,
+   "firstSeek": 0,
+   "lastSeek": 3988,
+   "runtimeSeconds": 3960,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "astroherbalism-libra",
+   "title": "Libra Herbs: What Makes a Plant Venusian? | Astro-Herbalism",
+   "date": "2026-10-21",
+   "duration": "1h 42m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Kyle Denton",
+    "Mario Garza",
+    "Michelle Lundquist"
+   ],
+   "file": "2026-10-21 - Libra Herbs - What Makes a Plant Venusian - Astro-Herbalism.txt",
+   "format": "A",
+   "maxStampGap": 149,
+   "paragraphs": 150,
+   "words": 18438,
+   "firstSeek": 3,
+   "lastSeek": 6162,
+   "runtimeSeconds": 6120,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-31",
+   "title": "Is Fomenko Legit? | Checking the Receipts On New Chronology",
+   "date": "2026-10-18",
+   "duration": "1h 30m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-10-18 - Is Fomenko Legit - Checking the Receipts On New Chronology.txt",
+   "format": "B",
+   "maxStampGap": 180,
+   "paragraphs": 109,
+   "words": 14850,
+   "firstSeek": 0,
+   "lastSeek": 5416,
+   "runtimeSeconds": 5400,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "dawn-lester-terrain-parenting",
+   "title": "What Really Makes Kids Sick? Dawn Lester on Terrain Parenting",
+   "date": "2026-10-11",
+   "duration": "1h 18m",
+   "audioOffset": 0,
+   "guests": [
+    "Dawn Lester"
+   ],
+   "file": "2026-10-11 - What Really Makes Kids Sick Dawn Lester on Terrain Parenting.txt",
+   "format": "A",
+   "maxStampGap": 148,
+   "paragraphs": 128,
+   "words": 13337,
+   "firstSeek": 0,
+   "lastSeek": 4663,
+   "runtimeSeconds": 4680,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-30",
+   "title": "Why Was Tartaria Erased From The Map? Grand Tartary Explained",
+   "date": "2026-10-04",
+   "duration": "1h 17m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-10-04 - Why Was Tartaria Erased From The Map - Grand Tartary Explained.txt",
+   "format": "B",
+   "maxStampGap": 82,
+   "paragraphs": 130,
+   "words": 12476,
+   "firstSeek": 3,
+   "lastSeek": 4575,
+   "runtimeSeconds": 4620,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "nathanoakley1980",
+   "title": "Nathan Oakley: Why the Globe Needs a Flat Earth",
+   "date": "2026-09-27",
+   "duration": "1h 8m",
+   "audioOffset": 0,
+   "guests": [
+    "Nathan Oakley"
+   ],
+   "file": "2026-09-27 - Nathan Oakley Why the Globe Needs a Flat Earth.txt",
+   "format": "A",
+   "maxStampGap": 147,
+   "paragraphs": 120,
+   "words": 11580,
+   "firstSeek": 0,
+   "lastSeek": 4036,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "astrotheology-101",
+   "title": "What Connects Christianity, Tarot & the Stars? Astrotheology 101 with Chance Garton & Meg Moonbeam",
+   "date": "2026-09-20",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "Meg Moonbeam"
+   ],
+   "file": "2026-09-20 - What Connects Christianity, Tarot & the Stars - Astrotheology 101 with Chance Garton & Meg Moonbeam.txt",
+   "format": "A",
+   "maxStampGap": 149,
+   "paragraphs": 158,
+   "words": 12673,
+   "firstSeek": 0,
+   "lastSeek": 4494,
+   "runtimeSeconds": 4560,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "astroherbalism-virgo",
+   "title": "Virgo Season Herbs: Gentle Plant Medicine for Digestion, Nerves & Calm | Astro Herbalism",
+   "date": "2026-09-16",
+   "duration": "1h 36m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Kyle Denton",
+    "Mario Garza",
+    "Michelle Lundquist"
+   ],
+   "file": "2026-09-17 - Virgo Herbs - Chamomile, Queen Anne's Lace, Madonna Lily, Oats, Wood Betony - Astro Herbalism.txt",
+   "format": "A",
+   "maxStampGap": 148,
+   "paragraphs": 204,
+   "words": 15652,
+   "firstSeek": 0,
+   "lastSeek": 5729,
+   "runtimeSeconds": 5760,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "keys-to-the-tarot",
+   "title": "The Hidden Science of Tarot | Marty Leeds & Mario Garza",
+   "date": "2026-09-09",
+   "duration": "1h 18m",
+   "audioOffset": 0,
+   "guests": [
+    "Marty Leeds",
+    "Mario Garza"
+   ],
+   "file": "2026-09-09 - The Hidden Science of Tarot - Marty Leeds and Mario Garza.txt",
+   "format": "A",
+   "maxStampGap": 141,
+   "paragraphs": 202,
+   "words": 15076,
+   "firstSeek": 0,
+   "lastSeek": 4633,
+   "runtimeSeconds": 4680,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-29",
+   "title": "The Greek Myth That Wasn't Greek: Jason & the Argonauts",
+   "date": "2026-09-02",
+   "duration": "1h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-09-02 - The Greek Myth That Wasn't Greek - Jason & the Argonauts.txt",
+   "format": "C",
+   "maxStampGap": 70,
+   "paragraphs": 87,
+   "words": 13261,
+   "firstSeek": 0,
+   "lastSeek": 4742,
+   "runtimeSeconds": 4740,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "great-chicago-fire",
+   "title": "Was Chicago Firebombed? Tartaria & the Great Fire Conspiracy",
+   "date": "2026-08-26",
+   "duration": "1h 40m",
+   "audioOffset": 0,
+   "guests": [],
+   "file": "2026-08-26 - Was Chicago Firebombed Tartaria & the Great Fire Conspiracy.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 103,
+   "words": 16734,
+   "firstSeek": 0,
+   "lastSeek": 5961,
+   "runtimeSeconds": 6000,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-28",
+   "title": "This Guy Claimed He Found a Tartaria Witness. Is it Real?",
+   "date": "2026-08-19",
+   "duration": "1h 34m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-08-19 - This Guy Claimed He Found a Tartaria Witness. Is it Real.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 120,
+   "words": 15504,
+   "firstSeek": 0,
+   "lastSeek": 5616,
+   "runtimeSeconds": 5640,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "leo-astroherbalism",
+   "title": "Leo Herbs: St John's Wort, Motherwort, Angelica, Sunflower, Hawthorn | Astro Herbalism",
+   "date": "2026-08-16",
+   "duration": "2h 12m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Kyle Denton",
+    "Mario Garza",
+    "Michelle Lundquist"
+   ],
+   "file": "2026-08-16 - Leo Herbs - St John's Wort, Motherwort, Angelica, Sunflower, Hawthorn - Astro Herbalism.txt",
+   "format": "C",
+   "maxStampGap": 654,
+   "paragraphs": 132,
+   "words": 22977,
+   "firstSeek": 5,
+   "lastSeek": 7882,
+   "runtimeSeconds": 7920,
+   "status": "fail",
+   "reasons": [
+    "a 654s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "tamara-sheville",
+   "title": "Can You Prove Earth Is Round? Tamara Sheville's Level Plane Poems",
+   "date": "2026-08-12",
+   "duration": "1h 6m",
+   "audioOffset": 0,
+   "guests": [
+    "Tamara Sheville"
+   ],
+   "file": "2026-08-12 - Can You Prove Earth Is Round Tamara Sheville's Level Plane Poems.txt",
+   "format": "C",
+   "maxStampGap": 67,
+   "paragraphs": 88,
+   "words": 12281,
+   "firstSeek": 0,
+   "lastSeek": 3900,
+   "runtimeSeconds": 3960,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "atoms-dont-exist",
+   "title": "You Can't Prove Atoms Exist, w/ PhD Steven Young (Hedflux) & Marty Leeds (Gnostic Academy)",
+   "date": "2026-08-04",
+   "duration": "1h 9m",
+   "audioOffset": 0,
+   "guests": [
+    "Steven Young",
+    "Marty Leeds"
+   ],
+   "file": "2026-08-04 - You Can't Prove Atoms Exist, w- PhD Steven Young (Hedflux) & Marty Leeds (Gnostic Academy).txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 66,
+   "words": 13299,
+   "firstSeek": 0,
+   "lastSeek": 4069,
+   "runtimeSeconds": 4140,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-27",
+   "title": "They Lied About Tartaria: Insane Asylums and the 1800s Reset Evidence Explained",
+   "date": "2026-07-29",
+   "duration": "2h 9m",
+   "audioOffset": 0,
+   "guests": [],
+   "file": "2026-07-29 - They Lied About Tartaria - Insane Asylums and the 1800s Reset Evidence Explained.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 147,
+   "words": 21605,
+   "firstSeek": 0,
+   "lastSeek": 7725,
+   "runtimeSeconds": 7740,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "meg-moonbeam",
+   "title": "Secret Superpowers In Your Chart: Chiron, Natal Eclipses, & Advanced Astrology with Meg Moonbeam",
+   "date": "2026-07-22",
+   "duration": "1h 3m",
+   "audioOffset": 0,
+   "guests": [
+    "Meg Moonbeam"
+   ],
+   "file": "2026-07-22 - Secret Superpowers In Your Chart: Chiron, Natal Eclipses, & Advanced Astrology with Meg Moonbeam.txt",
+   "format": "A",
+   "maxStampGap": 144,
+   "paragraphs": 143,
+   "words": 10681,
+   "firstSeek": 0,
+   "lastSeek": 3772,
+   "runtimeSeconds": 3780,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-26",
+   "title": "Tartaria and 1800s Insane Asylums: Debunking the Conspiracy Claims with Historical Records",
+   "date": "2026-07-15",
+   "duration": "2h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-07-15 - Tartaria and 1800s Insane Asylums - Debunking the Conspiracy Claims with Historical Records.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 186,
+   "words": 23587,
+   "firstSeek": 0,
+   "lastSeek": 8440,
+   "runtimeSeconds": 8460,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-25",
+   "title": "Tartaria and the 1893 World's Fair: Debunking the Conspiracy Claims with Historical Records",
+   "date": "2026-07-08",
+   "duration": "1h 52m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-07-08 - Tartaria and the 1893 World's Fair - Debunking the Conspiracy Claims with Historical Records.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 133,
+   "words": 18992,
+   "firstSeek": 0,
+   "lastSeek": 6646,
+   "runtimeSeconds": 6720,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "chris-crutchfield",
+   "title": "The Internet of Bodies Wants To Hijack Your Biofield | Chris Crutchfield, Biopsy of a Psyop, 67",
+   "date": "2026-07-01",
+   "duration": "1h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "Chris Crutchfield"
+   ],
+   "file": "2026-07-01 - The Internet of Bodies Wants To Hijack Your Biofield - Chris Crutchfield, Biopsy of a Psyop, 67.txt",
+   "format": "C",
+   "maxStampGap": 67,
+   "paragraphs": 88,
+   "words": 13672,
+   "firstSeek": 0,
+   "lastSeek": 4807,
+   "runtimeSeconds": 4800,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "golden-orphism-book",
+   "title": "The Golden Orphism Book: Is It Real? A Forensic Analysis of the \"Oldest Book In The World\"",
+   "date": "2026-06-24",
+   "duration": "1h 7m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-06-24 - The Golden Orphism Book - Is It Real A Forensic Analysis of the Oldest Book In The World.txt",
+   "format": "C",
+   "maxStampGap": 75,
+   "paragraphs": 73,
+   "words": 11614,
+   "firstSeek": 0,
+   "lastSeek": 3924,
+   "runtimeSeconds": 4020,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jason-quitt-shining-island",
+   "title": "The Real Atlantis: Fall of the Pole Star & World Cataclysms | Jason Quitt on The Shining Island",
+   "date": "2026-06-17",
+   "duration": "1h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Jason Quitt"
+   ],
+   "file": "2026-06-17 - The Real Atlantis - Fall of the Pole Star & World Cataclysms - Jason Quitt on The Shining Island.txt",
+   "format": "C",
+   "maxStampGap": 91,
+   "paragraphs": 86,
+   "words": 12650,
+   "firstSeek": 0,
+   "lastSeek": 4692,
+   "runtimeSeconds": 4740,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "astroherbalism-cancer",
+   "title": "Cancer Season Herbs: Linden, Willow, Marshmallow, Aloe | Astro Herbalism",
+   "date": "2026-06-17",
+   "duration": "2h 11m",
+   "audioOffset": 0,
+   "guests": [
+    "Kyle Denton",
+    "Michelle Lundquist",
+    "Mario Garza",
+    "Emily Ridout"
+   ],
+   "file": "2026-06-17 - Cancer Season Herbs - Linden, Willow, Marshmallow, Aloe - Astro Herbalism.txt",
+   "format": "A",
+   "maxStampGap": 146,
+   "paragraphs": 267,
+   "words": 23024,
+   "firstSeek": 0,
+   "lastSeek": 7881,
+   "runtimeSeconds": 7860,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "brandy-gillmore",
+   "title": "Doctors Said She'd Never Heal. Her Mind Proved Them Wrong. | Brandy Gillmore",
+   "date": "2026-06-10",
+   "duration": "57m",
+   "audioOffset": 0,
+   "guests": [
+    "Brandy Gillmore"
+   ],
+   "file": "2026-06-10 - Doctors Said She'd Never Heal - Her Mind Proved Them Wrong - Brandy Gillmore.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 64,
+   "words": 11156,
+   "firstSeek": 12,
+   "lastSeek": 3381,
+   "runtimeSeconds": 3420,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "astroherbalism-gemini",
+   "title": "Gemini Herbs: Mercury, Cedar, Holy Basil & The Mint Mystery | Astro-Herbalism",
+   "date": "2026-06-05",
+   "duration": "3h 9m",
+   "audioOffset": 0,
+   "guests": [
+    "Kyle Denton",
+    "Mario Garza",
+    "Michelle Lundquist",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2026-06-05 - Gemini Herbs - Mercury, Cedar, Holy Basil & The Mint Mystery - Astro-Herbalism.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 207,
+   "words": 31047,
+   "firstSeek": 4,
+   "lastSeek": 11345,
+   "runtimeSeconds": 11340,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "revelation-mind-war-inner-whirled-23",
+   "title": "The Bible's Scariest Book Is a Forgery: Revelation Mind War",
+   "date": "2026-06-03",
+   "duration": "1h 35m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-06-03 - The Bible's Scariest Book Is a Forgery - Revelation Mind War.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 108,
+   "words": 15044,
+   "firstSeek": 4,
+   "lastSeek": 5731,
+   "runtimeSeconds": 5700,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "mike-winner-ai",
+   "title": "The AI Mirror: Decoding the Black Magic of Artificial Intelligence | Mike Winner (TerrainTV)",
+   "date": "2026-05-27",
+   "duration": "1h 4m",
+   "audioOffset": 0,
+   "guests": [
+    "Mike Winner"
+   ],
+   "file": "2026-05-27 - The AI Mirror - Decoding the Black Magic of Artificial Intelligence - Mike Winner (TerrainTV).txt",
+   "format": "C",
+   "maxStampGap": 3836,
+   "paragraphs": 41,
+   "words": 11368,
+   "firstSeek": 4,
+   "lastSeek": 3802,
+   "runtimeSeconds": 3840,
+   "status": "fail",
+   "reasons": [
+    "a 3836s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "12-gates-new-jerusalem-zodiac-inner-whirled-22",
+   "title": "The Manger Cave, the Virgin Mary and the 12 Zodiac Gates of New Jerusalem",
+   "date": "2026-05-21",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-05-20 - The Manger Cave, the Virgin Mary and the 12 Zodiac Gates - Inner Whirled 22.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 91,
+   "words": 12817,
+   "firstSeek": 10,
+   "lastSeek": 4855,
+   "runtimeSeconds": 4920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "symbolic-studies-wheel",
+   "title": "Mario Garza (Symbolic Studies) | The Wheel, the Bull, and the Chariot That Doesn’t Move",
+   "date": "2026-05-13",
+   "duration": "1h 4m",
+   "audioOffset": 0,
+   "guests": [
+    "Mario Garza"
+   ],
+   "file": "2026-05-13 - Mario Garza (Symbolic Studies) - The Wheel, the Bull, and the Chariot That Doesn't Move.txt",
+   "format": "C",
+   "maxStampGap": 83,
+   "paragraphs": 79,
+   "words": 10770,
+   "firstSeek": 3,
+   "lastSeek": 3830,
+   "runtimeSeconds": 3840,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "the-empire-of-baal-2",
+   "title": "The Empire of Baal Part 2: The Celts, Beltane & the Phoenician Connection",
+   "date": "2026-05-06",
+   "duration": "1h 29m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-05-06 - The Empire of Baal Part 2 - The Celts, Beltane & the Phoenician Connection - Inner Whirled Ep. 21.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 106,
+   "words": 13519,
+   "firstSeek": 3,
+   "lastSeek": 5291,
+   "runtimeSeconds": 5340,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "liev-dalton-beyond-terrain",
+   "title": "Liev Dalton | Beyond Germ Theory: Terrain Medicine, Trauma & the Healing Trap",
+   "date": "2026-04-29",
+   "duration": "1h 6m",
+   "audioOffset": 0,
+   "guests": [
+    "Liev Dalton"
+   ],
+   "file": "2026-04-29 - Liev Dalton - Beyond Germ Theory - Terrain Medicine, Trauma & the Healing Trap.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 73,
+   "words": 11761,
+   "firstSeek": 0,
+   "lastSeek": 3920,
+   "runtimeSeconds": 3960,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-20",
+   "title": "Mary In the Old Testament, Virgo at the Red Sea, & Rev. Taylor's Persecution",
+   "date": "2026-04-22",
+   "duration": "1h 10m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-04-22 - Mary In the Old Testament, Virgo at the Red Sea, & Rev. Taylor's Persecution.txt",
+   "format": "C",
+   "maxStampGap": 91,
+   "paragraphs": 74,
+   "words": 11317,
+   "firstSeek": 0,
+   "lastSeek": 4165,
+   "runtimeSeconds": 4200,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "edith-ubuntu-chan",
+   "title": "Your 6th Sense Is Your 1st Sense: Edith Ubuntu Chan on the New Luminous Human and Psychic Children",
+   "date": "2026-04-17",
+   "duration": "1h 12m",
+   "audioOffset": 0,
+   "guests": [
+    "Edith Ubuntu Chan"
+   ],
+   "file": "2026-04-17 - Your 6th Sense Is Your 1st Sense - Psychic Children & Blindsight - Edith Ubuntu Chan.txt",
+   "format": "C",
+   "maxStampGap": 74,
+   "paragraphs": 69,
+   "words": 11251,
+   "firstSeek": 8,
+   "lastSeek": 4273,
+   "runtimeSeconds": 4320,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-19",
+   "title": "Baal: The Universal Priesthood of Bull, Lord, and Bullion | Bible Etymology Decoded",
+   "date": "2026-04-10",
+   "duration": "1h 35m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-04-10 - The Empire of Baal - Decoding the Priesthood of the Bull Lord - Inner Whirled 19.vtt",
+   "format": "D",
+   "maxStampGap": 95,
+   "paragraphs": 108,
+   "words": 14920,
+   "firstSeek": 0,
+   "lastSeek": 5678,
+   "runtimeSeconds": 5700,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "marizelle-arce-2026",
+   "title": "The Black Death Wasn't a Plague: Dr. Marizelle Arce on Germ Theory, Pleomorphism & Medical History",
+   "date": "2026-04-03",
+   "duration": "1h 11m",
+   "audioOffset": 0,
+   "guests": [
+    "Dr. Marizelle Arce"
+   ],
+   "file": "2026-04-03 - The Black Death Wasn't a Plague - Real History of Germ Theory - Dr. Marizelle Arce.txt",
+   "format": "C",
+   "maxStampGap": 67,
+   "paragraphs": 83,
+   "words": 11051,
+   "firstSeek": 8,
+   "lastSeek": 4227,
+   "runtimeSeconds": 4260,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-18",
+   "title": "The Astrotheology of Moses and Aaron: Hydrolatry, the Dog Star, and the Bible's Priesthood Lineage",
+   "date": "2026-03-27",
+   "duration": "1h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-03-27 - The Astrotheology of Moses and Aaron - Hydrolatry, the Dog Star, and the Bible's Priesthood Lineage.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 90,
+   "words": 12115,
+   "firstSeek": 0,
+   "lastSeek": 4737,
+   "runtimeSeconds": 4740,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "nuke-hoax",
+   "title": "Are Nuclear Bombs Real? Tamara Sheville and Brandon Thomas Decode the Nuke Hoax",
+   "date": "2026-03-21",
+   "duration": "1h 20m",
+   "audioOffset": 65,
+   "guests": [
+    "Tamara Sheville",
+    "Brandon Thomas"
+   ],
+   "file": "2026-03-21 - Are Nuclear Bombs Real - Tamara Sheville and Brandon Thomas Decode the Nuke Hoax.txt",
+   "format": "C",
+   "maxStampGap": 73,
+   "paragraphs": 90,
+   "words": 15239,
+   "firstSeek": 9,
+   "lastSeek": 4737,
+   "runtimeSeconds": 4800,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-17-moses",
+   "title": "Moses and the Universal Myth of the World Reset",
+   "date": "2026-03-13",
+   "duration": "1h 20m",
+   "audioOffset": 56,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-03-13 - Was Moses Actually Bacchus - Decoding the Nile, the Ark and the Astro-Theology of Exodus - Inner Whirled 17.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 93,
+   "words": 12221,
+   "firstSeek": 8,
+   "lastSeek": 4732,
+   "runtimeSeconds": 4800,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "nicholas-leach",
+   "title": "Germ Theory Is the Conspiracy: Nicholas Leach on Terrain Biology, the Biofield and Real Healing",
+   "date": "2026-02-24",
+   "duration": "1h 9m",
+   "audioOffset": 65,
+   "guests": [
+    "Nicholas Leach"
+   ],
+   "file": "2026-02-24 - Germ Theory Is the Conspiracy - Nicholas Leach on Terrain Biology, the Biofield and Real Healing.txt",
+   "format": "C",
+   "maxStampGap": 91,
+   "paragraphs": 71,
+   "words": 11247,
+   "firstSeek": 5,
+   "lastSeek": 4049,
+   "runtimeSeconds": 4140,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-16-moses-astrotheology",
+   "title": "Moses and Jesus Share the Same Mother: Maris and the Astro-Theology of Exodus",
+   "date": "2026-02-16",
+   "duration": "1h 12m",
+   "audioOffset": 54,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-02-16 - Moses and Jesus Share the Same Mother - Maris and the Astro-Theology of Exodus - Inner Whirled 16.txt",
+   "format": "C",
+   "maxStampGap": 71,
+   "paragraphs": 74,
+   "words": 10602,
+   "firstSeek": 7,
+   "lastSeek": 4202,
+   "runtimeSeconds": 4320,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jack-kelley-atlantis-puzzle",
+   "title": "Plato's Republic Was Atlantis's Enemy: Jack Kelley on The Atlantis Puzzle Book",
+   "date": "2026-02-02",
+   "duration": "1h 31m",
+   "audioOffset": 214,
+   "guests": [
+    "Jack Kelley"
+   ],
+   "file": "2026-02-02 - Plato's Republic Was Atlantis's Enemy - Jack Kelley on The Atlantis Puzzle Book.txt",
+   "format": "C",
+   "maxStampGap": 2436,
+   "paragraphs": 79,
+   "words": 13704,
+   "firstSeek": 9,
+   "lastSeek": 7669,
+   "runtimeSeconds": 5460,
+   "status": "fail",
+   "reasons": [
+    "runs to 7669s, past the 5460s runtime (a longer cut?)",
+    "a 2436s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "topher-gardner-elementals-gathering",
+   "title": "Topher Gardner | Finding The Balance: Elementals Gathering, BlackGold BioChar, & Fractal Remediation",
+   "date": "2026-01-22",
+   "duration": "1h 8m",
+   "audioOffset": 0,
+   "guests": [
+    "Topher Gardner"
+   ],
+   "file": "2026-01-22 - Topher Gardner - Finding The Balance - Elementals Gathering, BlackGold BioChar, & Fractal Remediation.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 82,
+   "words": 10959,
+   "firstSeek": 15,
+   "lastSeek": 4030,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-15",
+   "title": "Who Was Moses? Decoding the Ark, the River, and the Astro-Theology of the Bible's Lawgiver",
+   "date": "2025-12-05",
+   "duration": "1h 6m",
+   "audioOffset": 174,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2025-12-05 - Who Was Moses Decoding the Ark, the River, and the Astro-Theology of the Bible's Lawgiver.txt",
+   "format": "C",
+   "maxStampGap": 179,
+   "paragraphs": 38,
+   "words": 10025,
+   "firstSeek": 0,
+   "lastSeek": 3956,
+   "runtimeSeconds": 3960,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "michael-wann",
+   "title": "You Are Here: Reading the Map of Time with Michael Wann",
+   "date": "2025-11-08",
+   "duration": "1h 10m",
+   "audioOffset": 0,
+   "guests": [
+    "Michael Wann"
+   ],
+   "file": "2025-11-08 - You Are Here - Reading the Map of Time with Michael Wann.txt",
+   "format": "D",
+   "maxStampGap": 59,
+   "paragraphs": 116,
+   "words": 10547,
+   "firstSeek": 165,
+   "lastSeek": 4169,
+   "runtimeSeconds": 4200,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 165s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "melissa-kupsch-rmdy-homeopathy-kyle-denton-tippecanoe-herbs",
+   "title": "Resonant Remedies: Melissa Kupsch (RMDY) & Kyle Denton on Homeopathy & Herbal Vitalism",
+   "date": "2025-09-24",
+   "duration": "1h 8m",
+   "audioOffset": 121,
+   "guests": [
+    "Melissa Kupsch",
+    "Kyle Denton"
+   ],
+   "file": "2025-09-24 - Resonant Remedies - Melissa Kupsch (RMDY) & Kyle Denton on Homeopathy & Herbal Vitalism.txt",
+   "format": "C",
+   "maxStampGap": 67,
+   "paragraphs": 75,
+   "words": 11622,
+   "firstSeek": 0,
+   "lastSeek": 4081,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "michael-alberta",
+   "title": "Architects of Perspective: How Ancient History Was Fabricated, Not Found, with Michael Alberta",
+   "date": "2025-08-20",
+   "duration": "1h 32m",
+   "audioOffset": 204,
+   "guests": [
+    "Michael Anthony Alberta"
+   ],
+   "file": "2025-08-20 - Architects of Perspective - How Ancient History Was Fabricated, Not Found, with Michael Alberta.txt",
+   "format": "D",
+   "maxStampGap": 77,
+   "paragraphs": 108,
+   "words": 13314,
+   "firstSeek": 132,
+   "lastSeek": 5485,
+   "runtimeSeconds": 5520,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 132s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "marizelle-arce-terrain-doctor",
+   "title": "Are Germs Really the Enemy? Terrain Doctor Marizelle Arce DESTROYS Medical Myths",
+   "date": "2025-07-14",
+   "duration": "1h 17m",
+   "audioOffset": 210,
+   "guests": [
+    "Dr. Marizelle Arce"
+   ],
+   "file": "2025-07-14 - Are Germs Really the Enemy Terrain Doctor Marizelle Arce DESTROYS Medical Myths.txt",
+   "format": "C",
+   "maxStampGap": 203,
+   "paragraphs": 83,
+   "words": 11829,
+   "firstSeek": 0,
+   "lastSeek": 4606,
+   "runtimeSeconds": 4620,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "christopher-mcintosh-call-of-the-old-gods",
+   "title": "The Call of the Old Gods: Paganism & the Cosmic Archetypal Psyche | Dr. Christopher McIntosh",
+   "date": "2025-06-19",
+   "duration": "1h 59m",
+   "audioOffset": 0,
+   "guests": [
+    "Christopher McIntosh"
+   ],
+   "file": "2025-06-19 - The Call of the Old Gods - Paganism & the Cosmic Archetypal Psyche - Dr. Christopher McIntosh.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 126,
+   "words": 16202,
+   "firstSeek": 0,
+   "lastSeek": 7113,
+   "runtimeSeconds": 7140,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "doctor-craig-koniver",
+   "title": "The Future of REAL Medicine: What's Next? with Doctor Craig Koniver",
+   "date": "2025-05-27",
+   "duration": "1h 12m",
+   "audioOffset": 0,
+   "guests": [
+    "Craig Koniver"
+   ],
+   "file": "2025-05-27 - The Future of REAL Medicine - What's Next with Doctor Craig Koniver.txt",
+   "format": "C",
+   "maxStampGap": 107,
+   "paragraphs": 73,
+   "words": 11878,
+   "firstSeek": 0,
+   "lastSeek": 4208,
+   "runtimeSeconds": 4320,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "brandon-sterling",
+   "title": "Transmute Time into Wealth: The Alchemy of Money with Brandon Sterling",
+   "date": "2025-05-09",
+   "duration": "1h 27m",
+   "audioOffset": 0,
+   "guests": [
+    "Brandon Sterling"
+   ],
+   "file": "2025-05-09 - Transmute Time into Wealth - The Alchemy of Money with Brandon Sterling.txt",
+   "format": "C",
+   "maxStampGap": 51,
+   "paragraphs": 154,
+   "words": 13669,
+   "firstSeek": 0,
+   "lastSeek": 5179,
+   "runtimeSeconds": 5220,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "steve-falconer-scamtarctica",
+   "title": "Cosmic Secrets: Antarctica, the Sun, and the Ultimate Cover-Up with Steve Falconer",
+   "date": "2025-04-24",
+   "duration": "1h 14m",
+   "audioOffset": 0,
+   "guests": [
+    "Steve Falconer"
+   ],
+   "file": "2025-04-24 - Cosmic Secrets - Antarctica, the Sun, and the Ultimate Cover-Up with Steve Falconer.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 41,
+   "words": 13244,
+   "firstSeek": 0,
+   "lastSeek": 4392,
+   "runtimeSeconds": 4440,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "james-frosch-family-fungi-2025",
+   "title": "Transform Your Life with Nature | James Frosch on Fungi & Homesteading",
+   "date": "2025-04-12",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "James Frosch"
+   ],
+   "file": "2025-04-12 - Transform Your Life with Nature - James Frosch on Fungi & Homesteading.txt",
+   "format": "C",
+   "maxStampGap": 61,
+   "paragraphs": 127,
+   "words": 11517,
+   "firstSeek": 88,
+   "lastSeek": 4552,
+   "runtimeSeconds": 4560,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "inner-whirled-14",
+   "title": "Amen's Hidden Meaning: The Secret God Ammon & Ancient Astrotheology",
+   "date": "2025-03-28",
+   "duration": "1h 24m",
+   "audioOffset": 199,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2025-03-28 - Amen's Hidden Meaning - The Secret God Ammon & Ancient Astrotheology - Inner Whirled Ep. 14.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 39,
+   "words": 12814,
+   "firstSeek": 200,
+   "lastSeek": 4965,
+   "runtimeSeconds": 5040,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 200s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-158-eileen-mckusick",
+   "title": "Can We Tune Into God? Exploring The Divine Field of Consciousness w/ Eileen McKusick, Topher & Kyle",
+   "date": "2025-03-27",
+   "duration": "2h 3m",
+   "audioOffset": 0,
+   "guests": [
+    "Eileen McKusick",
+    "Topher Gardner",
+    "Kyle Denton"
+   ],
+   "file": "2025-03-27 - Can We Tune Into God - Exploring The Divine Field of Consciousness w- Eileen McKusick, Topher & Kyle.txt",
+   "format": "C",
+   "maxStampGap": 70,
+   "paragraphs": 139,
+   "words": 19652,
+   "firstSeek": 0,
+   "lastSeek": 7387,
+   "runtimeSeconds": 7380,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "robert-fludd-marty-leeds-steven-young",
+   "title": "A Great Fludd of Truth From a Wonderful Mind with Marty Leeds and Steven Young",
+   "date": "2025-03-17",
+   "duration": "1h 19m",
+   "audioOffset": 86,
+   "guests": [
+    "Marty Leeds",
+    "Steven Young"
+   ],
+   "file": "2025-03-17 - A Great Fludd of Truth From a Wonderful Mind with Marty Leeds and Steven Young.txt",
+   "format": "C",
+   "maxStampGap": 119,
+   "paragraphs": 130,
+   "words": 12804,
+   "firstSeek": 87,
+   "lastSeek": 4621,
+   "runtimeSeconds": 4740,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "jacob-diaz-undercover-virologist",
+   "title": "Powerful Pleomorphs: Never Murder Your Germs Again with Jacob Diaz",
+   "date": "2025-03-12",
+   "duration": "1h 23m",
+   "audioOffset": 87,
+   "guests": [
+    "Jacob Diaz"
+   ],
+   "file": "2025-03-12 - Powerful Pleomorphs - Never Murder Your Germs Again with Jacob Diaz.txt",
+   "format": "C",
+   "maxStampGap": 156,
+   "paragraphs": 91,
+   "words": 13835,
+   "firstSeek": 88,
+   "lastSeek": 4875,
+   "runtimeSeconds": 4980,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "david-pantano",
+   "title": "Secrets of Initiation & The Spirit of Alchemical Hermeticism with David Pantano",
+   "date": "2025-03-04",
+   "duration": "1h 26m",
+   "audioOffset": 0,
+   "guests": [
+    "David Pantano"
+   ],
+   "file": "2025-03-04 - Secrets of Initiation & The Spirit of Alchemical Hermeticism with David Pantano.txt",
+   "format": "C",
+   "maxStampGap": 122,
+   "paragraphs": 132,
+   "words": 11470,
+   "firstSeek": 88,
+   "lastSeek": 5038,
+   "runtimeSeconds": 5160,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-157",
+   "title": "Dis-Inverting Physics w/ Mark Gober & Topher Gardner",
+   "date": "2025-03-01",
+   "duration": "2h 2m",
+   "audioOffset": 0,
+   "guests": [
+    "Mark Gober",
+    "Topher Gardner"
+   ],
+   "file": "2025-03-01 - Dis-Inverting Physics w- Mark Gober & Topher Gardner - Vibe Rant ep. 157.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 128,
+   "words": 19272,
+   "firstSeek": 0,
+   "lastSeek": 7231,
+   "runtimeSeconds": 7320,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-156",
+   "title": "Standing on Titans with Stellium7 and Slick Dissident",
+   "date": "2025-02-21",
+   "duration": "2h 15m",
+   "audioOffset": -187,
+   "guests": [
+    "Mike Wilkerson",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2025-02-21 - Standing on Titans with Stellium7 and Slick Dissident - Vibe Rant ep. 156.txt",
+   "format": "C",
+   "maxStampGap": 79,
+   "paragraphs": 64,
+   "words": 22054,
+   "firstSeek": 0,
+   "lastSeek": 8193,
+   "runtimeSeconds": 8100,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "crrow777-acceptable-year",
+   "title": "Reckoning The Acceptable Year & Revealing The 12 Tribes with Crrow777",
+   "date": "2025-02-16",
+   "duration": "1h 25m",
+   "audioOffset": 231,
+   "guests": [
+    "Dylan Saccoccio",
+    "Crrow777"
+   ],
+   "file": "2025-02-16 - Reckoning The Acceptable Year & Revealing The 12 Tribes with Crrow777 - Inner Whirled Ep. 13.txt",
+   "format": "C",
+   "maxStampGap": 268,
+   "paragraphs": 101,
+   "words": 14239,
+   "firstSeek": 0,
+   "lastSeek": 4832,
+   "runtimeSeconds": 5100,
+   "status": "fail",
+   "reasons": [
+    "ends at 4832s, 268s before the 5100s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-155",
+   "title": "The Reign of Quantity & the Truth About Our Time with Mario Garza of Symbolic Studies",
+   "date": "2025-02-13",
+   "duration": "2h 11m",
+   "audioOffset": 0,
+   "guests": [
+    "Mario Garza"
+   ],
+   "file": "2025-02-13 - The Reign of Quantity & the Truth About Our Time with Mario Garza of Symbolic Studies - Vibe Rant ep 155.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 132,
+   "words": 21770,
+   "firstSeek": 11,
+   "lastSeek": 7805,
+   "runtimeSeconds": 7860,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "camille-sauve-sorcerers-of-stone",
+   "title": "Colossal Lost Secrets of the Sorcerers of Stone with Camille Sauvé",
+   "date": "2025-02-05",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "Camille Sauvé"
+   ],
+   "file": "2025-02-05 - Colossal Lost Secrets of the Sorcerers of Stone with Camille Sauvé.txt",
+   "format": "C",
+   "maxStampGap": 142,
+   "paragraphs": 110,
+   "words": 9659,
+   "firstSeek": 88,
+   "lastSeek": 4418,
+   "runtimeSeconds": 4560,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "matthew-wood-shamanic-herbal",
+   "title": "Unlock Your Medicine Powers with Shamanic Herbal Teacher Matthew Wood",
+   "date": "2025-01-29",
+   "duration": "1h 36m",
+   "audioOffset": 87,
+   "guests": [
+    "Matthew Wood",
+    "Kyle Denton"
+   ],
+   "file": "2025-01-29 - Unlock Your Medicine Powers with Shamanic Herbal Teacher Matthew Wood.txt",
+   "format": "C",
+   "maxStampGap": 89,
+   "paragraphs": 155,
+   "words": 14727,
+   "firstSeek": 88,
+   "lastSeek": 5671,
+   "runtimeSeconds": 5760,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "inner-whirled-12",
+   "title": "The Surprising Reasons Why Jesus Is Called Lord, Revealed",
+   "date": "2025-01-22",
+   "duration": "1h 28m",
+   "audioOffset": 242,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2025-01-22 - The Surprising Reasons Why Jesus Is Called Lord, Revealed.txt",
+   "format": "C",
+   "maxStampGap": 61,
+   "paragraphs": 138,
+   "words": 12383,
+   "firstSeek": 242,
+   "lastSeek": 5245,
+   "runtimeSeconds": 5280,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 242s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "steven-young-elements",
+   "title": "The Five Forgotten Elements: Astonishing Alchemical Knowledge with Steven Young",
+   "date": "2025-01-15",
+   "duration": "1h 21m",
+   "audioOffset": 88,
+   "guests": [
+    "Steven Young"
+   ],
+   "file": "2025-01-15 - The Five Forgotten Elements - Astonishing Alchemical Knowledge with Steven Young.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 141,
+   "words": 12362,
+   "firstSeek": 89,
+   "lastSeek": 4792,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 89s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-154",
+   "title": "The Many Faces of The Green Man with Tippecanoe Herbalist Kyle Denton and the GWB",
+   "date": "2025-01-09",
+   "duration": "2h 22m",
+   "audioOffset": 79,
+   "guests": [
+    "Kyle Denton"
+   ],
+   "file": "2025-01-09 - The Many Faces of The Green Man with Tippecanoe Herbalist Kyle Denton and the GWB - Vibe Rant 154.txt",
+   "format": "C",
+   "maxStampGap": 62,
+   "paragraphs": 248,
+   "words": 22036,
+   "firstSeek": 0,
+   "lastSeek": 8543,
+   "runtimeSeconds": 8520,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "ghost-doctor-chris",
+   "title": "Chris Bores | The Ghost Doctor's Case Files: Haunting Behavior Psychology & The Mental Cosmos",
+   "date": "2025-01-07",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "Chris Bores"
+   ],
+   "file": "2025-01-07 - Chris Bores - The Ghost Doctor's Case Files - Haunting Behavior Psychology & The Mental Cosmos.txt",
+   "format": "C",
+   "maxStampGap": 82,
+   "paragraphs": 127,
+   "words": 12419,
+   "firstSeek": 88,
+   "lastSeek": 4478,
+   "runtimeSeconds": 4560,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "clive-de-carle-nutritional-gnosis",
+   "title": "Clive De Carle | Effective Nutritional Gnosis: Supplements, Health Technology & the Magic Chair",
+   "date": "2024-12-31",
+   "duration": "1h 58m",
+   "audioOffset": 0,
+   "guests": [
+    "Clive de Carle"
+   ],
+   "file": "2024-12-31 - Clive De Carle - Effective Nutritional Gnosis - Supplements, Health Technology & the Magic Chair.txt",
+   "format": "D",
+   "maxStampGap": 159,
+   "paragraphs": 203,
+   "words": 17085,
+   "firstSeek": 88,
+   "lastSeek": 6921,
+   "runtimeSeconds": 7080,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-153",
+   "title": "The Alchemical Crucible of Maiden to Mother w/ Triple Goddess Elise of Family Fungi",
+   "date": "2024-12-30",
+   "duration": "2h 1m",
+   "audioOffset": -186,
+   "guests": [
+    "Elise Frosch",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-12-30 - The Alchemical Crucible of Maiden to Mother w Triple Goddess Elise of Family Fungi - Vibe Rant 153.txt",
+   "format": "D",
+   "maxStampGap": 61,
+   "paragraphs": 215,
+   "words": 18334,
+   "firstSeek": 0,
+   "lastSeek": 7282,
+   "runtimeSeconds": 7260,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-152",
+   "title": "Powerful Astro-Gnosis, Transit Talk & 2024 Cosmic Retrospect with the Peace Dealer",
+   "date": "2024-12-15",
+   "duration": "1h 59m",
+   "audioOffset": 0,
+   "guests": [
+    "Peace Dealer"
+   ],
+   "file": "2024-12-15 - Powerful Astro-Gnosis, Transit Talk & 2024 Cosmic Retrospect with the Peace Dealer - Vibe Rant 152.txt",
+   "format": "D",
+   "maxStampGap": 62,
+   "paragraphs": 65,
+   "words": 19371,
+   "firstSeek": 60,
+   "lastSeek": 7134,
+   "runtimeSeconds": 7140,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 60s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "deepak-chari",
+   "title": "Deepak Chari | Discovering Your True Voice: Biofeedback, Frequency, & Sympathetic Resonance",
+   "date": "2024-12-10",
+   "duration": "1h 12m",
+   "audioOffset": 0,
+   "guests": [
+    "Deepak Chari"
+   ],
+   "file": "2024-12-10 - Deepak Chari - Discovering Your True Voice - Biofeedback, Frequency, & Sympathetic Resonance.txt",
+   "format": "D",
+   "maxStampGap": 75,
+   "paragraphs": 84,
+   "words": 12531,
+   "firstSeek": 88,
+   "lastSeek": 4245,
+   "runtimeSeconds": 4320,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-151",
+   "title": "Non-Directional Electro-HolistiCulture Dialogues with Dr. Moshe Block",
+   "date": "2024-12-05",
+   "duration": "2h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Dr. Moshe Daniel Block"
+   ],
+   "file": "2024-12-05 - Non-Directional Electro-HolistiCulture Dialogues with Dr. Moshe Block - Vibe Rant 151.txt",
+   "format": "D",
+   "maxStampGap": 63,
+   "paragraphs": 169,
+   "words": 21316,
+   "firstSeek": 188,
+   "lastSeek": 8359,
+   "runtimeSeconds": 8340,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 188s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "theory-praxis",
+   "title": "Theory & Praxis: Why Philosophers Never Say What They Mean, with Slick Dissident",
+   "date": "2024-12-03",
+   "duration": "1h 28m",
+   "audioOffset": 87,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-12-03 - Theory & Praxis - Why Philosophers Never Say What They Mean, with Slick Dissident.txt",
+   "format": "D",
+   "maxStampGap": 134,
+   "paragraphs": 91,
+   "words": 12918,
+   "firstSeek": 88,
+   "lastSeek": 5085,
+   "runtimeSeconds": 5280,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "moshe-daniel-block-jewish-identity",
+   "title": "Dr. Moshe Daniel Block | Breaking the Cycle: Jewish Identity & The Victim/Perpetrator Mirror",
+   "date": "2024-11-26",
+   "duration": "1h 41m",
+   "audioOffset": 0,
+   "guests": [
+    "Dr. Moshe Daniel Block"
+   ],
+   "file": "2024-11-26 - Dr. Moshe Daniel Block - Breaking the Cycle - Jewish Identity & The VictimPerpetrator Mirror.txt",
+   "format": "D",
+   "maxStampGap": 176,
+   "paragraphs": 162,
+   "words": 14546,
+   "firstSeek": 88,
+   "lastSeek": 5884,
+   "runtimeSeconds": 6060,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-150",
+   "title": "The King of the World (with Mario Garza of Symbolic Studies, & PK)",
+   "date": "2024-11-21",
+   "duration": "2h 12m",
+   "audioOffset": -189,
+   "guests": [
+    "Mario Garza",
+    "PK",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-11-21 - The King of the World (with Mario Garza of Symbolic Studies, & PK) - Vibe Rant 150.txt",
+   "format": "D",
+   "maxStampGap": 49,
+   "paragraphs": 234,
+   "words": 21044,
+   "firstSeek": 0,
+   "lastSeek": 7950,
+   "runtimeSeconds": 7920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "melchizedek-decoded",
+   "title": "Who Was Melchizedek, The King of Salem?",
+   "date": "2024-11-18",
+   "duration": "1h 9m",
+   "audioOffset": 159,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-11-18 - Who Was Melchizedek, The King of Salem - Inner Whirled Ep. 11 with Dylan Saccoccio Preview.txt",
+   "format": "D",
+   "maxStampGap": 61,
+   "paragraphs": 111,
+   "words": 9796,
+   "firstSeek": 160,
+   "lastSeek": 4096,
+   "runtimeSeconds": 4140,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 160s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "brandy-anderson-afterlife",
+   "title": "Brandy Anderson | A Glimpse Into the Afterlife: Jung, Spirit Communication & Religious Dogma",
+   "date": "2024-11-11",
+   "duration": "1h 13m",
+   "audioOffset": 0,
+   "guests": [
+    "Brandy Anderson"
+   ],
+   "file": "2024-11-11 - Brandy Anderson - A Glimpse Into the Afterlife - Jung, Spirit Communication & Religious Dogma.txt",
+   "format": "D",
+   "maxStampGap": 235,
+   "paragraphs": 118,
+   "words": 11669,
+   "firstSeek": 88,
+   "lastSeek": 4145,
+   "runtimeSeconds": 4380,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)",
+    "ends at 4145s, 235s before the 4380s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-149",
+   "title": "The Great Whiteboard Brotherhood vs. The Infinite Paradox",
+   "date": "2024-11-08",
+   "duration": "2h 23m",
+   "audioOffset": -128,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "PK"
+   ],
+   "file": "2024-11-08 - The Great Whiteboard Brotherhood vs. The Infinite Paradox - Vibe Rant 149.txt",
+   "format": "D",
+   "maxStampGap": 63,
+   "paragraphs": 249,
+   "words": 20909,
+   "firstSeek": 58,
+   "lastSeek": 8595,
+   "runtimeSeconds": 8580,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "mark-gober-cosmos",
+   "title": "Science is a House of Cards? The 96% \"Dark Matter\" Delusion | Upside Down Cosmos with Mark Gober",
+   "date": "2024-11-04",
+   "duration": "1h 23m",
+   "audioOffset": 87,
+   "guests": [
+    "Mark Gober"
+   ],
+   "file": "2024-11-04 - Science is a House of Cards The 96% Dark Matter Delusion - Upside Down Cosmos with Mark Gober.txt",
+   "format": "D",
+   "maxStampGap": 74,
+   "paragraphs": 145,
+   "words": 15192,
+   "firstSeek": 88,
+   "lastSeek": 4963,
+   "runtimeSeconds": 4980,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-148",
+   "title": "Halloween Dad Rant with Jorge Mesa (Third Eye Edify)",
+   "date": "2024-10-31",
+   "duration": "2h 16m",
+   "audioOffset": -161,
+   "guests": [
+    "Jorge Mesa",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-10-31 - Halloween Dad Rant with Jorge Mesa (Third Eye Edify) - Vibe Rant 148.txt",
+   "format": "D",
+   "maxStampGap": 63,
+   "paragraphs": 245,
+   "words": 22779,
+   "firstSeek": 13,
+   "lastSeek": 8126,
+   "runtimeSeconds": 8160,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "stellium7",
+   "title": "Mike Wilkerson | Stellium7's Investigations: Petra-Genesis, Fractal Fossils and Titanology 101",
+   "date": "2024-10-14",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Mike Wilkerson"
+   ],
+   "file": "2024-10-14 - Mike Wilkerson - Stellium7's Investigations - Petra-Genesis, Fractal Fossils and Titanology 101.txt",
+   "format": "D",
+   "maxStampGap": 246,
+   "paragraphs": 137,
+   "words": 13192,
+   "firstSeek": 88,
+   "lastSeek": 4674,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-147",
+   "title": "Jesus & Chill-iads with Marty Leeds (Gnostic Academy) & Topher Gardner (BioCharisma)",
+   "date": "2024-10-10",
+   "duration": "2h 15m",
+   "audioOffset": -185,
+   "guests": [
+    "Topher Gardner",
+    "Marty Leeds"
+   ],
+   "file": "2024-10-10 - Jesus & Chill-iads with Marty Leeds (Gnostic Academy) & Topher Gardner (BioCharisma) - Vibe Rant 147.txt",
+   "format": "D",
+   "maxStampGap": 60,
+   "paragraphs": 232,
+   "words": 21721,
+   "firstSeek": 0,
+   "lastSeek": 8105,
+   "runtimeSeconds": 8100,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-146",
+   "title": "The Obstacle is the Course with Mr. Permiebear (Grateful Harvest) & Topher Gardner",
+   "date": "2024-10-06",
+   "duration": "2h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Topher Gardner",
+    "Adam Stevens",
+    "Kyle Denton"
+   ],
+   "file": "2024-10-06 - The Obstacle is the Course with Mr. Permiebear (Grateful Harvest) & Topher Gardner - Vibe Rant 146.txt",
+   "format": "D",
+   "maxStampGap": 62,
+   "paragraphs": 180,
+   "words": 22206,
+   "firstSeek": 0,
+   "lastSeek": 8370,
+   "runtimeSeconds": 8460,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "abraham-and-sarah-decoded",
+   "title": "Who Were Abraham and Sarah? Decoding the Symbolism, Astro-Theology and Ancient Roots",
+   "date": "2024-10-06",
+   "duration": "1h 4m",
+   "audioOffset": 205,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-10-06 - Who Were Abraham and Sarah Decoding the Symbolism, Astro-Theology and Ancient Roots.txt",
+   "format": "D",
+   "maxStampGap": 70,
+   "paragraphs": 40,
+   "words": 8828,
+   "firstSeek": 208,
+   "lastSeek": 3770,
+   "runtimeSeconds": 3840,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 208s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-145",
+   "title": "The Celestial Code of Sacred Archeo-Astronomy with John McHugh & Jason Quitt",
+   "date": "2024-10-01",
+   "duration": "2h 13m",
+   "audioOffset": 0,
+   "guests": [
+    "John McHugh",
+    "Jason Quitt"
+   ],
+   "file": "2024-10-01 - The Celestial Code of Sacred Archeo-Astronomy with John McHugh & Jason Quitt - Vibe Rant 145.txt",
+   "format": "D",
+   "maxStampGap": 54,
+   "paragraphs": 235,
+   "words": 19224,
+   "firstSeek": 0,
+   "lastSeek": 7959,
+   "runtimeSeconds": 7980,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "maryn-green-indie-birth",
+   "title": "Maryn Green | Reclaiming the Mystery of Life: Private Midwifery and the Indie Birth Association",
+   "date": "2024-10-01",
+   "duration": "1h 15m",
+   "audioOffset": 0,
+   "guests": [
+    "Maryn Green"
+   ],
+   "file": "2024-10-01 - Maryn Green - Reclaiming the Mystery of Life - Private Midwifery and the Indie Birth Association.txt",
+   "format": "D",
+   "maxStampGap": 240,
+   "paragraphs": 119,
+   "words": 11591,
+   "firstSeek": 87,
+   "lastSeek": 4260,
+   "runtimeSeconds": 4500,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)",
+    "ends at 4260s, 240s before the 4500s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "steven-young-a-fools-wisdom",
+   "title": "The PhD Physicist Who Realized Modern Science is a Myth | Steven Young (Hedflux)",
+   "date": "2024-09-24",
+   "duration": "1h 20m",
+   "audioOffset": 87,
+   "guests": [
+    "Steven Young"
+   ],
+   "file": "2024-09-24 - The PhD Physicist Who Realized Modern Science is a Myth - Steven Young (Hedflux).txt",
+   "format": "D",
+   "maxStampGap": 491,
+   "paragraphs": 49,
+   "words": 12197,
+   "firstSeek": 87,
+   "lastSeek": 4309,
+   "runtimeSeconds": 4800,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)",
+    "ends at 4309s, 491s before the 4800s runtime (short coverage)",
+    "a 491s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-144",
+   "title": "Harvest Moon Hangout with Tippecanoe Herbalist Kyle Denton, Topher Gardner & Slick",
+   "date": "2024-09-20",
+   "duration": "2h 12m",
+   "audioOffset": 0,
+   "guests": [
+    "Topher Gardner",
+    "Kyle Denton",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-09-20 - Harvest Moon Hangout with Tippecanoe Herbalist Kyle Denton, Topher Gardner & Slick - Vibe Rant 144.txt",
+   "format": "D",
+   "maxStampGap": 61,
+   "paragraphs": 212,
+   "words": 20536,
+   "firstSeek": 0,
+   "lastSeek": 7900,
+   "runtimeSeconds": 7920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-143",
+   "title": "Never Forget Conspiracy Nostalgia with Paranoid American & Slick Dissident",
+   "date": "2024-09-20",
+   "duration": "2h 13m",
+   "audioOffset": -186,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Paranoid American"
+   ],
+   "file": "2024-09-20 - Never Forget Conspiracy Nostalgia with Paranoid American & Slick Dissident - Vibe Rant 143.txt",
+   "format": "D",
+   "maxStampGap": 61,
+   "paragraphs": 236,
+   "words": 23261,
+   "firstSeek": 0,
+   "lastSeek": 7969,
+   "runtimeSeconds": 7980,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "noahs-ark-decoded",
+   "title": "Noah's Ark Decoded: Why Every Flood Myth in World Mythology Is the Same Story",
+   "date": "2024-09-20",
+   "duration": "1h 9m",
+   "audioOffset": 258,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-09-20 - Noah's Ark Decoded - Why Every Flood Myth in World Mythology Is the Same Story.txt",
+   "format": "D",
+   "maxStampGap": 89,
+   "paragraphs": 75,
+   "words": 10148,
+   "firstSeek": 259,
+   "lastSeek": 4051,
+   "runtimeSeconds": 4140,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 259s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "jack-kelley-atlantis",
+   "title": "Atlantis Was Never in the Atlantic Ocean: Jack Kelley on The Atlantis Puzzle Documentary",
+   "date": "2024-09-17",
+   "duration": "1h 29m",
+   "audioOffset": 88,
+   "guests": [
+    "Jack Kelley"
+   ],
+   "file": "2024-09-17 - Atlantis Was Never in the Atlantic Ocean - Jack Kelley on The Atlantis Puzzle Documentary.txt",
+   "format": "D",
+   "maxStampGap": 164,
+   "paragraphs": 45,
+   "words": 14134,
+   "firstSeek": 88,
+   "lastSeek": 5176,
+   "runtimeSeconds": 5340,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "jason-quitt-annunaki",
+   "title": "Your Skeleton Has the Same Sacred Numbers as Ancient Babylon: Jason Quitt on Gates of the Anunnaki",
+   "date": "2024-09-10",
+   "duration": "1h 13m",
+   "audioOffset": 88,
+   "guests": [
+    "Jason Quitt"
+   ],
+   "file": "2024-09-10 - Your Skeleton Has the Same Sacred Numbers as Ancient Babylon - Jason Quitt on Gates of the Anunnaki.txt",
+   "format": "D",
+   "maxStampGap": 198,
+   "paragraphs": 45,
+   "words": 9820,
+   "firstSeek": 88,
+   "lastSeek": 4120,
+   "runtimeSeconds": 4380,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)",
+    "ends at 4120s, 260s before the 4380s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-142",
+   "title": "Lighting the Void Walkers & Exploring the Fringe (FM) with Paranormalogist Joe Rupe",
+   "date": "2024-09-03",
+   "duration": "1h 53m",
+   "audioOffset": -186,
+   "guests": [
+    "Joe Rupe",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-09-03 - Lighting the Void Walkers & Exploring the Fringe (FM) with Paranormalogist Joe Rupe - Vibe Rant 142.txt",
+   "format": "D",
+   "maxStampGap": 61,
+   "paragraphs": 200,
+   "words": 18019,
+   "firstSeek": 0,
+   "lastSeek": 6767,
+   "runtimeSeconds": 6780,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "david-mathisen-aboriginal",
+   "title": "David Warner Mathisen | Aboriginal Astrotheology: The Star Myths of Africa, Australia and India",
+   "date": "2024-09-03",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "David Warner Mathisen"
+   ],
+   "file": "2024-09-03 - David Warner Mathisen - Aboriginal Astrotheology - The Star Myths of Africa, Australia and India.txt",
+   "format": "D",
+   "maxStampGap": 203,
+   "paragraphs": 80,
+   "words": 12262,
+   "firstSeek": 88,
+   "lastSeek": 4657,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)",
+    "ends at 4657s, 263s before the 4920s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-141",
+   "title": "Health Improvement Through Astrology with Dominique Cordivari (Epiastrology)",
+   "date": "2024-08-25",
+   "duration": "1h 50m",
+   "audioOffset": -191,
+   "guests": [
+    "Dominique Cordivari",
+    "Kayleigh Berkana"
+   ],
+   "file": "2024-08-25 - Health Improvement Through Astrology with Dominique Cordivari (Epiastrology) - Vibe Rant 141.txt",
+   "format": "D",
+   "maxStampGap": 72,
+   "paragraphs": 89,
+   "words": 19230,
+   "firstSeek": 0,
+   "lastSeek": 6571,
+   "runtimeSeconds": 6600,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "decoding-pontifex-maximus",
+   "title": "The Priest as Mediator: Decoding Pontifex Maximus, Moses, and Hermes Through Astro-Theology",
+   "date": "2024-08-25",
+   "duration": "47m",
+   "audioOffset": 162,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-08-25 - The Priest as Mediator - Decoding Pontifex Maximus, Moses, and Hermes Through Astro-Theology.txt",
+   "format": "D",
+   "maxStampGap": 163,
+   "paragraphs": 72,
+   "words": 6615,
+   "firstSeek": 0,
+   "lastSeek": 2740,
+   "runtimeSeconds": 2820,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "marty-leeds-gnosticism-defined",
+   "title": "Marty Leeds | The Definite Super Knowledge: Gnosticism Defined and the Tenets of the Order",
+   "date": "2024-08-19",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "Marty Leeds"
+   ],
+   "file": "2024-08-19 - Marty Leeds - The Definite Super Knowledge - Gnosticism Defined and the Tenets of the Order.txt",
+   "format": "D",
+   "maxStampGap": 115,
+   "paragraphs": 127,
+   "words": 13487,
+   "firstSeek": 88,
+   "lastSeek": 4445,
+   "runtimeSeconds": 4560,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-140",
+   "title": "Biofield Psychopomps & The Ancestral River Float Trip with Carla Adams",
+   "date": "2024-08-15",
+   "duration": "2h 12m",
+   "audioOffset": -117,
+   "guests": [
+    "Carla Adams",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-08-15 - Biofield Psychopomps & The Ancestral River Float Trip with Carla Adams - Vibe Rant 140.txt",
+   "format": "D",
+   "maxStampGap": 75,
+   "paragraphs": 208,
+   "words": 19697,
+   "firstSeek": 0,
+   "lastSeek": 7860,
+   "runtimeSeconds": 7920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "keith-thompson-ufo-paradox",
+   "title": "Keith Thompson | Psyche & The UFO Paradox Symbolic and Mythic Patterns In The World Soul",
+   "date": "2024-08-13",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Keith Thompson"
+   ],
+   "file": "2024-08-13 - Keith Thompson - Psyche & The UFO Paradox Symbolic and Mythic Patterns In The World Soul.txt",
+   "format": "D",
+   "maxStampGap": 212,
+   "paragraphs": 52,
+   "words": 12623,
+   "firstSeek": 88,
+   "lastSeek": 4708,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-139",
+   "title": "The Great Whiteboard Brotherhood Vs Philosophical Bladesmen of the New Word Order",
+   "date": "2024-08-11",
+   "duration": "2h 36m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "PK"
+   ],
+   "file": "2024-08-11 - The Great Whiteboard Brotherhood Vs Philosophical Bladesmen of the New Word Order - Vibe Rant 139.txt",
+   "format": "C",
+   "maxStampGap": 70,
+   "paragraphs": 198,
+   "words": 20622,
+   "firstSeek": 191,
+   "lastSeek": 9369,
+   "runtimeSeconds": 9360,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 191s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "mark-gober-contact",
+   "title": "Mark Gober | Contacting “Alien” Intelligence: Mysteries of Life Generation and Consciousness",
+   "date": "2024-08-04",
+   "duration": "1h 14m",
+   "audioOffset": 88,
+   "guests": [
+    "Mark Gober"
+   ],
+   "file": "2024-08-04 - Mark Gober - Contacting “Alien” Intelligence - Mysteries of Life Generation and Consciousness.txt",
+   "format": "C",
+   "maxStampGap": 159,
+   "paragraphs": 84,
+   "words": 12218,
+   "firstSeek": 88,
+   "lastSeek": 4281,
+   "runtimeSeconds": 4440,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-138",
+   "title": "Turning Recent Events On Their Medusa's Head with Astrologer Kayleigh Berkana",
+   "date": "2024-08-02",
+   "duration": "2h 6m",
+   "audioOffset": 0,
+   "guests": [
+    "Kayleigh Berkana",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-08-02 - Turning Recent Events On Their Medusa's Head with Astrologer Kayleigh Berkana - Vibe Rant 138.txt",
+   "format": "C",
+   "maxStampGap": 70,
+   "paragraphs": 165,
+   "words": 18075,
+   "firstSeek": 186,
+   "lastSeek": 7533,
+   "runtimeSeconds": 7560,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 186s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-137",
+   "title": "Auryn Power with Michelle Lundquist (Healing Home) & Mario Garza (Symbolic Studies)",
+   "date": "2024-07-28",
+   "duration": "2h 30m",
+   "audioOffset": 0,
+   "guests": [
+    "Michelle Lundquist",
+    "Mario Garza"
+   ],
+   "file": "2024-07-28 - Auryn Power with Michelle Lundquist (Healing Home) & Mario Garza (Symbolic Studies) - Vibe Rant 137 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 4401,
+   "paragraphs": 36,
+   "words": 13139,
+   "firstSeek": 3,
+   "lastSeek": 4599,
+   "runtimeSeconds": 9000,
+   "status": "fail",
+   "reasons": [
+    "ends at 4599s, 4401s before the 9000s runtime (short coverage)",
+    "a 4401s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "inner-whirled-7",
+   "title": "Better the Devil You Know: Decoding the Book of Job, Apollo and the Astro-Theology of Reverend Taylor",
+   "date": "2024-07-26",
+   "duration": "49m",
+   "audioOffset": 240,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-07-26 - Better the Devil You Know - Decoding the Book of Job, Apollo and the Astro-Theology of Reverend Taylor.txt",
+   "format": "C",
+   "maxStampGap": 88,
+   "paragraphs": 25,
+   "words": 6494,
+   "firstSeek": 241,
+   "lastSeek": 2844,
+   "runtimeSeconds": 2940,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 241s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-136",
+   "title": "CosmoGenesis & Other Creative Acts with VOLO (Oliver Brusca)",
+   "date": "2024-07-18",
+   "duration": "1h 51m",
+   "audioOffset": 0,
+   "guests": [
+    "Oliver Brusca (VOLO)"
+   ],
+   "file": "2024-07-18 - CosmoGenesis & Other Creative Acts with VOLO (Oliver Brusca) - Vibe Rant 136.txt",
+   "format": "C",
+   "maxStampGap": 86,
+   "paragraphs": 47,
+   "words": 16626,
+   "firstSeek": 0,
+   "lastSeek": 6311,
+   "runtimeSeconds": 6660,
+   "status": "fail",
+   "reasons": [
+    "ends at 6311s, 349s before the 6660s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "dave-maybe-auricular-medicine",
+   "title": "Dave Maybee | Holistic Auricular Medicine, Fractal Mysteries & The Ear's Energetic Anatomy",
+   "date": "2024-07-15",
+   "duration": "1h 23m",
+   "audioOffset": 0,
+   "guests": [
+    "Dave Maybee"
+   ],
+   "file": "2024-07-15 - Dave Maybee - Holistic Auricular Medicine, Fractal Mysteries & The Ear's Energetic Anatomy.txt",
+   "format": "C",
+   "maxStampGap": 229,
+   "paragraphs": 91,
+   "words": 11934,
+   "firstSeek": 88,
+   "lastSeek": 4751,
+   "runtimeSeconds": 4980,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-135",
+   "title": "Verbal Judo, Tactical Communication, & Social Engineering with Slick Dissident",
+   "date": "2024-07-11",
+   "duration": "2h 59m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-07-11 - Verbal Judo, Tactical Communication, & Social Engineering with Slick Dissident - Vibe Rant 135 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 5097,
+   "paragraphs": 44,
+   "words": 13678,
+   "firstSeek": 4,
+   "lastSeek": 5643,
+   "runtimeSeconds": 10740,
+   "status": "fail",
+   "reasons": [
+    "ends at 5643s, 5097s before the 10740s runtime (short coverage)",
+    "a 5097s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "inner-whirled-6",
+   "title": "The Devil In the Details: Rev. Robert Taylor, the Solar Adversary and the Serpent Decoded",
+   "date": "2024-07-11",
+   "duration": "23m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-07-11 - The Devil In the Details, Rev. Robert Taylor's AstroTheological Lectures - Inner Whirled 6 (Preview).txt",
+   "format": "D",
+   "maxStampGap": 163,
+   "paragraphs": 11,
+   "words": 3150,
+   "firstSeek": 4,
+   "lastSeek": 1267,
+   "runtimeSeconds": 1380,
+   "status": "fail",
+   "reasons": [
+    "ends at 1267s, 113s before the 1380s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "elise-frosch",
+   "title": "Elise Frosch | Preparing For Childbearing: Advice and Techniques For Ecstatic Natural Birth",
+   "date": "2024-07-09",
+   "duration": "2h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "Elise Frosch"
+   ],
+   "file": "2024-07-09 - Elise Frosch - Preparing For Childbearing - Advice and Techniques For Ecstatic Natural Birth.txt",
+   "format": "C",
+   "maxStampGap": 91,
+   "paragraphs": 64,
+   "words": 20266,
+   "firstSeek": 3,
+   "lastSeek": 8216,
+   "runtimeSeconds": 8400,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-134",
+   "title": "Playing Your Source Cards, Divination & The Fractal Blueprint with Alexander Dunlop",
+   "date": "2024-07-03",
+   "duration": "1h 55m",
+   "audioOffset": 0,
+   "guests": [
+    "Alexander Dunlop"
+   ],
+   "file": "2024-07-03 - Playing Your Source Cards, Divination & The Fractal Blueprint with Alexander Dunlop - Vibe Rant 134.txt",
+   "format": "C",
+   "maxStampGap": 77,
+   "paragraphs": 53,
+   "words": 18785,
+   "firstSeek": 4,
+   "lastSeek": 6799,
+   "runtimeSeconds": 6900,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "dental-shaman",
+   "title": "Marc Mortiboys | Meet the Dental Shaman: Holistic Oral Regeneration and Teeth In the Biofield",
+   "date": "2024-07-03",
+   "duration": "1h 27m",
+   "audioOffset": 0,
+   "guests": [
+    "Marc Mortiboys"
+   ],
+   "file": "2024-07-03 - Marc Mortiboys - Meet the Dental Shaman - Holistic Oral Regeneration and Teeth In the Biofield.txt",
+   "format": "C",
+   "maxStampGap": 186,
+   "paragraphs": 86,
+   "words": 14581,
+   "firstSeek": 88,
+   "lastSeek": 5034,
+   "runtimeSeconds": 5220,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)",
+    "no guest name found (Marc Mortiboys): misspelled?"
+   ]
+  },
+  {
+   "slug": "dawn-lester",
+   "title": "Dawn Lester | What Really Makes You Ill? Breaking Through the Shamanic Healing Crisis",
+   "date": "2024-06-24",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Dawn Lester"
+   ],
+   "file": "2024-06-24 - Dawn Lester - What Really Makes You Ill Breaking Through the Shamanic Healing Crisis.txt",
+   "format": "C",
+   "maxStampGap": 102,
+   "paragraphs": 60,
+   "words": 11849,
+   "firstSeek": 88,
+   "lastSeek": 4818,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-133",
+   "title": "Essential Elixirs with Katie Hess of LOTUSWEI, Kyle Denton & Michelle Lundquist",
+   "date": "2024-06-20",
+   "duration": "2h 6m",
+   "audioOffset": -188,
+   "guests": [
+    "Michelle Lundquist",
+    "Kyle Denton",
+    "Katie Hess"
+   ],
+   "file": "2024-06-20 - Essential Elixirs with Katie Hess of LOTUSWEI, Kyle Denton & Michelle Lundquist - Vibe Rant 133.txt",
+   "format": "C",
+   "maxStampGap": 81,
+   "paragraphs": 60,
+   "words": 22360,
+   "firstSeek": 5,
+   "lastSeek": 7724,
+   "runtimeSeconds": 7560,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "kyle-serena-tippecanoe-herbs",
+   "title": "Kyle & Serena | Herbal Support For Mothers: The Journey of Fertility, Pregnancy, Birth & Beyond",
+   "date": "2024-06-17",
+   "duration": "1h 32m",
+   "audioOffset": 0,
+   "guests": [
+    "Kyle Denton",
+    "Serena Marinelli"
+   ],
+   "file": "2024-06-17 - Kyle & Serena - Herbal Support For Mothers - The Journey of Fertility, Pregnancy, Birth & Beyond.txt",
+   "format": "C",
+   "maxStampGap": 167,
+   "paragraphs": 65,
+   "words": 13646,
+   "firstSeek": 88,
+   "lastSeek": 5353,
+   "runtimeSeconds": 5520,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-132",
+   "title": "Crushing, With Boundaries: Supporting Your Inner Nurturer Archetype w/ Beth Martens",
+   "date": "2024-06-13",
+   "duration": "2h 8m",
+   "audioOffset": 0,
+   "guests": [
+    "Beth Martens",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-06-13 - Crushing, With Boundaries - Supporting Your Inner Nurturer Archetype w- Beth Martens - Vibe Rant 132.txt",
+   "format": "C",
+   "maxStampGap": 96,
+   "paragraphs": 59,
+   "words": 21204,
+   "firstSeek": 0,
+   "lastSeek": 7595,
+   "runtimeSeconds": 7680,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-131",
+   "title": "The Sky Clock in Stellarium & Apollo's Pretty Purple Posies w/ PK & Slick Dissident",
+   "date": "2024-06-10",
+   "duration": "2h 3m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "PK"
+   ],
+   "file": "2024-06-10 - The Sky Clock in Stellarium & Apollo's Pretty Purple Posies w- PK & Slick Dissident - Vibe Rant 131.txt",
+   "format": "C",
+   "maxStampGap": 78,
+   "paragraphs": 54,
+   "words": 16595,
+   "firstSeek": 3,
+   "lastSeek": 7377,
+   "runtimeSeconds": 7380,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "crrow777-tragedy-of-lazarus",
+   "title": "Crrow777 on the Tragedy of Lazarus: Belief vs Knowing and the Astro-Theology of the Bible",
+   "date": "2024-06-10",
+   "duration": "46m",
+   "audioOffset": 209,
+   "guests": [
+    "Dylan Saccoccio",
+    "Crrow777"
+   ],
+   "file": "2024-06-10 - Crrow777 on the Tragedy of Lazarus - Belief vs Knowing and the Astro-Theology of the Bible.txt",
+   "format": "C",
+   "maxStampGap": 208,
+   "paragraphs": 30,
+   "words": 6906,
+   "firstSeek": 5,
+   "lastSeek": 2624,
+   "runtimeSeconds": 2760,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "ashley-mosaic-futurism",
+   "title": "Ashley Mosaic | Thriving with Human Design: Astrological Attentiveness & Futuristic Foresight",
+   "date": "2024-06-10",
+   "duration": "1h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Ashley Mosaic"
+   ],
+   "file": "2024-06-10 - Ashley Mosaic - Thriving with Human Design - Astrological Attentiveness & Futuristic Foresight.txt",
+   "format": "C",
+   "maxStampGap": 202,
+   "paragraphs": 84,
+   "words": 13083,
+   "firstSeek": 88,
+   "lastSeek": 4477,
+   "runtimeSeconds": 4740,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)",
+    "ends at 4477s, 263s before the 4740s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-130",
+   "title": "AstroHerbalism: Medicine of the World Tree, with Kyle, Michelle, & Mario",
+   "date": "2024-06-03",
+   "duration": "2h 49m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Kyle Denton",
+    "Mario Garza",
+    "Michelle Lundquist"
+   ],
+   "file": "2024-06-03 - AstroHerbalism - Medicine of the World Tree, with Kyle, Michelle, & Mario - Vibe Rant 130 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 5040,
+   "paragraphs": 40,
+   "words": 13478,
+   "firstSeek": 0,
+   "lastSeek": 5100,
+   "runtimeSeconds": 10140,
+   "status": "fail",
+   "reasons": [
+    "ends at 5100s, 5040s before the 10140s runtime (short coverage)",
+    "a 5040s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "robert-falconer-ifs",
+   "title": "Robert Falconer: Spirit Possession in Therapy, Internal Family Systems and the Others Within Us",
+   "date": "2024-06-03",
+   "duration": "1h 9m",
+   "audioOffset": 89,
+   "guests": [
+    "Robert Falconer"
+   ],
+   "file": "2024-06-03 - Robert Falconer - Spirit Possession in Therapy, Internal Family Systems and the Others Within Us.txt",
+   "format": "C",
+   "maxStampGap": 115,
+   "paragraphs": 63,
+   "words": 9733,
+   "firstSeek": 89,
+   "lastSeek": 4025,
+   "runtimeSeconds": 4140,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 89s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "katie-hess-lotuswei",
+   "title": "Katie Hess | Lotuswei & The Power of Flowers: The Ancient Art of Crafting Plant Essence Elixirs",
+   "date": "2024-05-20",
+   "duration": "1h 14m",
+   "audioOffset": 0,
+   "guests": [
+    "Katie Hess"
+   ],
+   "file": "2024-05-20 - Katie Hess - Lotuswei & The Power of Flowers - The Ancient Art of Crafting Plant Essence Elixirs.txt",
+   "format": "C",
+   "maxStampGap": 205,
+   "paragraphs": 84,
+   "words": 11495,
+   "firstSeek": 88,
+   "lastSeek": 4235,
+   "runtimeSeconds": 4440,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "ray-catania-athiest-afterlife",
+   "title": "Ray Catania | The Atheist and the Afterlife: N.D.E., Mediumship & Managing Psychic Abilities",
+   "date": "2024-05-13",
+   "duration": "1h 11m",
+   "audioOffset": 0,
+   "guests": [
+    "Ray Catania"
+   ],
+   "file": "2024-05-13 - Ray Catania - The Atheist and the Afterlife - N.D.E., Mediumship & Managing Psychic Abilities.txt",
+   "format": "D",
+   "maxStampGap": 138,
+   "paragraphs": 120,
+   "words": 11345,
+   "firstSeek": 88,
+   "lastSeek": 4122,
+   "runtimeSeconds": 4260,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "christopher-mcintosh-tetrad",
+   "title": "Christopher McIntosh | Return of the Tetrad: Occult Forces, Magical Objects & The Cosmic Joke",
+   "date": "2024-05-07",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Christopher McIntosh"
+   ],
+   "file": "2024-05-07 - Christopher McIntosh - Return of the Tetrad - Occult Forces, Magical Objects & The Cosmic Joke.txt",
+   "format": "D",
+   "maxStampGap": 190,
+   "paragraphs": 55,
+   "words": 10193,
+   "firstSeek": 22,
+   "lastSeek": 4670,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "ends at 4670s, 250s before the 4920s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-129",
+   "title": "Faithful Morality, Islamic Law, and Dahwahgram with Matthew Hutchison, LordBear33",
+   "date": "2024-05-06",
+   "duration": "2h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "Matthew Hutchison (LordBear33)",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-05-06 - Faithful Morality, Islamic Law, and Dahwahgram with Matthew Hutchison, LordBear33 - Vibe Rant 129.txt",
+   "format": "C",
+   "maxStampGap": 78,
+   "paragraphs": 65,
+   "words": 23612,
+   "firstSeek": 3,
+   "lastSeek": 8284,
+   "runtimeSeconds": 8400,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "mark-gober",
+   "title": "Mark Gober | An End To Upside Down Thinking: Why Consciousness Matters to Science & Medicine",
+   "date": "2024-04-29",
+   "duration": "1h 22m",
+   "audioOffset": 88,
+   "guests": [
+    "Mark Gober"
+   ],
+   "file": "2024-04-29 - Mark Gober - An End To Upside Down Thinking - Why Consciousness Matters to Science & Medicine.txt",
+   "format": "C",
+   "maxStampGap": 224,
+   "paragraphs": 101,
+   "words": 14156,
+   "firstSeek": 88,
+   "lastSeek": 4696,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-128",
+   "title": "Human Design Questions and Answers with Sophie Fletcher & Yerasimos Stilianessis",
+   "date": "2024-04-25",
+   "duration": "2h 9m",
+   "audioOffset": 0,
+   "guests": [
+    "Yerasimos Stilianessis",
+    "Sophie Fletcher"
+   ],
+   "file": "2024-04-25 - Human Design Questions and Answers with Sophie Fletcher & Yerasimos Stilianessis - Vibe Rant 128.txt",
+   "format": "C",
+   "maxStampGap": 78,
+   "paragraphs": 62,
+   "words": 23032,
+   "firstSeek": 3,
+   "lastSeek": 7763,
+   "runtimeSeconds": 7740,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-4",
+   "title": "The Fallout of Historical Forgery: Poggio Bracciolini, Petrarch and the Faking of Roman Antiquity",
+   "date": "2024-04-25",
+   "duration": "23m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-04-25 - The Fallout of Historical Forgery - Preview of Inner Whirled Ep. 4 (Dylan Saccoccio & Chance Garton).txt",
+   "format": "C",
+   "maxStampGap": 70,
+   "paragraphs": 17,
+   "words": 3660,
+   "firstSeek": 51,
+   "lastSeek": 1338,
+   "runtimeSeconds": 1380,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "waters-above",
+   "title": "Waters Above | Practical Number Mysticism & Mastermind Decoding of the Modern Monomyth",
+   "date": "2024-04-22",
+   "duration": "1h 11m",
+   "audioOffset": 0,
+   "guests": [
+    "Waters Above"
+   ],
+   "file": "2024-04-22 - Waters Above - Practical Number Mysticism & Mastermind Decoding of the Modern Monomyth.txt",
+   "format": "C",
+   "maxStampGap": 109,
+   "paragraphs": 89,
+   "words": 11948,
+   "firstSeek": 88,
+   "lastSeek": 4151,
+   "runtimeSeconds": 4260,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-127",
+   "title": "Kingdoms, Kings & Crosses with Mario Garza of Symbolic Studies",
+   "date": "2024-04-22",
+   "duration": "2h 15m",
+   "audioOffset": 0,
+   "guests": [
+    "Mario Garza"
+   ],
+   "file": "2024-04-22 - Kingdoms, Kings & Crosses with Mario Garza of Symbolic Studies - Vibe Rant 127.txt",
+   "format": "C",
+   "maxStampGap": 78,
+   "paragraphs": 63,
+   "words": 22538,
+   "firstSeek": 3,
+   "lastSeek": 8073,
+   "runtimeSeconds": 8100,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-126",
+   "title": "Mike Wann & The Story of 2024 Eclipse Susquehanna Synchronicities",
+   "date": "2024-04-15",
+   "duration": "1h 45m",
+   "audioOffset": 0,
+   "guests": [
+    "Michael Wann",
+    "Gabe (Slick Dissident)",
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-04-15 - Mike Wann & The Story of 2024 Eclipse Susquehanna Synchronicities - Vibe Rant 126.txt",
+   "format": "C",
+   "maxStampGap": 78,
+   "paragraphs": 50,
+   "words": 18010,
+   "firstSeek": 0,
+   "lastSeek": 6329,
+   "runtimeSeconds": 6300,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-125",
+   "title": "Child Education at Home & Academic Freedom w/ John Coleman (Apocatastasis Institute)",
+   "date": "2024-04-15",
+   "duration": "2h 7m",
+   "audioOffset": 0,
+   "guests": [
+    "John Coleman",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-04-15 - Child Education at Home & Academic Freedom w- John Coleman (Apocatastasis Institute) - Vibe Rant 125.txt",
+   "format": "C",
+   "maxStampGap": 85,
+   "paragraphs": 58,
+   "words": 20238,
+   "firstSeek": 3,
+   "lastSeek": 7525,
+   "runtimeSeconds": 7620,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "robert-comber-lost-octave",
+   "title": "Robert Comber | The Lost Octave of the I Ching: Star Lore, Number, & The Cosmic Language Pattern",
+   "date": "2024-04-15",
+   "duration": "2h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "Robert Comber"
+   ],
+   "file": "2024-04-15 - Robert Comber (PLUS) The Lost Octave of the I Ching - Star Lore, Number, & The Cosmic Language Pattern.txt",
+   "format": "C",
+   "maxStampGap": 81,
+   "paragraphs": 65,
+   "words": 23520,
+   "firstSeek": 3,
+   "lastSeek": 8218,
+   "runtimeSeconds": 8400,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "sajah-popham",
+   "title": "Sajah Popham | Nature and Universal Truths: The Scientific Alchemy of Evolutionary Herbalism",
+   "date": "2024-04-08",
+   "duration": "1h 15m",
+   "audioOffset": 0,
+   "guests": [
+    "Sajah Popham"
+   ],
+   "file": "2024-04-08 - Sajah Popham - Nature and Universal Truths - The Scientific Alchemy of Evolutionary Herbalism.txt",
+   "format": "C",
+   "maxStampGap": 73,
+   "paragraphs": 34,
+   "words": 11553,
+   "firstSeek": 3,
+   "lastSeek": 4271,
+   "runtimeSeconds": 4500,
+   "status": "fail",
+   "reasons": [
+    "ends at 4271s, 229s before the 4500s runtime (short coverage)",
+    "no guest name found (Sajah Popham): misspelled?"
+   ]
+  },
+  {
+   "slug": "vibe-rant-124",
+   "title": "The Mystical Adventures of Ceb Bland & Slick Dissident",
+   "date": "2024-04-01",
+   "duration": "2h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Ceb Bland"
+   ],
+   "file": "2024-04-01 - The Mystical Adventures of Ceb Bland & Slick Dissident - Vibe Rant 124.txt",
+   "format": "C",
+   "maxStampGap": 100,
+   "paragraphs": 63,
+   "words": 20772,
+   "firstSeek": 3,
+   "lastSeek": 8246,
+   "runtimeSeconds": 8340,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "sophie-fletcher-human-design",
+   "title": "Sophie Fletcher | The Basics of Human Design, Somatic Psychology, & Strengthening Uniqueness",
+   "date": "2024-04-01",
+   "duration": "1h 27m",
+   "audioOffset": 0,
+   "guests": [
+    "Sophie Fletcher"
+   ],
+   "file": "2024-04-01 - Sophie Fletcher - The Basics of Human Design, Somatic Psychology, & Strengthening Uniqueness.txt",
+   "format": "C",
+   "maxStampGap": 252,
+   "paragraphs": 98,
+   "words": 12893,
+   "firstSeek": 88,
+   "lastSeek": 4968,
+   "runtimeSeconds": 5220,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "christopher-mcintosh-occult-germany",
+   "title": "Dr. Christopher McIntosh | Occult Germany: Investigating the Old Gods, Mystics & Magicians",
+   "date": "2024-03-25",
+   "duration": "1h 14m",
+   "audioOffset": 0,
+   "guests": [
+    "Christopher McIntosh"
+   ],
+   "file": "2024-03-25 - Dr. Christopher McIntosh - Occult Germany - Investigating the Old Gods, Mystics & Magicians.txt",
+   "format": "C",
+   "maxStampGap": 72,
+   "paragraphs": 31,
+   "words": 9107,
+   "firstSeek": 3,
+   "lastSeek": 4260,
+   "runtimeSeconds": 4440,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-3",
+   "title": "Tarot, Taurus, & The Secret Language of the Tower Builders",
+   "date": "2024-03-21",
+   "duration": "1h 5m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-06-13 - Tarot, Taurus, & The Secret Language of the Tower Builders.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 73,
+   "words": 11484,
+   "firstSeek": 4,
+   "lastSeek": 3877,
+   "runtimeSeconds": 3900,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "eileen-mckusick-plant-biofields",
+   "title": "A Biophilic Birthday Bash with Eileen Day McKusick & Kyle Denton (Tippecanoe Herbs)",
+   "date": "2024-03-21",
+   "duration": "2h 12m",
+   "audioOffset": 187,
+   "guests": [
+    "Eileen McKusick",
+    "Kyle Denton"
+   ],
+   "file": "2024-03-21 - A Biophilic Birthday Bash with Eileen Day McKusick & Kyle Denton (Tippecanoe Herbs) - Vibe Rant 123.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 136,
+   "words": 23758,
+   "firstSeek": 0,
+   "lastSeek": 7872,
+   "runtimeSeconds": 7920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "michelle-lundquist-pet-health",
+   "title": "Michelle Lundquist | Holistic Herbal Wisdom & Creating a Healing Home For Our Beloved Animals",
+   "date": "2024-03-18",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Michelle Lundquist"
+   ],
+   "file": "2024-03-18 - Michelle Lundquist - Holistic Herbal Wisdom & Creating a Healing Home For Our Beloved Animals.txt",
+   "format": "C",
+   "maxStampGap": 189,
+   "paragraphs": 73,
+   "words": 13197,
+   "firstSeek": 88,
+   "lastSeek": 4731,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "vibe-rant-122",
+   "title": "Creating Treasures on the Oregonite Trail with Isaac Layzell & Slick Dissident",
+   "date": "2024-03-15",
+   "duration": "2h 29m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Isaac Layzell"
+   ],
+   "file": "2024-03-15 - Creating Treasures on the Oregonite Trail with Isaac Layzell & Slick Dissident - Vibe Rant 122 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 4056,
+   "paragraphs": 38,
+   "words": 13843,
+   "firstSeek": 0,
+   "lastSeek": 4884,
+   "runtimeSeconds": 8940,
+   "status": "fail",
+   "reasons": [
+    "ends at 4884s, 4056s before the 8940s runtime (short coverage)",
+    "a 4056s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "marvelous-demystifiers-28",
+   "title": "Loki S2E3, Part 2: The Greek Myth Behind the Ferris Wheel",
+   "date": "2024-03-15",
+   "duration": "3h 26m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-03-15 - Ma Rhea Hera and the Ferris Wheel, in 1893 (Loki S2 E3) Part 2 - Marvelous DeMystifiers 28 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 6043,
+   "paragraphs": 48,
+   "words": 14963,
+   "firstSeek": 21,
+   "lastSeek": 6317,
+   "runtimeSeconds": 12360,
+   "status": "fail",
+   "reasons": [
+    "ends at 6317s, 6043s before the 12360s runtime (short coverage)",
+    "a 6043s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "before-the-greeks",
+   "title": "Before the Greeks: The Secret Civilization Erased From History",
+   "date": "2024-03-15",
+   "duration": "56m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-05-29 - Before the Greeks - The Secret Civilization Erased From History.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 64,
+   "words": 8534,
+   "firstSeek": 4,
+   "lastSeek": 3339,
+   "runtimeSeconds": 3360,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-121",
+   "title": "MonoMythic Cryptomnesia, Catching Up with Slick Dissident",
+   "date": "2024-03-07",
+   "duration": "2h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-03-07 - MonoMythic Cryptomnesia, Catching Up with Slick Dissident - Vibe Rant 121.txt",
+   "format": "C",
+   "maxStampGap": 76,
+   "paragraphs": 65,
+   "words": 20512,
+   "firstSeek": 3,
+   "lastSeek": 8425,
+   "runtimeSeconds": 8460,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "inner-whirled-1",
+   "title": "Why Herodotus Never Mentioned Rome",
+   "date": "2024-03-07",
+   "duration": "46m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2026-05-22 - Why Herodotus Never Mentioned Rome - Inner Whirled Episode 1.txt",
+   "format": "C",
+   "maxStampGap": 70,
+   "paragraphs": 49,
+   "words": 7821,
+   "firstSeek": 3,
+   "lastSeek": 2730,
+   "runtimeSeconds": 2760,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-120",
+   "title": "Hanging With Christopher Gardner (BioCharisma) and Kyle Denton (Tippecanoe Herbs)",
+   "date": "2024-03-06",
+   "duration": "2h 31m",
+   "audioOffset": 0,
+   "guests": [
+    "Kyle Denton",
+    "Topher Gardner",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-03-06 - Hanging With Christopher Gardner (BioCharisma) and Kyle Denton (Tippecanoe Herbs) - Vibe Rant 120.txt",
+   "format": "C",
+   "maxStampGap": 78,
+   "paragraphs": 70,
+   "words": 22675,
+   "firstSeek": 0,
+   "lastSeek": 9102,
+   "runtimeSeconds": 9060,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "julia-lupine-emf",
+   "title": "Julia Lupine | Thriving With Electro Sensitivity & Health Strategies for Electromagnetic Resilience",
+   "date": "2024-02-27",
+   "duration": "1h 9m",
+   "audioOffset": 0,
+   "guests": [
+    "Julia Lupine"
+   ],
+   "file": "2024-02-27 - Julia Lupine - Thriving With Electro Sensitivity & Health Strategies for Electromagnetic Resilience.txt",
+   "format": "C",
+   "maxStampGap": 79,
+   "paragraphs": 32,
+   "words": 10756,
+   "firstSeek": 3,
+   "lastSeek": 3993,
+   "runtimeSeconds": 4140,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-119",
+   "title": "Making Sense of History & \"The Real Universal Empire,\" Dylan Saccoccio's Latest Book",
+   "date": "2024-02-26",
+   "duration": "1h 40m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2024-02-26 - Making Sense of History & 'The Real Universal Empire,' Dylan Saccoccio's Latest Book - Vibe Rant 119.txt",
+   "format": "C",
+   "maxStampGap": 75,
+   "paragraphs": 46,
+   "words": 17680,
+   "firstSeek": 0,
+   "lastSeek": 5915,
+   "runtimeSeconds": 6000,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "marvelous-demystifiers-27",
+   "title": "Loki S2E3, Part 1: Why Victor Timely Appears at the 1893 World’s Fair",
+   "date": "2024-02-20",
+   "duration": "3h 38m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-02-20 - The Sun, Kronos & The Devil In the White City, 1893 (Loki S2 Ep 3 pt. 1) - Marvelous DeMystifiers 27 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 6502,
+   "paragraphs": 51,
+   "words": 16763,
+   "firstSeek": 25,
+   "lastSeek": 6578,
+   "runtimeSeconds": 13080,
+   "status": "fail",
+   "reasons": [
+    "ends at 6578s, 6502s before the 13080s runtime (short coverage)",
+    "a 6502s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "marvelous-demystifiers-26",
+   "title": "Loki S2E2, Part 2: What Is Sylvie Doing at McDonald’s?",
+   "date": "2024-02-20",
+   "duration": "3h 5m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-02-20 - The McGolem & the Priestess in Breaking Brad (Loki S2 Ep 2, pt. 2) - Marvelous DeMystifiers ep. 26 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 5594,
+   "paragraphs": 42,
+   "words": 13936,
+   "firstSeek": 22,
+   "lastSeek": 5446,
+   "runtimeSeconds": 11100,
+   "status": "fail",
+   "reasons": [
+    "ends at 5446s, 5654s before the 11100s runtime (short coverage)",
+    "a 5594s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "marvelous-demystifiers-25",
+   "title": "Loki S2E2, Part 1: The License Plate That Turns the TVA Into an Ark",
+   "date": "2024-02-20",
+   "duration": "2h 39m",
+   "audioOffset": 0,
+   "guests": [],
+   "file": "2024-02-20 - Breaking Orange Man Brad and the Secrets of G, in Loki S2 Ep2 - Marvelous DeMystifiers ep. 25.txt",
+   "format": "C",
+   "maxStampGap": 75,
+   "paragraphs": 73,
+   "words": 23381,
+   "firstSeek": 15,
+   "lastSeek": 9494,
+   "runtimeSeconds": 9540,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "michael-tsarion",
+   "title": "Michael Tsarion | The Self & the Mysterium (Free InnerVerse Plus+ Show!)",
+   "date": "2024-02-06",
+   "duration": "2h 51m",
+   "audioOffset": 357,
+   "guests": [
+    "Michael Tsarion"
+   ],
+   "file": "2024-02-06 - Michael Tsarion - The Self & the Mysterium (Free InnerVerse Plus+ Show!).txt",
+   "format": "C",
+   "maxStampGap": 233,
+   "paragraphs": 223,
+   "words": 29785,
+   "firstSeek": 0,
+   "lastSeek": 10027,
+   "runtimeSeconds": 10260,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "biofield-birth-tuning-kyle-denton",
+   "title": "Tippecanoe Tuning Q & A with Chance & Herbalist Kyle Denton",
+   "date": "2024-02-02",
+   "duration": "2h 1m",
+   "audioOffset": 186,
+   "guests": [
+    "Kyle Denton"
+   ],
+   "file": "2024-02-02 - Tippecanoe Tuning Q & A with Chance & Herbalist Kyle Denton - Vibe Rant 118.txt",
+   "format": "C",
+   "maxStampGap": 68,
+   "paragraphs": 136,
+   "words": 20716,
+   "firstSeek": 0,
+   "lastSeek": 7273,
+   "runtimeSeconds": 7260,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "mark-english-eso-el-neigong",
+   "title": "Mark English | Neigong & Spiritual Immortality: Chi Cultivation For Consciousness Accumulation",
+   "date": "2024-01-30",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Mark English"
+   ],
+   "file": "2024-01-30 - Mark English - Neigong & Spiritual Immortality - Chi Cultivation For Consciousness Accumulation.txt",
+   "format": "C",
+   "maxStampGap": 128,
+   "paragraphs": 70,
+   "words": 12694,
+   "firstSeek": 14,
+   "lastSeek": 4662,
+   "runtimeSeconds": 4860,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-117",
+   "title": "Ophite Gnostics, Buddhists, The Serpent of Genesis, and the Progression of Idolatry",
+   "date": "2024-01-26",
+   "duration": "2h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-01-26 - Ophite Gnostics, Buddhists, The Serpent of Genesis, and the Progression of Idolatry - Vibe Rant 117.txt",
+   "format": "C",
+   "maxStampGap": 69,
+   "paragraphs": 65,
+   "words": 21588,
+   "firstSeek": 0,
+   "lastSeek": 8354,
+   "runtimeSeconds": 8340,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "adam-butler-dmt",
+   "title": "Adam Butler | The Psychedelic Spirit Molecule: DMT Realms & The Hard Problem of Consciousness",
+   "date": "2024-01-23",
+   "duration": "1h 13m",
+   "audioOffset": 0,
+   "guests": [
+    "Adam Butler"
+   ],
+   "file": "2024-01-23 - Adam Butler - The Psychedelic Spirit Molecule - DMT Realms & The Hard Problem of Consciousness.txt",
+   "format": "C",
+   "maxStampGap": 74,
+   "paragraphs": 34,
+   "words": 13348,
+   "firstSeek": 3,
+   "lastSeek": 4287,
+   "runtimeSeconds": 4380,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "marvelous-demystifiers-24",
+   "title": "Loki S2E1, Part 2: The Temporal Loom and the Spaghetti Warning",
+   "date": "2024-01-22",
+   "duration": "3h 55m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-01-22 - Ouroboros, the Divine Wind & Spaghetti in Loki S2 Ep1 (Pt. 2) - Marvelous DeMystifiers 24 - Part 1 of 2.txt",
+   "format": "C",
+   "maxStampGap": 6988,
+   "paragraphs": 55,
+   "words": 18126,
+   "firstSeek": 10,
+   "lastSeek": 7112,
+   "runtimeSeconds": 14100,
+   "status": "fail",
+   "reasons": [
+    "ends at 7112s, 6988s before the 14100s runtime (short coverage)",
+    "a 6988s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "marvelous-demystifiers-23",
+   "title": "Loki S2E1, Part 1: Ouroboros and the Fool’s Leap",
+   "date": "2024-01-22",
+   "duration": "1h 58m",
+   "audioOffset": -209,
+   "guests": [],
+   "file": "2024-01-22 - Ouroboros, the Divine Wind & the Path of the Fool in Loki S2 Ep1 (Pt. 1) - Marvelous DeMystifiers 23.txt",
+   "format": "C",
+   "maxStampGap": 73,
+   "paragraphs": 54,
+   "words": 17688,
+   "firstSeek": 15,
+   "lastSeek": 6994,
+   "runtimeSeconds": 7080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "john-lundwall-myth-cosmos",
+   "title": "Dr. John Knight Lundwall | Wisdom & The Oral Tradition: Memory and Storytelling From Mythos to Logos",
+   "date": "2024-01-16",
+   "duration": "1h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "John Knight Lundwall"
+   ],
+   "file": "2024-01-16 - Dr. John Knight Lundwall - Wisdom & The Oral Tradition - Memory and Storytelling From Mythos to Logos.txt",
+   "format": "C",
+   "maxStampGap": 72,
+   "paragraphs": 36,
+   "words": 11111,
+   "firstSeek": 3,
+   "lastSeek": 4726,
+   "runtimeSeconds": 4800,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-116",
+   "title": "Respect Your Eldertree w/ Kyle Denton (Tippecanoe), Michelle Lundquist & Mario Garza",
+   "date": "2024-01-11",
+   "duration": "2h 51m",
+   "audioOffset": 0,
+   "guests": [
+    "Michelle Lundquist",
+    "Kyle Denton",
+    "Mario Garza",
+    "Emily Ridout",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2024-01-11 - Respect Your Eldertree w- Kyle Denton (Tippecanoe), Michelle Lundquist & Mario Garza - Vibe Rant 116.txt",
+   "format": "C",
+   "maxStampGap": 70,
+   "paragraphs": 79,
+   "words": 26752,
+   "firstSeek": 0,
+   "lastSeek": 10211,
+   "runtimeSeconds": 10260,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "vibe-rant-115",
+   "title": "Peace Dealer's 2024 Astrology Forecast & Pluto's Dance Through the Sky Clock",
+   "date": "2024-01-04",
+   "duration": "2h 7m",
+   "audioOffset": 0,
+   "guests": [
+    "Peace Dealer"
+   ],
+   "file": "2024-01-04 - Peace Dealer's 2024 Astrology Forecast & Pluto's Dance Through the Sky Clock - Vibe Rant 115.txt",
+   "format": "C",
+   "maxStampGap": 97,
+   "paragraphs": 59,
+   "words": 20903,
+   "firstSeek": 5,
+   "lastSeek": 7566,
+   "runtimeSeconds": 7620,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "rj-spina-ascend-frequencies",
+   "title": "RJ Spina | A Guide to Ascend the Frequencies, & Higher Mind Healing of Permanent Paralysis",
+   "date": "2024-01-02",
+   "duration": "1h 21m",
+   "audioOffset": 88,
+   "guests": [
+    "RJ Spina"
+   ],
+   "file": "2024-01-02 - RJ Spina - A Guide to Ascend the Frequencies, & Higher Mind Healing of Permanent Paralysis.txt",
+   "format": "C",
+   "maxStampGap": 125,
+   "paragraphs": 91,
+   "words": 13405,
+   "firstSeek": 0,
+   "lastSeek": 4612,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "ends at 4612s, 248s before the 4860s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "john-mchugh-star-of-bethlehem",
+   "title": "John McHugh | The Royal Star of Bethlehem: Lost Celestial Origins of the Christmas Story",
+   "date": "2023-12-19",
+   "duration": "2h 41m",
+   "audioOffset": -4,
+   "guests": [
+    "John McHugh"
+   ],
+   "file": "2023-12-19 - John McHugh - The Royal Star of Bethlehem - Lost Celestial Origins of the Christmas Story.txt",
+   "format": "D",
+   "maxStampGap": 62,
+   "paragraphs": 270,
+   "words": 22446,
+   "firstSeek": 88,
+   "lastSeek": 9607,
+   "runtimeSeconds": 9660,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "david-mathisen-ophiuchus",
+   "title": "David Mathisen & Mario Garza | Ophiuchus Astrotheology: The Wisdom Gate to Higher Self",
+   "date": "2023-11-28",
+   "duration": "2h 4m",
+   "audioOffset": -8,
+   "guests": [
+    "David Warner Mathisen",
+    "Mario Garza"
+   ],
+   "file": "2023-11-28 - David Mathisen & Mario Garza - Ophiuchus Astrotheology - The Wisdom Gate to Higher Self.txt",
+   "format": "D",
+   "maxStampGap": 60,
+   "paragraphs": 206,
+   "words": 18923,
+   "firstSeek": 88,
+   "lastSeek": 7409,
+   "runtimeSeconds": 7440,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "gregory-ripley-100-remedies",
+   "title": "Gregory Ripley | Hundred Remedies of the Tao: Mystic Taoism, Stellar Ritual, & the Wu Wei Flow",
+   "date": "2023-11-14",
+   "duration": "1h 15m",
+   "audioOffset": 0,
+   "guests": [
+    "Gregory Ripley"
+   ],
+   "file": "2023-11-14 - Gregory Ripley - Hundred Remedies of the Tao - Mystic Taoism, Stellar Ritual, & the Wu Wei Flow.txt",
+   "format": "D",
+   "maxStampGap": 167,
+   "paragraphs": 59,
+   "words": 10706,
+   "firstSeek": 88,
+   "lastSeek": 4294,
+   "runtimeSeconds": 4500,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "john-mchugh-rock-art",
+   "title": "John McHugh | Maps of Human Consciousness: Southwest American Rock Art Through the Ages",
+   "date": "2023-10-31",
+   "duration": "1h 34m",
+   "audioOffset": 0,
+   "guests": [
+    "John McHugh"
+   ],
+   "file": "2023-10-31 - John McHugh - Maps of Human Consciousness - Southwest American Rock Art Through the Ages.txt",
+   "format": "D",
+   "maxStampGap": 265,
+   "paragraphs": 45,
+   "words": 14093,
+   "firstSeek": 88,
+   "lastSeek": 5310,
+   "runtimeSeconds": 5640,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)",
+    "ends at 5310s, 330s before the 5640s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "owen-benjamin-noble-savage",
+   "title": "Owen Benjamin & Topher Gardner: Noble Savages, Biocharisma and the Symbolism of the Eclipse",
+   "date": "2023-10-18",
+   "duration": "2h 38m",
+   "audioOffset": 188,
+   "guests": [
+    "Owen Benjamin",
+    "Topher Gardner"
+   ],
+   "file": "2023-10-18 - Owen Benjamin & Topher Gardner - Noble Savages, Biocharisma and the Symbolism of the Eclipse.txt",
+   "format": "D",
+   "maxStampGap": 61,
+   "paragraphs": 267,
+   "words": 25483,
+   "firstSeek": 190,
+   "lastSeek": 9428,
+   "runtimeSeconds": 9480,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 190s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "michaela-crandell-ifs",
+   "title": "Michaela Crandell | Meet Your Inner World: Internal Family Systems Therapy & Biofield Tuning",
+   "date": "2023-09-05",
+   "duration": "1h 18m",
+   "audioOffset": 0,
+   "guests": [
+    "Michaela Crandell"
+   ],
+   "file": "2023-09-05 - Michaela Crandell - Meet Your Inner World - Internal Family Systems Therapy & Biofield Tuning.txt",
+   "format": "D",
+   "maxStampGap": 165,
+   "paragraphs": 125,
+   "words": 9997,
+   "firstSeek": 88,
+   "lastSeek": 4515,
+   "runtimeSeconds": 4680,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "jan-ott-dylan-saccoccio-oera-linda-book",
+   "title": "Jan Ott & Dylan Saccoccio | The Oera Linda Book: Linguistic Artifacts of Post-Flood Hidden History",
+   "date": "2023-08-28",
+   "duration": "2h 9m",
+   "audioOffset": 88,
+   "guests": [
+    "Jan Ott",
+    "Dylan Saccoccio"
+   ],
+   "file": "2023-08-28 - Jan Ott & Dylan Saccoccio - The Oera Linda Book - Linguistic Artifacts of Post-Flood Hidden History.txt",
+   "format": "D",
+   "maxStampGap": 168,
+   "paragraphs": 210,
+   "words": 18018,
+   "firstSeek": 88,
+   "lastSeek": 7572,
+   "runtimeSeconds": 7740,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "oera-linda-book",
+   "title": "The Oera Linda Book: A Forbidden Frisian Manuscript Examined With Dylan Saccoccio and Slick Dissident",
+   "date": "2023-08-23",
+   "duration": "2h 21m",
+   "audioOffset": 186,
+   "guests": [
+    "Dylan Saccoccio",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2023-08-23 - The Oera Linda Book - A Forbidden Frisian Manuscript Examined With Dylan Saccoccio and Slick Dissident.txt",
+   "format": "D",
+   "maxStampGap": 49,
+   "paragraphs": 243,
+   "words": 20763,
+   "firstSeek": 188,
+   "lastSeek": 8462,
+   "runtimeSeconds": 8460,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 188s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "dominique-cordivari-epiastrology",
+   "title": "Dominique Cordivari | Medical EpiAstrology: Cell Salts, Crystals, & Enhancing Astral Patterns",
+   "date": "2023-08-21",
+   "duration": "1h 4m",
+   "audioOffset": -132,
+   "guests": [
+    "Dominique Cordivari"
+   ],
+   "file": "2023-08-21 - Dominique Cordivari - Medical EpiAstrology - Cell Salts, Crystals, & Enhancing Astral Patterns.txt",
+   "format": "D",
+   "maxStampGap": 141,
+   "paragraphs": 107,
+   "words": 10784,
+   "firstSeek": 87,
+   "lastSeek": 3699,
+   "runtimeSeconds": 3840,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "mike-wann-syncromystic",
+   "title": "Mike Wann | Syncromystic Storytelling: A Thirty-Three Night Cross Continental Adventure",
+   "date": "2023-08-14",
+   "duration": "1h 18m",
+   "audioOffset": -132,
+   "guests": [
+    "Michael Wann"
+   ],
+   "file": "2023-08-14 - Mike Wann - Syncromystic Storytelling - A Thirty-Three Night Cross Continental Adventure.txt",
+   "format": "D",
+   "maxStampGap": 208,
+   "paragraphs": 126,
+   "words": 12005,
+   "firstSeek": 86,
+   "lastSeek": 4472,
+   "runtimeSeconds": 4680,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 86s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "paranoid-american-nlp",
+   "title": "Thomas Gorence | NLP & Mind Control: The Techniques of Neuro-Linguistic Programming",
+   "date": "2023-08-07",
+   "duration": "1h 10m",
+   "audioOffset": -124,
+   "guests": [
+    "Thomas Gorence"
+   ],
+   "file": "2023-08-07 - Thomas Gorence - NLP & Mind Control - The Techniques of Neuro-Linguistic Programming.txt",
+   "format": "D",
+   "maxStampGap": 193,
+   "paragraphs": 112,
+   "words": 12408,
+   "firstSeek": 90,
+   "lastSeek": 4007,
+   "runtimeSeconds": 4200,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 90s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "carla-adams-ancestral-river",
+   "title": "Carla Adams | Transitioning To The Oneness: Ancestral Rivers & Psychopompal Biofield Tuning",
+   "date": "2023-08-01",
+   "duration": "1h 5m",
+   "audioOffset": -130,
+   "guests": [
+    "Carla Adams"
+   ],
+   "file": "2023-08-01 - Carla Adams - Transitioning To The Oneness - Ancestral Rivers & Psychopompal Biofield Tuning.txt",
+   "format": "D",
+   "maxStampGap": 204,
+   "paragraphs": 101,
+   "words": 8408,
+   "firstSeek": 86,
+   "lastSeek": 3696,
+   "runtimeSeconds": 3900,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 86s (60 s or more)",
+    "ends at 3696s, 204s before the 3900s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "teri-hunter",
+   "title": "Teri Hunter | Meet Your Team of Spirit Guides: Tapping In To Psychic Intuition, Reiki, & Astrology",
+   "date": "2023-07-17",
+   "duration": "1h 13m",
+   "audioOffset": -133,
+   "guests": [
+    "Teri Hunter"
+   ],
+   "file": "2023-07-17 - Teri Hunter - Meet Your Team of Spirit Guides - Tapping In To Psychic Intuition, Reiki, & Astrology.txt",
+   "format": "D",
+   "maxStampGap": 180,
+   "paragraphs": 121,
+   "words": 11982,
+   "firstSeek": 86,
+   "lastSeek": 4200,
+   "runtimeSeconds": 4380,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 86s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "juan-on-juan-homunculus",
+   "title": "Juan On Juan | Mystery of the Homunculus: Alchemical Investigations Into Generative Powers",
+   "date": "2023-06-26",
+   "duration": "1h 9m",
+   "audioOffset": -130,
+   "guests": [
+    "Juan Ayala"
+   ],
+   "file": "2023-06-26 - Juan On Juan - Mystery of the Homunculus - Alchemical Investigations Into Generative Powers.txt",
+   "format": "D",
+   "maxStampGap": 189,
+   "paragraphs": 115,
+   "words": 11053,
+   "firstSeek": 86,
+   "lastSeek": 3951,
+   "runtimeSeconds": 4140,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 86s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "rachel-fulton-brown-tolkien",
+   "title": "Rachel Fulton Brown | Mystic Christianity, Tolkien's Cosmogony, & The Logos of Created Worlds",
+   "date": "2023-06-19",
+   "duration": "1h 24m",
+   "audioOffset": 0,
+   "guests": [
+    "Rachel Fulton Brown"
+   ],
+   "file": "2023-06-19 - Rachel Fulton Brown - Mystic Christianity, Tolkien's Cosmogony, & The Logos of Created Worlds.txt",
+   "format": "D",
+   "maxStampGap": 208,
+   "paragraphs": 136,
+   "words": 12674,
+   "firstSeek": 87,
+   "lastSeek": 4832,
+   "runtimeSeconds": 5040,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "clint-richardson-private-bloodlines",
+   "title": "Clint Richardson | Secret Royal Bloodlines & Legal Facts of the Private vs. Patriot Myth Pirates",
+   "date": "2023-06-12",
+   "duration": "1h 34m",
+   "audioOffset": -126,
+   "guests": [
+    "Clint Richardson"
+   ],
+   "file": "2023-06-12 - Clint Richardson - Secret Royal Bloodlines & Legal Facts of the Private vs. Patriot Myth Pirates.txt",
+   "format": "D",
+   "maxStampGap": 244,
+   "paragraphs": 97,
+   "words": 13569,
+   "firstSeek": 0,
+   "lastSeek": 5336,
+   "runtimeSeconds": 5640,
+   "status": "fail",
+   "reasons": [
+    "ends at 5336s, 304s before the 5640s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "paranoid-american-ai-thomas-gorence",
+   "title": "Thomas Gorence | The Paranoid American: Conspiracy, Comic Crafting, AI Art & Freemasonry",
+   "date": "2023-06-06",
+   "duration": "1h 12m",
+   "audioOffset": -135,
+   "guests": [
+    "Thomas Gorence"
+   ],
+   "file": "2023-06-06 - Thomas Gorence - The Paranoid American - Conspiracy, Comic Crafting, AI Art & Freemasonry.txt",
+   "format": "D",
+   "maxStampGap": 140,
+   "paragraphs": 52,
+   "words": 12962,
+   "firstSeek": 85,
+   "lastSeek": 4117,
+   "runtimeSeconds": 4320,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 85s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "symbolic-studies-kabbalah",
+   "title": "Mario Garza | Symbolic Studies & Kabbalah: The Tree of Life, The Sefirot, and Qliphothic Roots",
+   "date": "2023-05-29",
+   "duration": "1h 37m",
+   "audioOffset": -129,
+   "guests": [
+    "Mario Garza"
+   ],
+   "file": "2023-05-29 - Mario Garza - Symbolic Studies & Kabbalah - The Tree of Life, The Sefirot, and Qliphothic Roots.txt",
+   "format": "D",
+   "maxStampGap": 174,
+   "paragraphs": 159,
+   "words": 15375,
+   "firstSeek": 85,
+   "lastSeek": 5646,
+   "runtimeSeconds": 5820,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 85s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "parallel-mike",
+   "title": "Parallel Mike | Preparing Parallel Systems: Alchenomics, Precious Metals, & Wealth Mindsets",
+   "date": "2023-05-22",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Parallel Mike"
+   ],
+   "file": "2023-05-22 - Parallel Mike - Preparing Parallel Systems - Alchenomics, Precious Metals, & Wealth Mindsets.txt",
+   "format": "D",
+   "maxStampGap": 174,
+   "paragraphs": 134,
+   "words": 14004,
+   "firstSeek": 87,
+   "lastSeek": 4686,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "seed-sistas",
+   "title": "The Seed Sistas | Herbalism & Folk Wisdom: Poisons, Power Plant Medicine, Magic and Ritual",
+   "date": "2023-05-08",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "The Seed Sistas"
+   ],
+   "file": "2023-05-08 - The Seed Sistas - Herbalism & Folk Wisdom - Poisons, Power Plant Medicine, Magic and Ritual.txt",
+   "format": "D",
+   "maxStampGap": 278,
+   "paragraphs": 37,
+   "words": 10446,
+   "firstSeek": 3,
+   "lastSeek": 4221,
+   "runtimeSeconds": 4560,
+   "status": "fail",
+   "reasons": [
+    "ends at 4221s, 339s before the 4560s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "amandha-vollmer",
+   "title": "Amandha Vollmer | The Yum Natural Doctor: Naturopathy, Right Action, & Harnessing Creativity",
+   "date": "2023-05-01",
+   "duration": "1h 37m",
+   "audioOffset": -119,
+   "guests": [
+    "Amandha Vollmer"
+   ],
+   "file": "2023-05-01 - Amandha Vollmer - The Yum Natural Doctor - Naturopathy, Right Action, & Harnessing Creativity.txt",
+   "format": "D",
+   "maxStampGap": 112,
+   "paragraphs": 101,
+   "words": 15073,
+   "firstSeek": 0,
+   "lastSeek": 5708,
+   "runtimeSeconds": 5820,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "moshe-daniel",
+   "title": "Dr. Moshe Daniel | The Tao of Mystic Medicine, and Hermetic Homeopathy For Health & Wholeness",
+   "date": "2023-04-24",
+   "duration": "1h 8m",
+   "audioOffset": -130,
+   "guests": [
+    "Dr. Moshe Daniel Block"
+   ],
+   "file": "2023-04-24 - Dr. Moshe Daniel - The Tao of Mystic Medicine, and Hermetic Homeopathy For Health & Wholeness.txt",
+   "format": "D",
+   "maxStampGap": 133,
+   "paragraphs": 67,
+   "words": 10618,
+   "firstSeek": 43,
+   "lastSeek": 3947,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "john-mchugh-pegasus-ark",
+   "title": "John McHugh | The Celestial Square IKU: Identifying Pegasus as Eden, the Ark, & Al-Qu'ran",
+   "date": "2023-03-27",
+   "duration": "1h 27m",
+   "audioOffset": -130,
+   "guests": [
+    "John McHugh"
+   ],
+   "file": "2023-03-27 - John McHugh - The Celestial Square IKU - Identifying Pegasus as Eden, the Ark, & Al-Qu'ran.txt",
+   "format": "D",
+   "maxStampGap": 164,
+   "paragraphs": 115,
+   "words": 12895,
+   "firstSeek": 0,
+   "lastSeek": 4996,
+   "runtimeSeconds": 5220,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "ben-balderson-rachel-maiden-havamal",
+   "title": "Benjamin Balderson & Rachel Maiden | Norse Morality In Mythology: Odin, The Hávamál, & Poetic Edda",
+   "date": "2023-03-20",
+   "duration": "1h 14m",
+   "audioOffset": -127,
+   "guests": [
+    "Benjamin Balderson",
+    "Rachel Maiden"
+   ],
+   "file": "2023-03-20 - Benjamin Balderson & Rachel Maiden - Norse Morality In Mythology - Odin, The Hávamál, & Poetic Edda.txt",
+   "format": "D",
+   "maxStampGap": 215,
+   "paragraphs": 118,
+   "words": 11202,
+   "firstSeek": 0,
+   "lastSeek": 4225,
+   "runtimeSeconds": 4440,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jim-gale-food-forest",
+   "title": "Jim Gale | Freedom Through Food Forests, & Resilient Living By Building With Natural Synergy",
+   "date": "2023-03-06",
+   "duration": "1h 20m",
+   "audioOffset": -107,
+   "guests": [
+    "Jim Gale"
+   ],
+   "file": "2023-03-06 - Jim Gale - Freedom Through Food Forests, & Resilient Living By Building With Natural Synergy.txt",
+   "format": "D",
+   "maxStampGap": 86,
+   "paragraphs": 140,
+   "words": 13169,
+   "firstSeek": 0,
+   "lastSeek": 4719,
+   "runtimeSeconds": 4800,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "topher-gardner-biocharisma",
+   "title": "Topher Gardner | BioCharismatic Building: Restorative Capacitor Houses & Cloud Busting Roofs",
+   "date": "2023-02-27",
+   "duration": "1h 19m",
+   "audioOffset": -127,
+   "guests": [
+    "Topher Gardner"
+   ],
+   "file": "2023-02-27 - Topher Gardner - BioCharismatic Building - Restorative Capacitor Houses & Cloud Busting Roofs.txt",
+   "format": "D",
+   "maxStampGap": 175,
+   "paragraphs": 126,
+   "words": 12068,
+   "firstSeek": 84,
+   "lastSeek": 4565,
+   "runtimeSeconds": 4740,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 84s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "david-mathisen-thor",
+   "title": "David Mathisen | Star Myths of the Norse: Thor, the Universal Thunderer, & the Holy World Tree",
+   "date": "2023-02-20",
+   "duration": "2h 44m",
+   "audioOffset": -130,
+   "guests": [
+    "David Warner Mathisen"
+   ],
+   "file": "2023-02-20 - David Mathisen - Star Myths of the Norse - Thor, the Universal Thunderer, & the Holy World Tree.txt",
+   "format": "D",
+   "maxStampGap": 171,
+   "paragraphs": 205,
+   "words": 25782,
+   "firstSeek": 86,
+   "lastSeek": 9609,
+   "runtimeSeconds": 9840,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 86s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "dylan-saccoccio-mario-garza-godsacre-ark",
+   "title": "Dylan Saccoccio & Mario Garza | Stellar Arks, Sons of the Sea, Eros & the Godsacre of Eras",
+   "date": "2023-02-14",
+   "duration": "1h 21m",
+   "audioOffset": -132,
+   "guests": [
+    "Dylan Saccoccio",
+    "Mario Garza"
+   ],
+   "file": "2023-02-14 - Dylan Saccoccio & Mario Garza - Stellar Arks, Sons of the Sea, Eros & the Godsacre of Eras.txt",
+   "format": "D",
+   "maxStampGap": 246,
+   "paragraphs": 45,
+   "words": 13204,
+   "firstSeek": 85,
+   "lastSeek": 4552,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 85s (60 s or more)",
+    "ends at 4552s, 308s before the 4860s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "david-mathisen-star-myths",
+   "title": "David Warner Mathisen | Ancient Astrotheology & Revealing the Keys of the Universal Wisdom System",
+   "date": "2023-02-08",
+   "duration": "1h 5m",
+   "audioOffset": -131,
+   "guests": [
+    "David Warner Mathisen"
+   ],
+   "file": "2023-02-08 - David Warner Mathisen - Ancient Astrotheology & Revealing the Keys of the Universal Wisdom System.txt",
+   "format": "D",
+   "maxStampGap": 125,
+   "paragraphs": 101,
+   "words": 9528,
+   "firstSeek": 85,
+   "lastSeek": 3775,
+   "runtimeSeconds": 3900,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 85s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "emily-ridout-astroyoga-aquarian-age",
+   "title": "Emily Ridout | Mastering Astro-Yoga For An Aquarian Age, Movements For Body and Mind",
+   "date": "2023-02-01",
+   "duration": "1h 9m",
+   "audioOffset": -132,
+   "guests": [
+    "Emily Ridout"
+   ],
+   "file": "2023-02-01 - Emily Ridout - Mastering Astro-Yoga For An Aquarian Age, Movements For Body and Mind.txt",
+   "format": "D",
+   "maxStampGap": 180,
+   "paragraphs": 114,
+   "words": 10149,
+   "firstSeek": 85,
+   "lastSeek": 3960,
+   "runtimeSeconds": 4140,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 85s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "matt-presti-dimensional-madness",
+   "title": "Matt Presti | Mythematicians Exposed: Dispelling Dimensional Delusions and False Physics",
+   "date": "2023-01-23",
+   "duration": "1h 6m",
+   "audioOffset": -130,
+   "guests": [
+    "Matt Presti"
+   ],
+   "file": "2023-01-23 - Matt Presti - Mythematicians Exposed - Dispelling Dimensional Delusions and False Physics.txt",
+   "format": "D",
+   "maxStampGap": 178,
+   "paragraphs": 101,
+   "words": 9511,
+   "firstSeek": 85,
+   "lastSeek": 3782,
+   "runtimeSeconds": 3960,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 85s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "austin-walters-biomagnetism",
+   "title": "Austin Walters | Biomagnetic Balancing, Colloidal Silver, Muscle Testing, & Body Intelligence",
+   "date": "2023-01-16",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Austin Walters"
+   ],
+   "file": "2023-01-16 - Austin Walters - Biomagnetic Balancing, Colloidal Silver, Muscle Testing, & Body Intelligence.txt",
+   "format": "D",
+   "maxStampGap": 253,
+   "paragraphs": 57,
+   "words": 13408,
+   "firstSeek": 87,
+   "lastSeek": 4595,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)",
+    "ends at 4595s, 265s before the 4860s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "marty-leeds-scripture-in-the-stars-astrotheology-amp-the-heavenly-origin-of-bible-tales",
+   "title": "Marty Leeds | Scripture In The Stars: Astrotheology & The Heavenly Origin of Bible Tales",
+   "date": "2023-01-09",
+   "duration": "1h 6m",
+   "audioOffset": 84,
+   "guests": [
+    "Marty Leeds"
+   ],
+   "file": "2023-01-09 - Marty Leeds - Scripture In The Stars - Astrotheology & The Heavenly Origin of Bible Tales.txt",
+   "format": "D",
+   "maxStampGap": 106,
+   "paragraphs": 63,
+   "words": 11325,
+   "firstSeek": 0,
+   "lastSeek": 3825,
+   "runtimeSeconds": 3960,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "john-mchugh-celestial-code",
+   "title": "John McHugh | The Celestial Nativity & The Cuneiform Code of Scriptural Miracles",
+   "date": "2022-12-13",
+   "duration": "2h 24m",
+   "audioOffset": -139,
+   "guests": [
+    "John McHugh"
+   ],
+   "file": "2022-12-13 - John McHugh - The Celestial Nativity & The Cuneiform Code of Scriptural Miracles.txt",
+   "format": "D",
+   "maxStampGap": 203,
+   "paragraphs": 245,
+   "words": 21067,
+   "firstSeek": 83,
+   "lastSeek": 8437,
+   "runtimeSeconds": 8640,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 83s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "slick-dissident-enneagram",
+   "title": "Slick Dissident | The Occult Enneagram, Esoteric Psychology, Archetype, & Mythology",
+   "date": "2022-12-05",
+   "duration": "1h 48m",
+   "audioOffset": -141,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2022-12-05 - Slick Dissident - The Occult Enneagram, Esoteric Psychology, Archetype, & Mythology.txt",
+   "format": "D",
+   "maxStampGap": 182,
+   "paragraphs": 180,
+   "words": 14549,
+   "firstSeek": 84,
+   "lastSeek": 6298,
+   "runtimeSeconds": 6480,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 84s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "dylan-saccoccio-holy-sailors",
+   "title": "Dylan Saccoccio: The Holy Sailors, the Phoenician Priesthood and the Hidden Origins of Feudalism",
+   "date": "2022-11-21",
+   "duration": "1h 15m",
+   "audioOffset": 208,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2022-11-21 - Dylan Saccoccio - The Holy Sailors, the Phoenician Priesthood and the Hidden Origins of Feudalism.txt",
+   "format": "D",
+   "maxStampGap": 188,
+   "paragraphs": 113,
+   "words": 11179,
+   "firstSeek": 210,
+   "lastSeek": 4312,
+   "runtimeSeconds": 4500,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 210s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "eileen-mckusick-sing-the-body-electric",
+   "title": "Eileen McKusick | Biofield Tuning & Sonic Alchemy: Concordiam a Dissonantia Per Vocem",
+   "date": "2022-11-12",
+   "duration": "1h 6m",
+   "audioOffset": -151,
+   "guests": [
+    "Eileen McKusick"
+   ],
+   "file": "2022-11-12 - Eileen McKusick - Biofield Tuning & Sonic Alchemy - Concordiam a Dissonantia Per Vocem.txt",
+   "format": "D",
+   "maxStampGap": 280,
+   "paragraphs": 48,
+   "words": 10897,
+   "firstSeek": 88,
+   "lastSeek": 3680,
+   "runtimeSeconds": 3960,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)",
+    "ends at 3680s, 280s before the 3960s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "heaven-is-the-sky",
+   "title": "Heaven Is The Sky: The Celestial Code, Language, Miracle Stories & Astrological History",
+   "date": "2022-11-08",
+   "duration": "1h 14m",
+   "audioOffset": -157,
+   "guests": [
+    "John McHugh"
+   ],
+   "file": "2022-11-08 - Heaven Is The Sky - The Celestial Code, Language, Miracle Stories & Astrological History.txt",
+   "format": "D",
+   "maxStampGap": 175,
+   "paragraphs": 117,
+   "words": 9854,
+   "firstSeek": 0,
+   "lastSeek": 4265,
+   "runtimeSeconds": 4440,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "mario-garza-symbolic-studies-chaos",
+   "title": "Mario Garza | The Temple of the Muses: Decoding Chaos and the Origin of the World",
+   "date": "2022-10-31",
+   "duration": "2h 46m",
+   "audioOffset": -145,
+   "guests": [
+    "Mario Garza"
+   ],
+   "file": "2022-10-31 - Mario Garza - The Temple of the Muses - Decoding Chaos and the Origin of the World.txt",
+   "format": "D",
+   "maxStampGap": 202,
+   "paragraphs": 284,
+   "words": 26333,
+   "firstSeek": 0,
+   "lastSeek": 9868,
+   "runtimeSeconds": 9960,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "kyle-denton-tippecanoe-herbs",
+   "title": "Kyle Denton | Life & The Language of Nature: Learning Plant Virtues with Tippecanoe Herbs",
+   "date": "2022-10-24",
+   "duration": "1h 26m",
+   "audioOffset": 0,
+   "guests": [
+    "Kyle Denton"
+   ],
+   "file": "2022-10-24 - Kyle Denton - Life & The Language of Nature - Learning Plant Virtues with Tippecanoe Herbs.txt",
+   "format": "D",
+   "maxStampGap": 161,
+   "paragraphs": 91,
+   "words": 13732,
+   "firstSeek": 88,
+   "lastSeek": 4999,
+   "runtimeSeconds": 5160,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "elise-frosch-birth-keeper",
+   "title": "Elise Frosch | The Keeper of Natural Birth: Preparing For Pregnancy and Motherhood",
+   "date": "2022-10-17",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Elise Frosch"
+   ],
+   "file": "2022-10-17 - Elise Frosch - The Keeper of Natural Birth - Preparing For Pregnancy and Motherhood.txt",
+   "format": "D",
+   "maxStampGap": 172,
+   "paragraphs": 126,
+   "words": 12509,
+   "firstSeek": 3,
+   "lastSeek": 4688,
+   "runtimeSeconds": 4920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jorge-mesa-music-theory",
+   "title": "Jorge Mesa | Musical Theory & Mysticism: Astrological Tones and Fractal Chromatics",
+   "date": "2022-10-10",
+   "duration": "1h 51m",
+   "audioOffset": 0,
+   "guests": [
+    "Jorge Mesa"
+   ],
+   "file": "2022-10-10 - Jorge Mesa - Musical Theory & Mysticism - Astrological Tones and Fractal Chromatics.txt",
+   "format": "D",
+   "maxStampGap": 175,
+   "paragraphs": 193,
+   "words": 19099,
+   "firstSeek": 88,
+   "lastSeek": 6485,
+   "runtimeSeconds": 6660,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "juan-ayala-homie-romie",
+   "title": "Juan Ayala & Homie Romie | Harmonichitechure, Pythagorean Palaces, & Resonance Technology Temples",
+   "date": "2022-10-03",
+   "duration": "1h 34m",
+   "audioOffset": 0,
+   "guests": [
+    "Juan Ayala",
+    "Homie Romie"
+   ],
+   "file": "2022-10-03 - Juan Ayala & Homie Romie - Harmonichitechure, Pythagorean Palaces, & Resonance Technology Temples.txt",
+   "format": "D",
+   "maxStampGap": 175,
+   "paragraphs": 156,
+   "words": 15083,
+   "firstSeek": 89,
+   "lastSeek": 5465,
+   "runtimeSeconds": 5640,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 89s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "howdie-mickoski-exit-the-cave",
+   "title": "Howdie Mickoski | Near Death Experiences, Reincarnation Memory Wipes, and Plato's Cave",
+   "date": "2022-09-26",
+   "duration": "1h 25m",
+   "audioOffset": 86,
+   "guests": [
+    "Howdie Mickoski"
+   ],
+   "file": "2022-09-26 - Howdie Mickoski - Near Death Experiences, Reincarnation Memory Wipes, and Plato's Cave.txt",
+   "format": "C",
+   "maxStampGap": 156,
+   "paragraphs": 93,
+   "words": 13347,
+   "firstSeek": 87,
+   "lastSeek": 4944,
+   "runtimeSeconds": 5100,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 87s (60 s or more)",
+    "no guest name found (Howdie Mickoski): misspelled?"
+   ]
+  },
+  {
+   "slug": "benjamin-balderson-laboratory-alchemy",
+   "title": "Benjamin Balderson | Alchemical Labors: The Process of Nature's Memory Preservation",
+   "date": "2022-09-19",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Benjamin Balderson"
+   ],
+   "file": "2022-09-19 - Benjamin Balderson - Alchemical Labors - The Process of Nature's Memory Preservation.txt",
+   "format": "D",
+   "maxStampGap": 237,
+   "paragraphs": 132,
+   "words": 12683,
+   "firstSeek": 88,
+   "lastSeek": 4683,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "james-frosch-family-fungi",
+   "title": "James Frosch | Mush Ado About Shrooms: An Autodidactic Path From Folly to Family Fungi",
+   "date": "2022-09-14",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "James Frosch"
+   ],
+   "file": "2022-09-14 - James Frosch - Mush Ado About Shrooms - An Autodidactic Path From Folly to Family Fungi.txt",
+   "format": "D",
+   "maxStampGap": 173,
+   "paragraphs": 134,
+   "words": 12797,
+   "firstSeek": 88,
+   "lastSeek": 4687,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "jackie-jolie-light-life",
+   "title": "Jackie Jolie | Cast Your Life In a New Light: Dancing To Circadian Rhythms For A Radiant Sol",
+   "date": "2022-08-31",
+   "duration": "1h 17m",
+   "audioOffset": -149,
+   "guests": [
+    "Jackie Jolie"
+   ],
+   "file": "2022-08-31 - Jackie Jolie - Cast Your Life In a New Light - Dancing To Circadian Rhythms For A Radiant Sol.txt",
+   "format": "D",
+   "maxStampGap": 226,
+   "paragraphs": 130,
+   "words": 14334,
+   "firstSeek": 85,
+   "lastSeek": 4394,
+   "runtimeSeconds": 4620,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 85s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "mark-steeves-esoteric-america",
+   "title": "Mark Steeves | Esoteric America, S.E.E.E.N. & Breaking Routine To Investigate The Weirdness",
+   "date": "2022-08-23",
+   "duration": "1h 16m",
+   "audioOffset": -133,
+   "guests": [
+    "Mark Steeves"
+   ],
+   "file": "2022-08-23 - Mark Steeves - Esoteric America, S.E.E.E.N. & Breaking Routine To Investigate The Weirdness.txt",
+   "format": "D",
+   "maxStampGap": 182,
+   "paragraphs": 129,
+   "words": 11555,
+   "firstSeek": 0,
+   "lastSeek": 4378,
+   "runtimeSeconds": 4560,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jason-quitt-egyptian-postures-of-power",
+   "title": "Ancient Knowledge From Dream World Teachers with Jason Quitt | Egyptian Postures of Power",
+   "date": "2022-08-12",
+   "duration": "1h 18m",
+   "audioOffset": 87,
+   "guests": [
+    "Jason Quitt"
+   ],
+   "file": "2022-08-12 - Ancient Knowledge From Dream World Teachers with Jason Quitt - Egyptian Postures of Power.txt",
+   "format": "B",
+   "maxStampGap": 240,
+   "paragraphs": 156,
+   "words": 11300,
+   "firstSeek": 0,
+   "lastSeek": 4440,
+   "runtimeSeconds": 4680,
+   "status": "fail",
+   "reasons": [
+    "ends at 4440s, 240s before the 4680s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "matt-powers-permaculture-student",
+   "title": "Matt Powers | The Permaculture Student: Cultivating An Unstoppable Enthusiasm For Life",
+   "date": "2022-07-29",
+   "duration": "1h 17m",
+   "audioOffset": 0,
+   "guests": [
+    "Matt Powers"
+   ],
+   "file": "2022-07-29 - Matt Powers - The Permaculture Student - Cultivating An Unstoppable Enthusiasm For Life.txt",
+   "format": "D",
+   "maxStampGap": 201,
+   "paragraphs": 126,
+   "words": 11222,
+   "firstSeek": 88,
+   "lastSeek": 4419,
+   "runtimeSeconds": 4620,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 88s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "owen-benjamin",
+   "title": "Owen Benjamin: Canceling Fear, Turning Obstacles Into Opportunity and the Spontaneous Gravy of Now",
+   "date": "2022-07-18",
+   "duration": "2h 32m",
+   "audioOffset": 97,
+   "guests": [
+    "Owen Benjamin"
+   ],
+   "file": "2022-07-18 - Owen Benjamin - Canceling Fear, Turning Obstacles Into Opportunity and the Spontaneous Gravy of Now.txt",
+   "format": "D",
+   "maxStampGap": 57,
+   "paragraphs": 270,
+   "words": 26717,
+   "firstSeek": 97,
+   "lastSeek": 9130,
+   "runtimeSeconds": 9120,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "alex-michael-conspiracy-music-guru",
+   "title": "Alex Michael | A Conspiracy Music Guru: Solfeggio, 432 VS 440, & Beating The Sense Horrors",
+   "date": "2022-07-02",
+   "duration": "1h 31m",
+   "audioOffset": 0,
+   "guests": [
+    "Alex Michael"
+   ],
+   "file": "2022-07-02 - Alex Michael - A Conspiracy Music Guru - Solfeggio, 432 VS 440, & Beating The Sense Horrors.txt",
+   "format": "D",
+   "maxStampGap": 461,
+   "paragraphs": 141,
+   "words": 14110,
+   "firstSeek": 95,
+   "lastSeek": 4999,
+   "runtimeSeconds": 5460,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 95s (60 s or more)",
+    "ends at 4999s, 461s before the 5460s runtime (short coverage)",
+    "a 461s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "dani-katz-word-up",
+   "title": "Dani Katz | Word Up Whirled Play & Uplifting to a Language of Wholeness",
+   "date": "2022-06-20",
+   "duration": "1h 8m",
+   "audioOffset": -29,
+   "guests": [
+    "Dani Katz"
+   ],
+   "file": "2022-06-20 - Dani Katz - Word Up Whirled Play & Uplifting to a Language of Wholeness.txt",
+   "format": "D",
+   "maxStampGap": 171,
+   "paragraphs": 107,
+   "words": 9756,
+   "firstSeek": 217,
+   "lastSeek": 3909,
+   "runtimeSeconds": 4080,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 217s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "david-whitehead-cult-medics-venom-tech",
+   "title": "David Whitehead | Crimes of the Deep Church, Symbolism of the Cult of the Medics & Venom-Tech",
+   "date": "2022-06-13",
+   "duration": "1h 31m",
+   "audioOffset": 0,
+   "guests": [
+    "David Whitehead"
+   ],
+   "file": "2022-06-13 - David Whitehead - Crimes of the Deep Church, Symbolism of the Cult of the Medics & Venom-Tech.txt",
+   "format": "C",
+   "maxStampGap": 231,
+   "paragraphs": 102,
+   "words": 14660,
+   "firstSeek": 96,
+   "lastSeek": 5229,
+   "runtimeSeconds": 5460,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 96s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "moon-knight-2",
+   "title": "Moon Knight Episode 2: Khonshu, Ammit and Punishment Before the Crime",
+   "date": "2022-06-12",
+   "duration": "3h 18m",
+   "audioOffset": -33,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2022-06-12 - Meet The New Doc, Same As The Old Croc (Moon Knight pt. 2) - Marvelous Demystifiers Episode 6.txt",
+   "format": "D",
+   "maxStampGap": 221,
+   "paragraphs": 313,
+   "words": 28069,
+   "firstSeek": 208,
+   "lastSeek": 11659,
+   "runtimeSeconds": 11880,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 208s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "homie-romie-antiquated-transhumanism",
+   "title": "Homie Romie | Antiquated Transhumanism: Crowns, Scepters, & Ancient Etheric AI Networks",
+   "date": "2022-05-30",
+   "duration": "1h 56m",
+   "audioOffset": 0,
+   "guests": [
+    "Homie Romie"
+   ],
+   "file": "2022-05-30 - Homie Romie - Antiquated Transhumanism - Crowns, Scepters, & Ancient Etheric AI Networks.txt",
+   "format": "D",
+   "maxStampGap": 161,
+   "paragraphs": 190,
+   "words": 17179,
+   "firstSeek": 98,
+   "lastSeek": 6799,
+   "runtimeSeconds": 6960,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 98s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "brian-s-staveley-mandela-effect-dose-of-reality",
+   "title": "Brian S. Staveley | A Strange Dose of Reality: Examples and Theories About \"The Mandela Effect\"",
+   "date": "2022-05-25",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Brian S. Staveley"
+   ],
+   "file": "2022-05-25 - Brian S. Staveley - A Strange Dose of Reality - Examples and Theories About The Mandela Effect.txt",
+   "format": "D",
+   "maxStampGap": 213,
+   "paragraphs": 94,
+   "words": 13508,
+   "firstSeek": 97,
+   "lastSeek": 4647,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "wayne-mcroy-jr-demic-of-pan-joshua-donohew",
+   "title": "Wayne McRoy Jr. | The Demic of Pan & Social Engineering via Occult Mythology (with Joshua Donohew)",
+   "date": "2022-05-14",
+   "duration": "1h 40m",
+   "audioOffset": 0,
+   "guests": [
+    "Wayne McRoy Jr."
+   ],
+   "file": "2022-05-14 - Wayne McRoy Jr. - The Demic of Pan & Social Engineering via Occult Mythology (with Joshua Donohew).txt",
+   "format": "D",
+   "maxStampGap": 172,
+   "paragraphs": 169,
+   "words": 15691,
+   "firstSeek": 98,
+   "lastSeek": 5828,
+   "runtimeSeconds": 6000,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 98s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "clive-de-carle-proteolytic-enzymes",
+   "title": "Clive De Carle | Helping The Body Heal Itself: Proteolytic Enzymes & Other Nutritional Medicines",
+   "date": "2022-05-07",
+   "duration": "1h 27m",
+   "audioOffset": 0,
+   "guests": [
+    "Clive de Carle"
+   ],
+   "file": "2022-05-07 - Clive De Carle - Helping The Body Heal Itself - Proteolytic Enzymes & Other Nutritional Medicines.txt",
+   "format": "D",
+   "maxStampGap": 179,
+   "paragraphs": 141,
+   "words": 12668,
+   "firstSeek": 97,
+   "lastSeek": 5041,
+   "runtimeSeconds": 5220,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "emily-moyer-etheric-watchers",
+   "title": "Emily Moyer | Watchers of the Etheric Realm: Breaking the Sonic Panoptilectric Frequency Fence",
+   "date": "2022-04-29",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Emily Moyer"
+   ],
+   "file": "2022-04-29 - Emily Moyer - Watchers of the Etheric Realm - Breaking the Sonic Panoptilectric Frequency Fence.txt",
+   "format": "D",
+   "maxStampGap": 267,
+   "paragraphs": 132,
+   "words": 13432,
+   "firstSeek": 97,
+   "lastSeek": 4593,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)",
+    "ends at 4593s, 267s before the 4860s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "howdie-mickoski-holographic-khonsu",
+   "title": "Howdy Mickoski: The Multiverse Is Real, Khonsu's Temple & Holographic Layers Hidden in Plain Sight",
+   "date": "2022-04-22",
+   "duration": "1h 29m",
+   "audioOffset": 96,
+   "guests": [
+    "Howdie Mickoski"
+   ],
+   "file": "2022-04-22 - Howdy Mickoski - The Multiverse Is Real, Khonsu's Temple & Holographic Layers Hidden in Plain Sight.txt",
+   "format": "D",
+   "maxStampGap": 180,
+   "paragraphs": 142,
+   "words": 14205,
+   "firstSeek": 97,
+   "lastSeek": 5160,
+   "runtimeSeconds": 5340,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)",
+    "no guest name found (Howdie Mickoski): misspelled?"
+   ]
+  },
+  {
+   "slug": "juan-ayala-gnosticism",
+   "title": "Juan On Juan | The Archons and Overlords: Spiritually Assessing The Gnosticism Philosophy",
+   "date": "2022-04-18",
+   "duration": "1h 26m",
+   "audioOffset": 0,
+   "guests": [
+    "Juan Ayala"
+   ],
+   "file": "2022-04-18 - Juan On Juan - The Archons and Overlords - Spiritually Assessing The Gnosticism Philosophy.txt",
+   "format": "D",
+   "maxStampGap": 178,
+   "paragraphs": 145,
+   "words": 14732,
+   "firstSeek": 97,
+   "lastSeek": 4982,
+   "runtimeSeconds": 5160,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "jack-parsons-sorcerers-of-scientism",
+   "title": "Jack Parsons & The Sorcerers of Scientism | Slick Dissident, Mario Garza, Juan Ayala, Kayleigh B",
+   "date": "2022-04-08",
+   "duration": "1h 38m",
+   "audioOffset": -33,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Mario Garza",
+    "Juan Ayala",
+    "Kayleigh Berkana"
+   ],
+   "file": "2022-04-08 - Jack Parsons & The Sorcerers of Scientism - Slick Dissident, Mario Garza, Juan Ayala, Kayleigh B.txt",
+   "format": "D",
+   "maxStampGap": 218,
+   "paragraphs": 167,
+   "words": 15587,
+   "firstSeek": 98,
+   "lastSeek": 5662,
+   "runtimeSeconds": 5880,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 98s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "project-chaney-conspirituality",
+   "title": "Project Chaney | Contrarian Conspirituality: Developing Your Unique Psychic Magical Abilities",
+   "date": "2022-04-06",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Chaney (Project Chaney)"
+   ],
+   "file": "2022-04-06 - Project Chaney - Contrarian Conspirituality - Developing Your Unique Psychic Magical Abilities.txt",
+   "format": "D",
+   "maxStampGap": 168,
+   "paragraphs": 138,
+   "words": 12856,
+   "firstSeek": 97,
+   "lastSeek": 4692,
+   "runtimeSeconds": 4860,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "slick-dissident-tarot-territories",
+   "title": "Slick Dissident | Archetypes of the Geo-Logos: Exploring the Tarot Cipher Map of US Territories",
+   "date": "2022-04-03",
+   "duration": "1h 12m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2022-04-03 - Slick Dissident - Archetypes of the Geo-Logos - Exploring the Tarot Cipher Map of US Territories.txt",
+   "format": "D",
+   "maxStampGap": 124,
+   "paragraphs": 82,
+   "words": 10255,
+   "firstSeek": 95,
+   "lastSeek": 4134,
+   "runtimeSeconds": 4320,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 95s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "mike-winner-alfa-vedic",
+   "title": "Mike Winner | Alfa Vedic, Karmic Redemption, Sovreignty & Consciousness Clarifying Technology",
+   "date": "2022-03-18",
+   "duration": "1h 24m",
+   "audioOffset": 0,
+   "guests": [
+    "Mike Winner"
+   ],
+   "file": "2022-03-18 - Mike Winner - Alfa Vedic, Karmic Redemption, Sovreignty & Consciousness Clarifying Technology.txt",
+   "format": "D",
+   "maxStampGap": 154,
+   "paragraphs": 134,
+   "words": 14111,
+   "firstSeek": 97,
+   "lastSeek": 4886,
+   "runtimeSeconds": 5040,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "hp-lovecraft-cthulu",
+   "title": "HP Lovecraft & His Pal C'Thulu | with Slick Dissident, Mario Garza, Juan on Juan, & Kayleigh B",
+   "date": "2022-03-09",
+   "duration": "1h 28m",
+   "audioOffset": -29,
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Mario Garza",
+    "Juan Ayala",
+    "Kayleigh Berkana"
+   ],
+   "file": "2022-03-09 - HP Lovecraft & His Pal C'Thulu - with Slick Dissident, Mario Garza, Juan on Juan, & Kayleigh B.txt",
+   "format": "D",
+   "maxStampGap": 121,
+   "paragraphs": 147,
+   "words": 13751,
+   "firstSeek": 100,
+   "lastSeek": 5159,
+   "runtimeSeconds": 5280,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 100s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "tim-james-health-hero",
+   "title": "Tim James | Cleansing, Detox & Nutrition: Becoming A Health Hero With A Chemical Free Body",
+   "date": "2022-03-03",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Tim James"
+   ],
+   "file": "2022-03-03 - Tim James - Cleansing, Detox & Nutrition - Becoming A Health Hero With A Chemical Free Body.txt",
+   "format": "D",
+   "maxStampGap": 303,
+   "paragraphs": 127,
+   "words": 14161,
+   "firstSeek": 97,
+   "lastSeek": 4617,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)",
+    "ends at 4617s, 303s before the 4920s runtime (short coverage)",
+    "a 303s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "lcking-electric-flat-earth",
+   "title": "Lucas King | Electro-Syncretic Perspectives: Innovating Holistic Models & The Cosmic Life Fractal",
+   "date": "2022-02-26",
+   "duration": "1h 19m",
+   "audioOffset": 0,
+   "guests": [
+    "Lucas King"
+   ],
+   "file": "2022-02-26 - Lucas King - Electro-Syncretic Perspectives - Innovating Holistic Models & The Cosmic Life Fractal.txt",
+   "format": "D",
+   "maxStampGap": 191,
+   "paragraphs": 47,
+   "words": 11858,
+   "firstSeek": 97,
+   "lastSeek": 4474,
+   "runtimeSeconds": 4740,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)",
+    "ends at 4474s, 266s before the 4740s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "mario-garza-symbolic-studies",
+   "title": "Polar Cosmology, Simulacra, and Mercury as the Axis Mundi | Mario Garza, Symbolic Studies",
+   "date": "2022-02-18",
+   "duration": "1h 18m",
+   "audioOffset": 96,
+   "guests": [
+    "Mario Garza"
+   ],
+   "file": "2022-02-18 - Polar Cosmology, Simulacra, and Mercury as the Axis Mundi - Mario Garza, Symbolic Studies.txt",
+   "format": "B",
+   "maxStampGap": 254,
+   "paragraphs": 96,
+   "words": 12209,
+   "firstSeek": 0,
+   "lastSeek": 4426,
+   "runtimeSeconds": 4680,
+   "status": "fail",
+   "reasons": [
+    "ends at 4426s, 254s before the 4680s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "kurtis-kallenbach",
+   "title": "Kurtis R. Kallenbach: What They Did at Your Berth — Maritime Law, Zygote & Reclaiming Your Origin",
+   "date": "2022-02-10",
+   "duration": "1h 28m",
+   "audioOffset": 0,
+   "guests": [
+    "Kurtis R. Kallenbach"
+   ],
+   "file": "2022-02-10 - Kurtis R. Kallenbach - What They Did at Your Berth — Maritime Law, Zygote & Reclaiming Your Origin.txt",
+   "format": "C",
+   "maxStampGap": 106,
+   "paragraphs": 111,
+   "words": 13509,
+   "firstSeek": 97,
+   "lastSeek": 5174,
+   "runtimeSeconds": 5280,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "topher-gardner-biocharisma-2023",
+   "title": "Topher Gardner | Bamboo & Biocharisma: Building Permaculture and Aligning with the Natural",
+   "date": "2022-02-05",
+   "duration": "1h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "Topher Gardner"
+   ],
+   "file": "2022-02-05 - Topher Gardner - Bamboo & Biocharisma - Building Permaculture and Aligning with the Natural.txt",
+   "format": "D",
+   "maxStampGap": 130,
+   "paragraphs": 128,
+   "words": 11359,
+   "firstSeek": 97,
+   "lastSeek": 4670,
+   "runtimeSeconds": 4800,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "clint-richardson-patriot-myths",
+   "title": "Clint Richardson | Unidroit, Uniform Law, False Patriot Mythos, & Private Member Associations",
+   "date": "2022-02-01",
+   "duration": "1h 47m",
+   "audioOffset": 0,
+   "guests": [
+    "Clint Richardson"
+   ],
+   "file": "2022-02-01 - Clint Richardson - Unidroit, Uniform Law, False Patriot Mythos, & Private Member Associations.txt",
+   "format": "D",
+   "maxStampGap": 320,
+   "paragraphs": 166,
+   "words": 14302,
+   "firstSeek": 97,
+   "lastSeek": 6100,
+   "runtimeSeconds": 6420,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)",
+    "a 320s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "marvel-eternals",
+   "title": "Eternals Explained: Why Did Marvel Send Ten Gods to Earth?",
+   "date": "2022-01-30",
+   "duration": "2h 23m",
+   "audioOffset": -58,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2022-01-30 - Marvelous Demystifiers Episode 1 - Symbolism in Eternals.txt",
+   "format": "D",
+   "maxStampGap": 68,
+   "paragraphs": 90,
+   "words": 20962,
+   "firstSeek": 0,
+   "lastSeek": 8573,
+   "runtimeSeconds": 8580,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jim-maiden-sb-alger-rxop-weaving-spiders",
+   "title": "Jim Maiden & S.B. Alger | Weaving In The Spider-Verse; RXOP, Creativity & Conspirituality",
+   "date": "2022-01-24",
+   "duration": "1h 24m",
+   "audioOffset": -25,
+   "guests": [
+    "Jim Maiden",
+    "S.B. Alger"
+   ],
+   "file": "2022-01-24 - Jim Maiden & S.B. Alger - Weaving In The Spider-Verse; RXOP, Creativity & Conspirituality.txt",
+   "format": "D",
+   "maxStampGap": 198,
+   "paragraphs": 142,
+   "words": 14346,
+   "firstSeek": 33,
+   "lastSeek": 4864,
+   "runtimeSeconds": 5040,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jenny-rivers-wombcraft",
+   "title": "Jenny Rivers | Speaking With Our Bodies, Wombcraft, Nature's Rhythms & Living In The Paradox",
+   "date": "2022-01-18",
+   "duration": "1h 29m",
+   "audioOffset": 0,
+   "guests": [
+    "Jenny Rivers"
+   ],
+   "file": "2022-01-18 - Jenny Rivers - Speaking With Our Bodies, Wombcraft, Nature's Rhythms & Living In The Paradox.txt",
+   "format": "D",
+   "maxStampGap": 102,
+   "paragraphs": 80,
+   "words": 14653,
+   "firstSeek": 97,
+   "lastSeek": 5204,
+   "runtimeSeconds": 5340,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 97s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "george-wiseman-eagle-research-browns-gas",
+   "title": "George Wiseman on Brown's Gas, Hydrogen, and the AquaCure",
+   "date": "2022-01-10",
+   "duration": "1h 26m",
+   "audioOffset": 96,
+   "guests": [
+    "George Wiseman"
+   ],
+   "file": "2022-01-10 - George Wiseman on Brown's Gas, Hydrogen, and the AquaCure.txt",
+   "format": "B",
+   "maxStampGap": 236,
+   "paragraphs": 200,
+   "words": 14306,
+   "firstSeek": 0,
+   "lastSeek": 4924,
+   "runtimeSeconds": 5160,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "slick-dissident-public-vs-private-sovereignty",
+   "title": "Slick Dissident | The Public vs. The Private: Deconstructing the Two Pillars To Live In Sovereignty",
+   "date": "2022-01-04",
+   "duration": "1h 15m",
+   "audioOffset": -25,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2022-01-04 - Slick Dissident - The Public vs. The Private - Deconstructing the Two Pillars To Live In Sovereignty.txt",
+   "format": "D",
+   "maxStampGap": 139,
+   "paragraphs": 123,
+   "words": 10237,
+   "firstSeek": 99,
+   "lastSeek": 4361,
+   "runtimeSeconds": 4500,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 99s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "thinking-about-13-bonus-episode",
+   "title": "Thinking About 13 (BONUS EPISODE)",
+   "date": "2021-12-15",
+   "duration": "2h 4m",
+   "audioOffset": 0,
+   "guests": [],
+   "file": "2021-12-15 - Thinking About 13 (BONUS EPISODE).txt",
+   "format": "D",
+   "maxStampGap": 59,
+   "paragraphs": 207,
+   "words": 16311,
+   "firstSeek": 307,
+   "lastSeek": 7448,
+   "runtimeSeconds": 7440,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 307s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "cult-of-the-medics-david-whitehead",
+   "title": "The Cult of the Medics and the Hidden History of Hospitals | David Whitehead",
+   "date": "2021-12-15",
+   "duration": "1h 29m",
+   "audioOffset": 100,
+   "guests": [
+    "David Whitehead"
+   ],
+   "file": "2021-12-15 - The Cult of the Medics and the Hidden History of Hospitals - David Whitehead.txt",
+   "format": "D",
+   "maxStampGap": 96,
+   "paragraphs": 76,
+   "words": 16153,
+   "firstSeek": 101,
+   "lastSeek": 5244,
+   "runtimeSeconds": 5340,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 101s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "gnostic-christian-revival",
+   "title": "Gematria, Gnosticism, and the Mathematics of Christ | Marty Leeds of the Gnostic Academy",
+   "date": "2021-12-11",
+   "duration": "1h 26m",
+   "audioOffset": 96,
+   "guests": [
+    "Marty Leeds"
+   ],
+   "file": "2021-12-11 - Gematria, Gnosticism, and the Mathematics of Christ - Marty Leeds of the Gnostic Academy.txt",
+   "format": "B",
+   "maxStampGap": 300,
+   "paragraphs": 196,
+   "words": 14044,
+   "firstSeek": 0,
+   "lastSeek": 4860,
+   "runtimeSeconds": 5160,
+   "status": "fail",
+   "reasons": [
+    "ends at 4860s, 300s before the 5160s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "emily-ridout-astroyoga-2021-2022",
+   "title": "Emily Ridout | Expanding Astro Understanding: Our 2021 In Review & Looking Forward To A Bright 2022",
+   "date": "2021-12-10",
+   "duration": "1h 12m",
+   "audioOffset": -23,
+   "guests": [
+    "Emily Ridout"
+   ],
+   "file": "2021-12-10 - Emily Ridout - Expanding Astro Understanding - Our 2021 In Review & Looking Forward To A Bright 2022.txt",
+   "format": "D",
+   "maxStampGap": 260,
+   "paragraphs": 116,
+   "words": 10040,
+   "firstSeek": 20,
+   "lastSeek": 4060,
+   "runtimeSeconds": 4320,
+   "status": "fail",
+   "reasons": [
+    "ends at 4060s, 260s before the 4320s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "jim-gale-food-forest-abundance",
+   "title": "Jim Gale | Food Forest Abundance: Solutions, Visualizing Success, & The 12 Permaculture Principles",
+   "date": "2021-12-08",
+   "duration": "1h 29m",
+   "audioOffset": 0,
+   "guests": [
+    "Jim Gale"
+   ],
+   "file": "2021-12-08 - Jim Gale - Food Forest Abundance - Solutions, Visualizing Success, & The 12 Permaculture Principles.txt",
+   "format": "D",
+   "maxStampGap": 185,
+   "paragraphs": 150,
+   "words": 14952,
+   "firstSeek": 99,
+   "lastSeek": 5155,
+   "runtimeSeconds": 5340,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 99s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "mark-steeves-my-family-thinks-im-crazy",
+   "title": "Mark Steeves | Thanksgiving vs. Temperance, Explaining Tartaria To Normies, & The Syncretism Flow",
+   "date": "2021-11-30",
+   "duration": "1h 29m",
+   "audioOffset": 0,
+   "guests": [
+    "Mark Steeves"
+   ],
+   "file": "2021-11-30 - Mark Steeves - Thanksgiving vs. Temperance, Explaining Tartaria To Normies, & The Syncretism Flow.txt",
+   "format": "D",
+   "maxStampGap": 48,
+   "paragraphs": 151,
+   "words": 14523,
+   "firstSeek": 99,
+   "lastSeek": 5360,
+   "runtimeSeconds": 5340,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 99s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "project-chaney-slick-dissident-placenta",
+   "title": "Project Chaney + Slick Dissident | Placentaclypse Apocalypse & the Holy Grail Mystery",
+   "date": "2021-11-20",
+   "duration": "1h 14m",
+   "audioOffset": -30,
+   "guests": [
+    "Chaney (Project Chaney)",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2021-11-20 - Project Chaney + Slick Dissident - Placentaclypse Apocalypse & the Holy Grail Mystery.txt",
+   "format": "D",
+   "maxStampGap": 201,
+   "paragraphs": 33,
+   "words": 10447,
+   "firstSeek": 100,
+   "lastSeek": 4177,
+   "runtimeSeconds": 4440,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 100s (60 s or more)",
+    "ends at 4177s, 263s before the 4440s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "derek-tikkuri-gematrinator-eclipse-code",
+   "title": "Derek Tikkuri / Gematrinator | Jesuit Eclipse Codes & Astro Actor Arithmetic",
+   "date": "2021-11-13",
+   "duration": "1h 4m",
+   "audioOffset": -95,
+   "guests": [
+    "Derek Tikkuri"
+   ],
+   "file": "2021-11-13 - Derek Tikkuri Gematrinator - Jesuit Eclipse Codes & Astro Actor Arithmetic.txt",
+   "format": "D",
+   "maxStampGap": 53,
+   "paragraphs": 109,
+   "words": 10027,
+   "firstSeek": 31,
+   "lastSeek": 3830,
+   "runtimeSeconds": 3840,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "benjamin-balderson-odns-alchemy-electric-universe-world-tree",
+   "title": "Benjamin Balderson | Odin's Alchemy: The Esoteric & Electric Universal World Tree",
+   "date": "2021-11-02",
+   "duration": "1h 27m",
+   "audioOffset": 0,
+   "guests": [
+    "Benjamin Balderson"
+   ],
+   "file": "2021-11-02 - Benjamin Balderson - Odin's Alchemy - The Esoteric & Electric Universal World Tree.txt",
+   "format": "D",
+   "maxStampGap": 230,
+   "paragraphs": 145,
+   "words": 14533,
+   "firstSeek": 29,
+   "lastSeek": 4990,
+   "runtimeSeconds": 5220,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "michael-wann-rewilding-consciousness",
+   "title": "Michael Wann | Rewilding Consciousness & Our Eternal Flow State with Nature",
+   "date": "2021-10-23",
+   "duration": "1h 26m",
+   "audioOffset": 0,
+   "guests": [
+    "Michael Wann"
+   ],
+   "file": "2021-10-23 - Michael Wann - Rewilding Consciousness & Our Eternal Flow State with Nature.txt",
+   "format": "D",
+   "maxStampGap": 271,
+   "paragraphs": 77,
+   "words": 14707,
+   "firstSeek": 0,
+   "lastSeek": 4829,
+   "runtimeSeconds": 5160,
+   "status": "fail",
+   "reasons": [
+    "ends at 4829s, 331s before the 5160s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "michael-nnebe-jr-peace-dealer-astrology",
+   "title": "Michael Nnebe Jr. | The Peace Dealer: Astrology, The Inner Zodiac, & Psychic Powers",
+   "date": "2021-10-18",
+   "duration": "1h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "Michael Nnebe Jr."
+   ],
+   "file": "2021-10-18 - Michael Nnebe Jr. - The Peace Dealer - Astrology, The Inner Zodiac, & Psychic Powers.txt",
+   "format": "D",
+   "maxStampGap": 201,
+   "paragraphs": 81,
+   "words": 13193,
+   "firstSeek": 30,
+   "lastSeek": 4654,
+   "runtimeSeconds": 4800,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "allen-marcus-slick-dissident",
+   "title": "Allen Marcus & Slick Dissident | A Thrice Great Fire For The Common Cold War",
+   "date": "2021-10-09",
+   "duration": "1h 8m",
+   "audioOffset": -46,
+   "guests": [
+    "Allen Marcus",
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2021-10-09 - Allen Marcus & Slick Dissident - A Thrice Great Fire For The Common Cold War.txt",
+   "format": "D",
+   "maxStampGap": 115,
+   "paragraphs": 116,
+   "words": 8860,
+   "firstSeek": 32,
+   "lastSeek": 3965,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "cat-rose-neligan-discovering-your-daimon",
+   "title": "Cat Rose Neligan | Discovering Your Daimon: A Guide To Creative Flow States",
+   "date": "2021-10-04",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "Cat Rose Neligan"
+   ],
+   "file": "2021-10-04 - Cat Rose Neligan - Discovering Your Daimon - A Guide To Creative Flow States.txt",
+   "format": "D",
+   "maxStampGap": 208,
+   "paragraphs": 100,
+   "words": 11956,
+   "firstSeek": 29,
+   "lastSeek": 4292,
+   "runtimeSeconds": 4560,
+   "status": "fail",
+   "reasons": [
+    "ends at 4292s, 268s before the 4560s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "slick-dissident",
+   "title": "Slick Dissident | Defense Against The Dark Arts & Breakdancing With The Devil",
+   "date": "2021-09-21",
+   "duration": "1h 29m",
+   "audioOffset": 0,
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "file": "2021-09-21 - Slick Dissident - Defense Against The Dark Arts & Breakdancing With The Devil.txt",
+   "format": "D",
+   "maxStampGap": 197,
+   "paragraphs": 111,
+   "words": 12562,
+   "firstSeek": 30,
+   "lastSeek": 5083,
+   "runtimeSeconds": 5340,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "clive-de-carle-health-club-secrets",
+   "title": "Clive de Carle | Outsmarting Big Pharma With Health Supplement Secrets",
+   "date": "2021-09-13",
+   "duration": "1h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Clive de Carle"
+   ],
+   "file": "2021-09-13 - Clive de Carle - Outsmarting Big Pharma With Health Supplement Secrets.txt",
+   "format": "D",
+   "maxStampGap": 214,
+   "paragraphs": 136,
+   "words": 12165,
+   "firstSeek": 29,
+   "lastSeek": 4646,
+   "runtimeSeconds": 4860,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "lindsey-scharmyn-rogue-ways-psychopathy",
+   "title": "Lindsey Scharmyn | Solving the Psychopathy Puzzle & Recognizing Malignant Minds",
+   "date": "2021-09-06",
+   "duration": "1h 17m",
+   "audioOffset": 0,
+   "guests": [
+    "Lindsey Scharmyn"
+   ],
+   "file": "2021-09-06 - Lindsey Scharmyn - Solving the Psychopathy Puzzle & Recognizing Malignant Minds.txt",
+   "format": "D",
+   "maxStampGap": 55,
+   "paragraphs": 132,
+   "words": 13347,
+   "firstSeek": 30,
+   "lastSeek": 4568,
+   "runtimeSeconds": 4620,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "joel-rafidi-taroscopes",
+   "title": "Joel Rafidi | Here For The Truth: Taroscopes, Tyranny, & Knowing Thyself",
+   "date": "2021-08-29",
+   "duration": "1h 24m",
+   "audioOffset": 0,
+   "guests": [
+    "Joel Rafidi"
+   ],
+   "file": "2021-08-29 - Joel Rafidi - Here For The Truth - Taroscopes, Tyranny, & Knowing Thyself.txt",
+   "format": "D",
+   "maxStampGap": 103,
+   "paragraphs": 101,
+   "words": 13925,
+   "firstSeek": 29,
+   "lastSeek": 5058,
+   "runtimeSeconds": 5040,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "rachel-runes-divination",
+   "title": "Rachel M | Divination Arts and the Mysteries of the Runes",
+   "date": "2021-08-19",
+   "duration": "1h 10m",
+   "audioOffset": 0,
+   "guests": [],
+   "file": "2021-08-19 - Rachel M - Divination Arts and the Mysteries of the Runes.txt",
+   "format": "D",
+   "maxStampGap": 213,
+   "paragraphs": 101,
+   "words": 10171,
+   "firstSeek": 65,
+   "lastSeek": 4198,
+   "runtimeSeconds": 4200,
+   "status": "fail",
+   "reasons": [
+    "first paragraph starts at 65s (60 s or more)"
+   ]
+  },
+  {
+   "slug": "beth-martens-know-your-rights",
+   "title": "Beth Martens | Healthscare Hexes, Knowing Your Rights & Honoring Freedom",
+   "date": "2021-08-16",
+   "duration": "1h 8m",
+   "audioOffset": 0,
+   "guests": [
+    "Beth Martens"
+   ],
+   "file": "2021-08-16 - Beth Martens - Healthscare Hexes, Knowing Your Rights & Honoring Freedom.txt",
+   "format": "D",
+   "maxStampGap": 64,
+   "paragraphs": 66,
+   "words": 11537,
+   "firstSeek": 52,
+   "lastSeek": 4012,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "santos-bonacci-syncretism-astrology",
+   "title": "The Secret of Syncretism & Sexual Energy with Santos Bonacci & Sidereal vs Tropical Astrology",
+   "date": "2021-05-07",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "Santos Bonacci"
+   ],
+   "file": "2021-05-07 - Santos Bonacci - Syncretism, Sexual Energetic Maturity, & Sidereal vs Tropical Astrology (FREE).vtt",
+   "format": "D",
+   "maxStampGap": 168,
+   "paragraphs": 128,
+   "words": 9467,
+   "firstSeek": 30,
+   "lastSeek": 4392,
+   "runtimeSeconds": 4560,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "miownize-michael-martin-talking-music",
+   "title": "MioWnize - Michael Martin Talking Music",
+   "date": "2021-03-29",
+   "duration": "1h 8m",
+   "audioOffset": 0,
+   "guests": [
+    "Michael Martin (MioWnize)"
+   ],
+   "file": "2021-03-29 - MioWnize - Michael Martin Talking Music.txt",
+   "format": "D",
+   "maxStampGap": 214,
+   "paragraphs": 74,
+   "words": 10814,
+   "firstSeek": 34,
+   "lastSeek": 4042,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "clint-richardson-red-pill-sunday-school",
+   "title": "Clint > Richardson | Red Pill Sunday School: Seeking Reality In This Digitized Realm",
+   "date": "2020-12-30",
+   "duration": "1h 36m",
+   "audioOffset": 0,
+   "guests": [
+    "Clint Richardson"
+   ],
+   "file": "2020-12-30 - Clint Richardson - Red Pill Sunday School - Seeking Reality In This Digitized Realm.txt",
+   "format": "D",
+   "maxStampGap": 215,
+   "paragraphs": 96,
+   "words": 14442,
+   "firstSeek": 0,
+   "lastSeek": 5505,
+   "runtimeSeconds": 5760,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "benny-wills",
+   "title": "Benny Wills | Positivity, Poetry, & Stopping Our Part In The Conspiracy",
+   "date": "2020-12-25",
+   "duration": "1h 24m",
+   "audioOffset": 0,
+   "guests": [
+    "Benny Wills"
+   ],
+   "file": "2020-12-25 - Benny Wills - Positivity, Poetry, & Stopping Our Part In The Conspiracy.txt",
+   "format": "D",
+   "maxStampGap": 202,
+   "paragraphs": 109,
+   "words": 13141,
+   "firstSeek": 0,
+   "lastSeek": 4838,
+   "runtimeSeconds": 5040,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "derek-tikkuri-gematrinator-second-wave",
+   "title": "Derek Tikkuri | Gematrinator Decodes The Second Wave & Other Riddles",
+   "date": "2020-12-14",
+   "duration": "1h 17m",
+   "audioOffset": 0,
+   "guests": [
+    "Derek Tikkuri"
+   ],
+   "file": "2020-12-14 - Derek Tikkuri - Gematrinator Decodes The Second Wave & Other Riddles.txt",
+   "format": "D",
+   "maxStampGap": 242,
+   "paragraphs": 103,
+   "words": 12707,
+   "firstSeek": 30,
+   "lastSeek": 4318,
+   "runtimeSeconds": 4620,
+   "status": "fail",
+   "reasons": [
+    "ends at 4318s, 302s before the 4620s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "tom-barnett-global-biodynamics",
+   "title": "Tom Barnett | Biodynamic Health Protocols & Balancing Within and Without",
+   "date": "2020-11-28",
+   "duration": "1h 16m",
+   "audioOffset": 0,
+   "guests": [
+    "Tom Barnett"
+   ],
+   "file": "2020-11-28 - Tom Barnett - Biodynamic Health Protocols & Balancing Within and Without.txt",
+   "format": "D",
+   "maxStampGap": 153,
+   "paragraphs": 132,
+   "words": 13595,
+   "firstSeek": 30,
+   "lastSeek": 4407,
+   "runtimeSeconds": 4560,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "sonia-barrett-business-of-disease",
+   "title": "Sonia Barrett | Deprogramming From Disease, Restoring Natural Longevity",
+   "date": "2020-11-22",
+   "duration": "1h 23m",
+   "audioOffset": 0,
+   "guests": [
+    "Sonia Barrett"
+   ],
+   "file": "2020-11-22 - Sonia Barrett - Deprogramming From Disease, Restoring Natural Longevity.txt",
+   "format": "D",
+   "maxStampGap": 88,
+   "paragraphs": 137,
+   "words": 13079,
+   "firstSeek": 30,
+   "lastSeek": 5011,
+   "runtimeSeconds": 4980,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "dylan-saccoccio-spirit-whirled",
+   "title": "Dylan Saccoccio: Spirit Whirled, Occult Phonetics, and Natural Law",
+   "date": "2020-11-10",
+   "duration": "1h 29m",
+   "audioOffset": 30,
+   "guests": [
+    "Dylan Saccoccio"
+   ],
+   "file": "2020-11-10 - Dylan Saccoccio - Spirit Whirled, Occult Phonetics, and Natural Law.txt",
+   "format": "D",
+   "maxStampGap": 319,
+   "paragraphs": 144,
+   "words": 14001,
+   "firstSeek": 30,
+   "lastSeek": 5021,
+   "runtimeSeconds": 5340,
+   "status": "fail",
+   "reasons": [
+    "ends at 5021s, 319s before the 5340s runtime (short coverage)",
+    "a 319s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "matt-landman-west-coast-fires",
+   "title": "Matt Landman | The West Coast Fires & Other Unscientific Experiments",
+   "date": "2020-10-27",
+   "duration": "1h 18m",
+   "audioOffset": 0,
+   "guests": [
+    "Matt Landman"
+   ],
+   "file": "2020-10-27 - Matt Landman - The West Coast Fires & Other Unscientific Experiments.txt",
+   "format": "D",
+   "maxStampGap": 83,
+   "paragraphs": 134,
+   "words": 13975,
+   "firstSeek": 30,
+   "lastSeek": 4597,
+   "runtimeSeconds": 4680,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "emily-ridout-psychic-energy-vampires",
+   "title": "Emily Ridout | How To Transcend Psychic Vampires & Energetic Violence",
+   "date": "2020-10-19",
+   "duration": "1h 23m",
+   "audioOffset": 0,
+   "guests": [
+    "Emily Ridout"
+   ],
+   "file": "2020-10-19 - Emily Ridout - How To Transcend Psychic Vampires & Energetic Violence.txt",
+   "format": "D",
+   "maxStampGap": 262,
+   "paragraphs": 47,
+   "words": 13247,
+   "firstSeek": 29,
+   "lastSeek": 4655,
+   "runtimeSeconds": 4980,
+   "status": "fail",
+   "reasons": [
+    "ends at 4655s, 325s before the 4980s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "john-coleman-apocatastasis",
+   "title": "John Coleman | Rethinking Education With A Higher Perspective",
+   "date": "2020-09-25",
+   "duration": "1h 22m",
+   "audioOffset": -6,
+   "guests": [
+    "John Coleman"
+   ],
+   "file": "2020-09-25 - John Coleman - Rethinking Education With A Higher Perspective.txt",
+   "format": "D",
+   "maxStampGap": 62,
+   "paragraphs": 131,
+   "words": 12966,
+   "firstSeek": 28,
+   "lastSeek": 4903,
+   "runtimeSeconds": 4920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "frank-castle-frankie-fearless",
+   "title": "Frank Castle | Fearless Expansion Into A Higher Consciousness Life",
+   "date": "2020-09-09",
+   "duration": "1h 23m",
+   "audioOffset": 0,
+   "guests": [
+    "Frank Castle"
+   ],
+   "file": "2020-09-09 - Frank Castle - Fearless Expansion Into A Higher Consciousness Life.txt",
+   "format": "D",
+   "maxStampGap": 47,
+   "paragraphs": 154,
+   "words": 15559,
+   "firstSeek": 30,
+   "lastSeek": 4981,
+   "runtimeSeconds": 4980,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "paul-lenda-shift",
+   "title": "Paul Lenda | Maintaining Mindfulness Amid Hyperdimensional Interference",
+   "date": "2020-09-02",
+   "duration": "1h 8m",
+   "audioOffset": 0,
+   "guests": [
+    "Paul Lenda"
+   ],
+   "file": "2020-09-02 - Paul Lenda - Maintaining Mindfulness Amid Hyperdimensional Interference.txt",
+   "format": "D",
+   "maxStampGap": 164,
+   "paragraphs": 102,
+   "words": 10406,
+   "firstSeek": 29,
+   "lastSeek": 3916,
+   "runtimeSeconds": 4080,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "eileen-day-mckusick-biofield-tuning",
+   "title": "Eileen Day McKusick | Electro-Sonic Health & Human Biofield Tuning",
+   "date": "2020-08-24",
+   "duration": "1h 15m",
+   "audioOffset": 28,
+   "guests": [
+    "Eileen McKusick"
+   ],
+   "file": "2020-08-24 - Eileen Day McKusick - Electro-Sonic Health & Human Biofield Tuning.txt",
+   "format": "D",
+   "maxStampGap": 188,
+   "paragraphs": 80,
+   "words": 12439,
+   "firstSeek": 30,
+   "lastSeek": 4312,
+   "runtimeSeconds": 4500,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "dylan-saccoccio-matt-landman",
+   "title": "Spirit Whirled | 8/19/20 Livestream with Dylan Saccoccio & Matt Landman",
+   "date": "2020-08-22",
+   "duration": "2h 21m",
+   "audioOffset": 0,
+   "guests": [
+    "Dylan Saccoccio",
+    "Matt Landman"
+   ],
+   "file": "2020-08-22 - Spirit Whirled - 81920 Livestream with Dylan Saccoccio & Matt Landman.txt",
+   "format": "D",
+   "maxStampGap": 331,
+   "paragraphs": 99,
+   "words": 24500,
+   "firstSeek": 0,
+   "lastSeek": 8110,
+   "runtimeSeconds": 8460,
+   "status": "fail",
+   "reasons": [
+    "a 331s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "athen-chimenti-2020-sidereal-astrology",
+   "title": "Athen Chimenti | Looking At 2020 Through Sidereal Astrology",
+   "date": "2020-08-10",
+   "duration": "1h 7m",
+   "audioOffset": 0,
+   "guests": [
+    "Athen Chimenti"
+   ],
+   "file": "2020-08-10 - Athen Chimenti - Looking At 2020 Through Sidereal Astrology.txt",
+   "format": "D",
+   "maxStampGap": 100,
+   "paragraphs": 44,
+   "words": 11845,
+   "firstSeek": 29,
+   "lastSeek": 3913,
+   "runtimeSeconds": 4020,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "clint-richardson-strawman-legal-fiction",
+   "title": "clint > richardson | Strawman: The Legal Story of Your Fictional ID-Entity",
+   "date": "2020-08-03",
+   "duration": "1h 30m",
+   "audioOffset": 0,
+   "guests": [
+    "Clint Richardson"
+   ],
+   "file": "2020-08-03 - clint richardson - Strawman - The Legal Story of Your Fictional ID-Entity.txt",
+   "format": "D",
+   "maxStampGap": 343,
+   "paragraphs": 110,
+   "words": 12635,
+   "firstSeek": 0,
+   "lastSeek": 4996,
+   "runtimeSeconds": 5400,
+   "status": "fail",
+   "reasons": [
+    "ends at 4996s, 404s before the 5400s runtime (short coverage)",
+    "a 343s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "matt-presti",
+   "title": "Matt Presti | Stillness In Motion - The Path of the Biophilic Polymath",
+   "date": "2020-07-28",
+   "duration": "1h 23m",
+   "audioOffset": 0,
+   "guests": [
+    "Matt Presti"
+   ],
+   "file": "2020-07-28 - Matt Presti - Stillness In Motion - The Path of the Biophilic Polymath.txt",
+   "format": "D",
+   "maxStampGap": 152,
+   "paragraphs": 54,
+   "words": 13519,
+   "firstSeek": 0,
+   "lastSeek": 4828,
+   "runtimeSeconds": 4980,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jason-lindgren-secrets-of-saturn",
+   "title": "Jason Lindgren | Secrets of Saturn: Mind Control and the EL-ite Priest Class",
+   "date": "2020-07-19",
+   "duration": "1h 10m",
+   "audioOffset": 0,
+   "guests": [
+    "Jason Lindgren"
+   ],
+   "file": "2020-07-19 - Jason Lindgren - Secrets of Saturn - Mind Control and the EL-ite Priest Class.txt",
+   "format": "D",
+   "maxStampGap": 96,
+   "paragraphs": 47,
+   "words": 13219,
+   "firstSeek": 0,
+   "lastSeek": 4091,
+   "runtimeSeconds": 4200,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "crrow777-lunar-wave",
+   "title": "Crrow777 | Lunar Wave, NASA Lies, & Alchemy of Self Development",
+   "date": "2020-07-17",
+   "duration": "1h 7m",
+   "audioOffset": 0,
+   "guests": [
+    "Crrow777"
+   ],
+   "file": "2020-07-17 - Crrow777 - Lunar Wave, NASA Lies, & Alchemy of Self Development.txt",
+   "format": "D",
+   "maxStampGap": 172,
+   "paragraphs": 50,
+   "words": 12097,
+   "firstSeek": 0,
+   "lastSeek": 4002,
+   "runtimeSeconds": 4020,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "jocke-haggstrom-bock",
+   "title": "Joakim Häggström | Sound, Frequency, Lost History and the Legendary Bock Saga",
+   "date": "2020-07-09",
+   "duration": "1h 24m",
+   "audioOffset": 0,
+   "guests": [
+    "Joakim Häggström"
+   ],
+   "file": "2020-07-09 - Joakim Häggström - Sound, Frequency, Lost History and the Legendary Bock Saga.txt",
+   "format": "D",
+   "maxStampGap": 222,
+   "paragraphs": 48,
+   "words": 13249,
+   "firstSeek": 0,
+   "lastSeek": 4818,
+   "runtimeSeconds": 5040,
+   "status": "fail",
+   "reasons": [
+    "no guest name found (Joakim Häggström): misspelled?"
+   ]
+  },
+  {
+   "slug": "yerasimos-stilianessis-sophie-fletcher",
+   "title": "Yerasimos Stilianessis & Sophie Fletcher | The Need For Touch, Integrating Shadow, & Psycho-Somatic Health",
+   "date": "2020-06-30",
+   "duration": "1h 28m",
+   "audioOffset": 0,
+   "guests": [
+    "Yerasimos Stilianessis",
+    "Sophie Fletcher"
+   ],
+   "file": "2020-06-30 - Yerasimos Stilianessis & Sophie Fletcher - The Need For Touch, Integrating Shadow, & Psycho-Somatic Health.txt",
+   "format": "D",
+   "maxStampGap": 221,
+   "paragraphs": 136,
+   "words": 15344,
+   "firstSeek": 0,
+   "lastSeek": 5059,
+   "runtimeSeconds": 5280,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "john-ech-electric-sun",
+   "title": "John Ech | The Electric Universe, Mystery of the Sun, & Secrets of Light",
+   "date": "2020-06-28",
+   "duration": "1h 17m",
+   "audioOffset": 0,
+   "guests": [
+    "John Ech"
+   ],
+   "file": "2020-06-28 - John Ech - The Electric Universe, Mystery of the Sun, & Secrets of Light.txt",
+   "format": "D",
+   "maxStampGap": 68,
+   "paragraphs": 48,
+   "words": 12782,
+   "firstSeek": 0,
+   "lastSeek": 4630,
+   "runtimeSeconds": 4620,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "gematrinator-derek-tikkuri",
+   "title": "Gematrinator (Derek Tikkuri) | Gematria, Numerical Cyphers, & The Program Code of Reality",
+   "date": "2020-06-17",
+   "duration": "1h 35m",
+   "audioOffset": 0,
+   "guests": [
+    "Derek Tikkuri"
+   ],
+   "file": "2020-06-17 - Gematrinator (Derek Tikkuri) - Gematria, Numerical Cyphers, & The Program Code of Reality.txt",
+   "format": "D",
+   "maxStampGap": 477,
+   "paragraphs": 152,
+   "words": 15323,
+   "firstSeek": 0,
+   "lastSeek": 5223,
+   "runtimeSeconds": 5700,
+   "status": "fail",
+   "reasons": [
+    "ends at 5223s, 477s before the 5700s runtime (short coverage)",
+    "a 477s stretch with no real time in the file (times would be guesses)"
+   ]
+  },
+  {
+   "slug": "matt-landman-unmasking-truth",
+   "title": "Matt Landman | Unmasking The Truth and Breaking The Hex On Our Breath",
+   "date": "2020-06-11",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Matt Landman"
+   ],
+   "file": "2020-06-11 - Matt Landman - Unmasking The Truth and Breaking The Hex On Our Breath.txt",
+   "format": "D",
+   "maxStampGap": 104,
+   "paragraphs": 132,
+   "words": 13685,
+   "firstSeek": 0,
+   "lastSeek": 4939,
+   "runtimeSeconds": 4920,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "john-ech-aether-force",
+   "title": "John Ech | Aether Force: Spiritual Science & Supressed Technology",
+   "date": "2020-05-22",
+   "duration": "1h 52m",
+   "audioOffset": 28,
+   "guests": [
+    "John Ech"
+   ],
+   "file": "2020-05-22 - John Ech - Aether Force - Spiritual Science & Supressed Technology.txt",
+   "format": "D",
+   "maxStampGap": 127,
+   "paragraphs": 128,
+   "words": 16633,
+   "firstSeek": 0,
+   "lastSeek": 6593,
+   "runtimeSeconds": 6720,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "becca-tarnas-perilous-realm",
+   "title": "Becca Tarnas | Re-Enchanting The World And Tales From The Perilous Realm",
+   "date": "2020-05-15",
+   "duration": "1h 20m",
+   "audioOffset": 0,
+   "guests": [
+    "Becca Tarnas"
+   ],
+   "file": "2020-05-15 - Becca Tarnas - Re-Enchanting The World And Tales From The Perilous Realm.txt",
+   "format": "D",
+   "maxStampGap": 192,
+   "paragraphs": 42,
+   "words": 11990,
+   "firstSeek": 0,
+   "lastSeek": 4582,
+   "runtimeSeconds": 4800,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "david-whitehead-truth-warrior",
+   "title": "David Whitehead | Way Of The Truth Warrior: Becoming The Hero Archetype",
+   "date": "2020-05-06",
+   "duration": "1h 31m",
+   "audioOffset": 39,
+   "guests": [
+    "David Whitehead"
+   ],
+   "file": "2020-05-06 - David Whitehead - Way Of The Truth Warrior - Becoming The Hero Archetype.txt",
+   "format": "D",
+   "maxStampGap": 264,
+   "paragraphs": 153,
+   "words": 16337,
+   "firstSeek": 0,
+   "lastSeek": 5196,
+   "runtimeSeconds": 5460,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "michael-wann-inception-etheric-pathways",
+   "title": "Michael Wann | Etheric Pathways, Inception, & Decolonizing The Imagination",
+   "date": "2020-04-28",
+   "duration": "1h 31m",
+   "audioOffset": 0,
+   "guests": [
+    "Michael Wann"
+   ],
+   "file": "2020-04-28 - Michael Wann - Etheric Pathways, Inception, & Decolonizing The Imagination.txt",
+   "format": "D",
+   "maxStampGap": 154,
+   "paragraphs": 58,
+   "words": 15863,
+   "firstSeek": 0,
+   "lastSeek": 5254,
+   "runtimeSeconds": 5460,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "laurel-airica-linguistic-ascension",
+   "title": "Laurel Airica | Linguistic Ascension, Upgrading Language and Uplifting The World",
+   "date": "2020-04-21",
+   "duration": "1h 22m",
+   "audioOffset": 0,
+   "guests": [
+    "Laurel Airica"
+   ],
+   "file": "2020-04-21 - Laurel Airica - Linguistic Ascension, Upgrading Language and Uplifting The World.txt",
+   "format": "D",
+   "maxStampGap": 194,
+   "paragraphs": 42,
+   "words": 11571,
+   "firstSeek": 0,
+   "lastSeek": 4650,
+   "runtimeSeconds": 4920,
+   "status": "fail",
+   "reasons": [
+    "ends at 4650s, 270s before the 4920s runtime (short coverage)"
+   ]
+  },
+  {
+   "slug": "shelley-kaehr-meet-your-karma",
+   "title": "Dr. Shelley Kaehr | Meet Your Karma: Past Life Hypnotic Regression Therapy",
+   "date": "2020-04-16",
+   "duration": "1h 29m",
+   "audioOffset": 0,
+   "guests": [
+    "Shelley Kaehr"
+   ],
+   "file": "2020-04-16 - Dr. Shelley Kaehr - Meet Your Karma - Past Life Hypnotic Regression Therapy.txt",
+   "format": "D",
+   "maxStampGap": 136,
+   "paragraphs": 58,
+   "words": 15864,
+   "firstSeek": 0,
+   "lastSeek": 5204,
+   "runtimeSeconds": 5340,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "matt-landman-questioning-coronavirus-narrative",
+   "title": "Matt Landman | Holes In The COVID-19 Narrative & The Great Panic Distraction",
+   "date": "2020-03-30",
+   "duration": "2h 44m",
+   "audioOffset": 0,
+   "guests": [
+    "Matt Landman"
+   ],
+   "file": "2020-03-30 - Matt Landman - Holes In The COVID-19 Narrative & The Great Panic Distraction.txt",
+   "format": "D",
+   "maxStampGap": 159,
+   "paragraphs": 120,
+   "words": 29698,
+   "firstSeek": 0,
+   "lastSeek": 9871,
+   "runtimeSeconds": 9840,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "chris-cfree-fremin-this-esoteric-life",
+   "title": "Chris \"C-Free\" Fremin | Qi Gong, Building Up Bio-Energy & Esoteric Life Science",
+   "date": "2020-03-12",
+   "duration": "1h 23m",
+   "audioOffset": 0,
+   "guests": [
+    "Chris \"C-Free\" Fremin"
+   ],
+   "file": "2020-03-12 - Chris C-Free Fremin - Qi Gong, Building Up Bio-Energy & Esoteric Life Science.txt",
+   "format": "D",
+   "maxStampGap": 79,
+   "paragraphs": 91,
+   "words": 14122,
+   "firstSeek": 0,
+   "lastSeek": 4944,
+   "runtimeSeconds": 4980,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "becca-tarnas-imaginal-realm",
+   "title": "Becca Tarnas | Journey To The Imaginal Realm: Archetypes In The Lord Of The Rings",
+   "date": "2020-03-04",
+   "duration": "1h 27m",
+   "audioOffset": 0,
+   "guests": [
+    "Becca Tarnas"
+   ],
+   "file": "2020-03-04 - Becca Tarnas - Journey To The Imaginal Realm - Archetypes In The Lord Of The Rings.txt",
+   "format": "D",
+   "maxStampGap": 85,
+   "paragraphs": 140,
+   "words": 13458,
+   "firstSeek": 0,
+   "lastSeek": 5194,
+   "runtimeSeconds": 5220,
+   "status": "pass",
+   "reasons": []
+  },
+  {
+   "slug": "soohan-super-heady-spiritual",
+   "title": "Stephen Suchan | Creating Soohan: A Super Heady Spiritual Journey",
+   "date": "2020-02-26",
+   "duration": "1h 15m",
+   "audioOffset": 0,
+   "guests": [
+    "Stephen Suchan"
+   ],
+   "file": "2020-02-26 - Stephen Suchan - Creating Soohan - A Super Heady Spiritual Journey.txt",
+   "format": "D",
+   "maxStampGap": 223,
+   "paragraphs": 49,
+   "words": 12575,
+   "firstSeek": 0,
+   "lastSeek": 4277,
+   "runtimeSeconds": 4500,
+   "status": "pass",
+   "reasons": []
+  }
+ ]
+}
