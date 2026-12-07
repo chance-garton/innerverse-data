@@ -50,6 +50,8 @@ BLOCK_MAX = 60      # seconds: and always by this
 PARA_WORDS = 120    # a paragraph break at the first sentence end after this many words
 MIN_WPM = 70        # fewer words a minute than this over the runtime means missing speech
 REPEAT_MAX = 4      # the same line this many times in a row means Whisper looped
+FIRST_MAX_HEARD = 300   # Whisper's first time is measured, not guessed: a music intro is fine, five minutes is not
+END_TOLERANCE_HEARD = 0.08  # last speech may sit an outro's length before the runtime
 
 
 def clock(t):
@@ -244,7 +246,16 @@ def cmd_run(args):
             item["words"] = sum(len(p["text"].split()) for p in paras)
             item["firstSeek"] = paras[0]["seek"] if paras else None
             item["lastSeek"] = paras[-1]["seek"] if paras else None
-            reasons = check(paras, runtime, r["guests"])
+            # The filed-file checks, except that the first and last times are
+            # measured here, so they get their own (looser) limits below.
+            reasons = [x for x in check(paras, runtime, r["guests"])
+                       if not x.startswith(("first paragraph starts", "ends at "))]
+            if item["firstSeek"] is not None and item["firstSeek"] >= FIRST_MAX_HEARD:
+                reasons.append("first speech at %ds" % item["firstSeek"])
+            item["lastSpeech"] = round(segs[-1][1])
+            if runtime and runtime - item["lastSpeech"] > END_TOLERANCE_HEARD * runtime:
+                reasons.append("speech ends at %ds, %ds before the %ds runtime" % (
+                    item["lastSpeech"], runtime - item["lastSpeech"], runtime))
             if item["maxStampGap"] > MAX_STAMP_GAP:
                 reasons.append("a %ds stretch with no speech heard" % item["maxStampGap"])
             loop = looped(segs)

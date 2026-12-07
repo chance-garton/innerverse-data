@@ -81,7 +81,10 @@ jobs:
           if [ "$MODE" = apply ] && [ "$GITHUB_REF" != "refs/heads/main" ]; then echo "apply runs only from main"; exit 1; fi
           case "$COUNT$SHARDS" in *[!0-9]*) echo "count and shards must be numbers"; exit 1;; esac
           [ "$SHARDS" -le 20 ] || SHARDS=20
-          if [ "$GITHUB_EVENT_NAME" = push ] && [ -z "$SLUGS" ]; then SLUGS=$(tr -s ' \n' ',' < _whisper_test/request.txt); fi
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ -z "$SLUGS" ]; then
+            REQ=$(tr -s ' \n' ',' < _whisper_test/request.txt)
+            case "$REQ" in QUEUE,*) COUNT=$(echo "$REQ" | cut -d, -f2); SHARDS=20 ;; *) SLUGS=$REQ ;; esac
+          fi
           python scripts/transcripts_whisper.py plan --count "$COUNT" --shards "$SHARDS" --slugs "$SLUGS" --site site
       - uses: actions/upload-artifact@v4
         with:
