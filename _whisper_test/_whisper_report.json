@@ -1,10 +1,787 @@
 {
- "generated": "2026-12-08T03:01:01Z",
+ "generated": "2026-12-08T04:35:19Z",
  "mode": "test",
  "model": "small.en",
- "passed": 265,
- "failed": 72,
+ "passed": 290,
+ "failed": 76,
  "results": [
+  {
+   "slug": "lindsey-scharmyn-transhuman-tarot",
+   "title": "Lindsey Scharmyn (Rogue Ways) | Analyzing the Transhuman Tarot & Archetypes of the Artificial Future",
+   "date": "2021-02-05",
+   "duration": "1h 29m",
+   "runtime": 5340,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/acast-601c78c8abeef4769863d44c.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Lindsey Scharmyn"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5350,
+   "maxStampGap": 159,
+   "paragraphs": 151,
+   "words": 15606,
+   "firstSeek": 30,
+   "lastSeek": 5180,
+   "lastSpeech": 5199,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 435
+  },
+  {
+   "slug": "marvelous-demystifiers-22",
+   "title": "Loki S1 Finale, Part 2: What Loki and Sylvie’s Kiss Means",
+   "date": "2023-12-08",
+   "duration": "5h 13m",
+   "runtime": 18780,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/marvelous-demystifiers-22.mp3",
+   "shows": [
+    "Marvelous Demystifiers"
+   ],
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "model": "small.en",
+   "audioSeconds": 18781,
+   "maxStampGap": 82,
+   "paragraphs": 521,
+   "words": 44630,
+   "firstSeek": 215,
+   "lastSeek": 18724,
+   "lastSpeech": 18741,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1421
+  },
+  {
+   "slug": "hp-lovecraft-cthulu",
+   "title": "HP Lovecraft & His Pal C'Thulu | with Slick Dissident, Mario Garza, Juan on Juan, & Kayleigh B",
+   "date": "2022-03-09",
+   "duration": "1h 28m",
+   "runtime": 5280,
+   "offset": -29.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/hp-lovecraft-cthulu.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Mario Garza",
+    "Juan Ayala",
+    "Kayleigh Berkana"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5342,
+   "maxStampGap": 92,
+   "paragraphs": 144,
+   "words": 13831,
+   "firstSeek": 130,
+   "lastSeek": 5188,
+   "lastSpeech": 5189,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 605
+  },
+  {
+   "slug": "marvelous-demystifiers-19",
+   "title": "Loki S1E4: The Narcissus Myth Behind the Nexus Event",
+   "date": "2023-11-18",
+   "duration": "4h 9m",
+   "runtime": 14940,
+   "offset": -4.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/marvelous-demystifiers-19.mp3",
+   "shows": [
+    "Marvelous Demystifiers"
+   ],
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "model": "small.en",
+   "audioSeconds": 14982,
+   "maxStampGap": 229,
+   "paragraphs": 400,
+   "words": 32891,
+   "firstSeek": 211,
+   "lastSeek": 14946,
+   "lastSpeech": 14964,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1683
+  },
+  {
+   "slug": "vibe-rant-6",
+   "title": "Things You May Experience When Fighting to Save the World with Mitch the Orgone Donor",
+   "date": "2021-09-29",
+   "duration": "2h 23m",
+   "runtime": 8580,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/acast-6afdf12c79c948cc5b8d40c1.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Gordan Hamil",
+    "Mitch The Orgone Donor"
+   ],
+   "model": "small.en",
+   "audioSeconds": 8626,
+   "maxStampGap": 177,
+   "paragraphs": 230,
+   "words": 25129,
+   "firstSeek": 132,
+   "lastSeek": 8417,
+   "lastSpeech": 8595,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 806
+  },
+  {
+   "slug": "dylan-saccoccio-matt-landman",
+   "title": "Spirit Whirled | 8/19/20 Livestream with Dylan Saccoccio & Matt Landman",
+   "date": "2020-08-22",
+   "duration": "2h 21m",
+   "runtime": 8460,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/dylan-saccoccio-matt-landman.mp3",
+   "shows": [
+    "InnerVerse",
+    "Inner Whirled"
+   ],
+   "guests": [
+    "Dylan Saccoccio",
+    "Matt Landman"
+   ],
+   "model": "small.en",
+   "audioSeconds": 8478,
+   "maxStampGap": 298,
+   "paragraphs": 220,
+   "words": 24125,
+   "firstSeek": 0,
+   "lastSeek": 8161,
+   "lastSpeech": 8178,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 722
+  },
+  {
+   "slug": "vibe-rant-67",
+   "title": "The Priesthood of Legal Sorcery, Blackest of All Magick, with Dylan Saccoccio",
+   "date": "2022-12-08",
+   "duration": "2h 12m",
+   "runtime": 7920,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/vibe-rant-67.mp3",
+   "shows": [
+    "Vibe Rant",
+    "Inner Whirled"
+   ],
+   "guests": [
+    "Dylan Saccoccio",
+    "Gabe (Slick Dissident)"
+   ],
+   "model": "small.en",
+   "audioSeconds": 7974,
+   "maxStampGap": 173,
+   "paragraphs": 227,
+   "words": 20780,
+   "firstSeek": 0,
+   "lastSeek": 7925,
+   "lastSpeech": 7949,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 813
+  },
+  {
+   "slug": "vibe-rant-50",
+   "title": "Strength Flows When We Dig Within (w/ Rob Edward)",
+   "date": "2022-08-04",
+   "duration": "2h 11m",
+   "runtime": 7860,
+   "offset": -29.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/vibe-rant-50.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Benjamin Balderson",
+    "Gabe (Slick Dissident)",
+    "Rob Edward"
+   ],
+   "model": "small.en",
+   "audioSeconds": 7930,
+   "maxStampGap": 66,
+   "paragraphs": 223,
+   "words": 23338,
+   "firstSeek": 144,
+   "lastSeek": 7950,
+   "lastSpeech": 7955,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 672
+  },
+  {
+   "slug": "thinking-about-13-bonus-episode",
+   "title": "Thinking About 13 (BONUS EPISODE)",
+   "date": "2021-12-15",
+   "duration": "2h 4m",
+   "runtime": 7440,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/thinking-about-13-bonus-episode.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [],
+   "model": "small.en",
+   "audioSeconds": 7458,
+   "maxStampGap": 78,
+   "paragraphs": 177,
+   "words": 16394,
+   "firstSeek": 308,
+   "lastSeek": 7451,
+   "lastSpeech": 7455,
+   "status": "fail",
+   "reasons": [
+    "first speech at 308s"
+   ],
+   "seconds": 924
+  },
+  {
+   "slug": "vibe-rant-1",
+   "title": "Vibe Rant ep. 1 with Jaz the Wrapper",
+   "date": "2021-08-24",
+   "duration": "1h 59m",
+   "runtime": 7140,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/acast-6afdf134d95e85c50dc1b4c9.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Jaz the Wrapper"
+   ],
+   "model": "small.en",
+   "audioSeconds": 7153,
+   "maxStampGap": 94,
+   "paragraphs": 200,
+   "words": 21018,
+   "firstSeek": 6,
+   "lastSeek": 7149,
+   "lastSpeech": 7152,
+   "status": "fail",
+   "reasons": [
+    "no guest name found (Jaz the Wrapper): misspelled?"
+   ],
+   "seconds": 607
+  },
+  {
+   "slug": "moshe-daniel-block-jewish-identity",
+   "title": "Dr. Moshe Daniel Block | Breaking the Cycle: Jewish Identity & The Victim/Perpetrator Mirror",
+   "date": "2024-11-26",
+   "duration": "1h 41m",
+   "runtime": 6060,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/moshe-daniel-block-jewish-identity.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Dr. Moshe Daniel Block"
+   ],
+   "model": "small.en",
+   "audioSeconds": 6069,
+   "maxStampGap": 178,
+   "paragraphs": 154,
+   "words": 14666,
+   "firstSeek": 88,
+   "lastSeek": 5881,
+   "lastSpeech": 5887,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 392
+  },
+  {
+   "slug": "symbolic-studies-kabbalah",
+   "title": "Mario Garza | Symbolic Studies & Kabbalah: The Tree of Life, The Sefirot, and Qliphothic Roots",
+   "date": "2023-05-29",
+   "duration": "1h 37m",
+   "runtime": 5820,
+   "offset": -129.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/symbolic-studies-kabbalah.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Mario Garza"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5880,
+   "maxStampGap": 103,
+   "paragraphs": 137,
+   "words": 15273,
+   "firstSeek": 130,
+   "lastSeek": 5801,
+   "lastSpeech": 5803,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 430
+  },
+  {
+   "slug": "dan-shukis-cosmic-keys-great-conjunction",
+   "title": "Dan Shukis | The Great Conjunction, The Great Reset & The Aquarian Age",
+   "date": "2020-12-04",
+   "duration": "1h 32m",
+   "runtime": 5520,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/dan-shukis-cosmic-keys-great-conjunction.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Dan Shukis"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5585,
+   "maxStampGap": 168,
+   "paragraphs": 142,
+   "words": 13953,
+   "firstSeek": 29,
+   "lastSeek": 5352,
+   "lastSpeech": 5363,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 736
+  },
+  {
+   "slug": "david-weiss",
+   "title": "It's Not the Shape, It's the Lie: Flat Earth Decoded | David Weiss",
+   "date": "2021-01-17",
+   "duration": "1h 30m",
+   "runtime": 5400,
+   "offset": 30.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/david-weiss.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "David Weiss"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5444,
+   "maxStampGap": 337,
+   "paragraphs": 155,
+   "words": 15013,
+   "firstSeek": 0,
+   "lastSeek": 5063,
+   "lastSpeech": 5092,
+   "status": "fail",
+   "reasons": [
+    "a 337s stretch with no speech heard"
+   ],
+   "seconds": 699
+  },
+  {
+   "slug": "marvelous-demystifiers-18",
+   "title": "Loki S1E3: Lamentis, the Broken Horn and the Tarot Scales",
+   "date": "2023-11-08",
+   "duration": "3h 28m",
+   "runtime": 12480,
+   "offset": -240.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/marvelous-demystifiers-18.mp3",
+   "shows": [
+    "Marvelous Demystifiers"
+   ],
+   "guests": [
+    "Gabe (Slick Dissident)"
+   ],
+   "model": "small.en",
+   "audioSeconds": 12484,
+   "maxStampGap": 92,
+   "paragraphs": 328,
+   "words": 28703,
+   "firstSeek": 240,
+   "lastSeek": 12685,
+   "lastSpeech": 12692,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1555
+  },
+  {
+   "slug": "rachel-fulton-brown-tolkien",
+   "title": "Rachel Fulton Brown | Mystic Christianity, Tolkien's Cosmogony, & The Logos of Created Worlds",
+   "date": "2023-06-19",
+   "duration": "1h 24m",
+   "runtime": 5040,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/rachel-fulton-brown-tolkien.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Rachel Fulton Brown"
+   ],
+   "model": "small.en",
+   "audioSeconds": 5082,
+   "maxStampGap": 215,
+   "paragraphs": 127,
+   "words": 12987,
+   "firstSeek": 3,
+   "lastSeek": 4825,
+   "lastSpeech": 4846,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 626
+  },
+  {
+   "slug": "david-mathisen-aboriginal",
+   "title": "David Warner Mathisen | Aboriginal Astrotheology: The Star Myths of Africa, Australia and India",
+   "date": "2024-09-03",
+   "duration": "1h 22m",
+   "runtime": 4920,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/david-mathisen-aboriginal.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "David Warner Mathisen"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4901,
+   "maxStampGap": 181,
+   "paragraphs": 123,
+   "words": 12239,
+   "firstSeek": 88,
+   "lastSeek": 4738,
+   "lastSpeech": 4756,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 345
+  },
+  {
+   "slug": "marvelous-demystifiers-12",
+   "title": "Why Wanda Erases Black Bolt’s Mouth in Doctor Strange 2",
+   "date": "2022-10-12",
+   "duration": "3h 21m",
+   "runtime": 12060,
+   "offset": -32.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/marvelous-demystifiers-12.mp3",
+   "shows": [
+    "Marvelous Demystifiers"
+   ],
+   "guests": [
+    "Gabe (Slick Dissident)",
+    "Gordan Hamil"
+   ],
+   "model": "small.en",
+   "audioSeconds": 12090,
+   "maxStampGap": 213,
+   "paragraphs": 320,
+   "words": 27895,
+   "firstSeek": 33,
+   "lastSeek": 11906,
+   "lastSpeech": 11912,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 852
+  },
+  {
+   "slug": "james-frosch-family-fungi",
+   "title": "James Frosch | Mush Ado About Shrooms: An Autodidactic Path From Folly to Family Fungi",
+   "date": "2022-09-14",
+   "duration": "1h 21m",
+   "runtime": 4860,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/james-frosch-family-fungi.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "James Frosch"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4883,
+   "maxStampGap": 187,
+   "paragraphs": 126,
+   "words": 12456,
+   "firstSeek": 3,
+   "lastSeek": 4612,
+   "lastSpeech": 4688,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 640
+  },
+  {
+   "slug": "kurtis-r-kallenbach-placenta",
+   "title": "Your Birth Certificate Belongs to a Dead Person: The Placenta Mystery | Kurtis R. Kallenbach",
+   "date": "2023-05-10",
+   "duration": "3h 2m",
+   "runtime": 10920,
+   "offset": 176.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/kurtis-r-kallenbach-placenta.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Kurtis R. Kallenbach"
+   ],
+   "model": "small.en",
+   "audioSeconds": 10969,
+   "maxStampGap": 155,
+   "paragraphs": 313,
+   "words": 24982,
+   "firstSeek": 0,
+   "lastSeek": 10765,
+   "lastSpeech": 10772,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1435
+  },
+  {
+   "slug": "kalina-lux-templis-aquaria",
+   "title": "Kalina Lux | Templīs Aquária, Synchronizing With Sovereignty and Inner Transmutation",
+   "date": "2021-02-14",
+   "duration": "1h 21m",
+   "runtime": 4860,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/acast-6029659309d394525c838f98.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Kalina Lux"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4895,
+   "maxStampGap": 66,
+   "paragraphs": 136,
+   "words": 13601,
+   "firstSeek": 29,
+   "lastSeek": 4825,
+   "lastSpeech": 4889,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 500
+  },
+  {
+   "slug": "vibe-rant-46",
+   "title": "Surfing the Sine Wave of the Aeons with Lindsey Scharmyn",
+   "date": "2022-07-10",
+   "duration": "2h 54m",
+   "runtime": 10440,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/vibe-rant-46.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Gordan Hamil",
+    "Lindsey Scharmyn"
+   ],
+   "model": "small.en",
+   "audioSeconds": 10452,
+   "maxStampGap": 68,
+   "paragraphs": 307,
+   "words": 30968,
+   "firstSeek": 138,
+   "lastSeek": 10439,
+   "lastSpeech": 10440,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1113
+  },
+  {
+   "slug": "sajah-popham",
+   "title": "Sajah Popham | Nature and Universal Truths: The Scientific Alchemy of Evolutionary Herbalism",
+   "date": "2024-04-08",
+   "duration": "1h 15m",
+   "runtime": 4500,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/sajah-popham.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Sajah Popham"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4558,
+   "maxStampGap": 213,
+   "paragraphs": 103,
+   "words": 11028,
+   "firstSeek": 3,
+   "lastSeek": 4286,
+   "lastSpeech": 4306,
+   "status": "fail",
+   "reasons": [
+    "no guest name found (Sajah Popham): misspelled?"
+   ],
+   "seconds": 346
+  },
+  {
+   "slug": "vibe-rant-98",
+   "title": "Safe Havens & Private Member Associations with Brandon Sterling",
+   "date": "2023-07-15",
+   "duration": "2h 43m",
+   "runtime": 9780,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/vibe-rant-98.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Brandon Sterling",
+    "Beth Martens"
+   ],
+   "model": "small.en",
+   "audioSeconds": 9807,
+   "maxStampGap": 187,
+   "paragraphs": 268,
+   "words": 27289,
+   "firstSeek": 0,
+   "lastSeek": 9761,
+   "lastSpeech": 9787,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 848
+  },
+  {
+   "slug": "jorge-mesa-gamification-of-society",
+   "title": "Jorge Mesa | The Gamification of Society: Video Games, Simulations & Social Engineering",
+   "date": "2021-07-09",
+   "duration": "1h 10m",
+   "runtime": 4200,
+   "offset": -28.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/acast-60e8889d04c59f001360fdc1.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Jorge Mesa"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4231,
+   "maxStampGap": 66,
+   "paragraphs": 121,
+   "words": 13115,
+   "firstSeek": 29,
+   "lastSeek": 4251,
+   "lastSpeech": 4258,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 470
+  },
+  {
+   "slug": "owen-benjamin-noble-savage",
+   "title": "Owen Benjamin & Topher Gardner: Noble Savages, Biocharisma and the Symbolism of the Eclipse",
+   "date": "2023-10-18",
+   "duration": "2h 38m",
+   "runtime": 9480,
+   "offset": 188.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/owen-benjamin-noble-savage.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Owen Benjamin",
+    "Topher Gardner"
+   ],
+   "model": "small.en",
+   "audioSeconds": 9482,
+   "maxStampGap": 224,
+   "paragraphs": 276,
+   "words": 25590,
+   "firstSeek": 0,
+   "lastSeek": 9255,
+   "lastSpeech": 9268,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 995
+  },
+  {
+   "slug": "emily-ridout-astroyoga-mercury-eclipse",
+   "title": "Emily Ridout | Astro-Yoga, Mercury and Mental Energy, & Navigating Powerful Eclipse Cycles",
+   "date": "2021-06-06",
+   "duration": "1h 6m",
+   "runtime": 3960,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/acast-60bcfd03d3cdd0001b29db2a.mp3",
+   "shows": [
+    "InnerVerse"
+   ],
+   "guests": [
+    "Emily Ridout"
+   ],
+   "model": "small.en",
+   "audioSeconds": 4002,
+   "maxStampGap": 140,
+   "paragraphs": 97,
+   "words": 9766,
+   "firstSeek": 29,
+   "lastSeek": 3820,
+   "lastSpeech": 3823,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 270
+  },
+  {
+   "slug": "vibe-rant-137",
+   "title": "Auryn Power with Michelle Lundquist (Healing Home) & Mario Garza (Symbolic Studies)",
+   "date": "2024-07-28",
+   "duration": "2h 30m",
+   "runtime": 9000,
+   "offset": 0.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/vibe-rant-137.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Michelle Lundquist",
+    "Mario Garza"
+   ],
+   "model": "small.en",
+   "audioSeconds": 9053,
+   "maxStampGap": 193,
+   "paragraphs": 257,
+   "words": 24891,
+   "firstSeek": 0,
+   "lastSeek": 9013,
+   "lastSpeech": 9054,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 680
+  },
+  {
+   "slug": "vibe-rant-37",
+   "title": "Vibrational Alchemy Through The Sonic Portal with Admiral Hitzz",
+   "date": "2022-04-28",
+   "duration": "2h 29m",
+   "runtime": 8940,
+   "offset": -59.0,
+   "audio": "https://audio.innerversepodcast.com/episodes/vibe-rant-37.mp3",
+   "shows": [
+    "Vibe Rant"
+   ],
+   "guests": [
+    "Admiral Hitzz",
+    "Owen Hunt",
+    "Rachel Munoz"
+   ],
+   "model": "small.en",
+   "audioSeconds": 8962,
+   "maxStampGap": 67,
+   "paragraphs": 265,
+   "words": 24993,
+   "firstSeek": 174,
+   "lastSeek": 8986,
+   "lastSpeech": 8990,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 776
+  },
   {
    "slug": "austin-walters-biomagnetism",
    "title": "Austin Walters | Biomagnetic Balancing, Colloidal Silver, Muscle Testing, & Body Intelligence",
