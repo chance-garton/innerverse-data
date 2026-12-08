@@ -2,8 +2,8 @@
  "generated": "2026-12-08T04:35:19Z",
  "mode": "apply",
  "model": "small.en",
- "passed": 276,
- "failed": 71,
+ "passed": 286,
+ "failed": 61,
  "results": [
   {
    "slug": "abraham-and-sarah-decoded",
@@ -243,11 +243,10 @@
    "firstSeek": 0,
    "lastSeek": 4847,
    "lastSpeech": 4871,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Athen Chimenti): misspelled?"
-   ],
-   "seconds": 386
+   "status": "pass",
+   "reasons": [],
+   "seconds": 386,
+   "nameFixed": true
   },
   {
    "slug": "austin-walters-biomagnetism",
@@ -2203,11 +2202,10 @@
    "firstSeek": 0,
    "lastSeek": 4856,
    "lastSpeech": 4885,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Howdie Mickoski): misspelled?"
-   ],
-   "seconds": 353
+   "status": "pass",
+   "reasons": [],
+   "seconds": 353,
+   "nameFixed": true
   },
   {
    "slug": "howdie-mickoski-holographic-khonsu",
@@ -2231,11 +2229,10 @@
    "firstSeek": 0,
    "lastSeek": 5079,
    "lastSpeech": 5088,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Howdie Mickoski): misspelled?"
-   ],
-   "seconds": 674
+   "status": "pass",
+   "reasons": [],
+   "seconds": 674,
+   "nameFixed": true
   },
   {
    "slug": "howdie-mickoski-john-coleman-worlds-fair",
@@ -2840,11 +2837,10 @@
    "firstSeek": 29,
    "lastSeek": 4472,
    "lastSpeech": 4486,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Joakim Häggström): misspelled?"
-   ],
-   "seconds": 585
+   "status": "pass",
+   "reasons": [],
+   "seconds": 585,
+   "nameFixed": true
   },
   {
    "slug": "jocke-haggstrom-bock",
@@ -2868,11 +2864,10 @@
    "firstSeek": 0,
    "lastSeek": 4819,
    "lastSpeech": 4828,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Joakim Häggström): misspelled?"
-   ],
-   "seconds": 566
+   "status": "pass",
+   "reasons": [],
+   "seconds": 566,
+   "nameFixed": true
   },
   {
    "slug": "john-mchugh-celestial-code",
@@ -5460,11 +5455,10 @@
    "firstSeek": 3,
    "lastSeek": 4096,
    "lastSpeech": 4134,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Ray Catania): misspelled?"
-   ],
-   "seconds": 473
+   "status": "pass",
+   "reasons": [],
+   "seconds": 473,
+   "nameFixed": true
   },
   {
    "slug": "rj-spina-ascend-frequencies",
@@ -5622,11 +5616,10 @@
    "firstSeek": 3,
    "lastSeek": 4286,
    "lastSpeech": 4306,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Sajah Popham): misspelled?"
-   ],
-   "seconds": 346
+   "status": "pass",
+   "reasons": [],
+   "seconds": 346,
+   "nameFixed": true
   },
   {
    "slug": "seed-sistas",
@@ -6124,11 +6117,10 @@
    "firstSeek": 0,
    "lastSeek": 4163,
    "lastSpeech": 4191,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Lindsey Scharmyn): misspelled?"
-   ],
-   "seconds": 447
+   "status": "pass",
+   "reasons": [],
+   "seconds": 447,
+   "nameFixed": true
   },
   {
    "slug": "veda-austin-hydroglyphs",
@@ -6178,11 +6170,10 @@
    "firstSeek": 6,
    "lastSeek": 7149,
    "lastSpeech": 7152,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Jaz the Wrapper): misspelled?"
-   ],
-   "seconds": 607
+   "status": "pass",
+   "reasons": [],
+   "seconds": 607,
+   "nameFixed": true
   },
   {
    "slug": "vibe-rant-10",
@@ -7058,11 +7049,10 @@
    "firstSeek": 140,
    "lastSeek": 7615,
    "lastSpeech": 7629,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Kayleigh Berkana): misspelled?"
-   ],
-   "seconds": 780
+   "status": "pass",
+   "reasons": [],
+   "seconds": 780,
+   "nameFixed": true
   },
   {
    "slug": "vibe-rant-23",
