@@ -1,0 +1,155 @@
+name: Transcripts with Whisper
+
+# Part C of the transcript backfill: free /episodes pages with no usable filed
+# transcript get one made by faster-whisper from the public free mp3
+# (scripts/transcripts_whisper.py). Run by hand only.
+#   mode test:  the built files and _whisper_report.json go to _whisper_test/
+#               on the branch the run started from (never main).
+#   mode apply: commits the passing files to transcripts/ plus
+#               transcripts/_whisper_report.json. The site's hourly build picks
+#               them up.
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "how many rows, newest first (ignored when slugs is set)"
+        required: true
+        default: "40"
+      shards:
+        description: "parallel jobs (at most 20)"
+        required: true
+        default: "20"
+      slugs:
+        description: "only these slugs, comma separated (blank = the queue)"
+        required: false
+        default: ""
+      mode:
+        description: "test or apply"
+        required: true
+        default: test
+      model:
+        description: "faster-whisper model"
+        required: true
+        default: small.en
+      site_ref:
+        description: "innerverse-site branch to take the builder from"
+        required: true
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: transcripts
+  cancel-in-progress: false
+
+env:
+  COUNT: ${{ inputs.count || '40' }}
+  SHARDS: ${{ inputs.shards || '20' }}
+  SLUGS: ${{ inputs.slugs }}
+  MODE: ${{ inputs.mode || 'test' }}
+  WHISPER_MODEL: ${{ inputs.model || 'small.en' }}
+  SITE_REF: ${{ inputs.site_ref || 'main' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      rows: ${{ steps.plan.outputs.rows }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: chance-garton/innerverse-site
+          ref: ${{ env.SITE_REF }}
+          path: site
+          sparse-checkout: |
+            tools/episode-notes
+            data/transcripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: plan
+        run: |
+          case "$MODE" in test|apply) ;; *) echo "mode must be test or apply"; exit 1;; esac
+          if [ "$MODE" = apply ] && [ "$GITHUB_REF" != "refs/heads/main" ]; then echo "apply runs only from main"; exit 1; fi
+          case "$COUNT$SHARDS" in *[!0-9]*) echo "count and shards must be numbers"; exit 1;; esac
+          [ "$SHARDS" -le 20 ] || SHARDS=20
+          python scripts/transcripts_whisper.py plan --count "$COUNT" --shards "$SHARDS" --slugs "$SLUGS" --site site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whisper-plan
+          path: plan.json
+          retention-days: 3
+
+  run:
+    needs: plan
+    if: needs.plan.outputs.rows != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: chance-garton/innerverse-site
+          ref: ${{ env.SITE_REF }}
+          path: site
+          sparse-checkout: |
+            tools/episode-notes
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: whisper-plan
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && pip install -q faster-whisper numpy
+      - run: python scripts/transcripts_whisper.py run --shard "${{ matrix.shard }}" --site site
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: whisper-out-${{ matrix.shard }}
+          path: out/
+          retention-days: 7
+          if-no-files-found: ignore
+
+  collect:
+    needs: run
+    if: always() && needs.run.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: whisper-out-*
+          path: art
+      - run: python scripts/transcripts_whisper.py collect --mode "$MODE" --out-dir art
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ "$MODE" = apply ]; then
+            git add transcripts/
+            msg="Transcripts: Whisper batch for the older free pages"
+          else
+            git add _whisper_test/
+            msg="Whisper transcripts test output [skip ci]"
+          fi
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -q -m "$msg"
+          for i in 1 2 3 4; do
+            git push && exit 0
+            git pull --rebase -q && continue
+            sleep 5
+          done
+          exit 1
