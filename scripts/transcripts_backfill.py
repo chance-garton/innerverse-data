@@ -144,7 +144,7 @@ def name_found(text, names):
     for n in names:
         if n.lower() in low:
             return True
-        parts = [w for w in re.findall(r"[A-Za-z']+", n) if len(w) >= 4]
+        parts = [w for w in re.findall(r"[^\W\d_]+", n) if len(w) >= 4]  # letters in any alphabet (Häggström)
         if any(re.search(r"\b" + re.escape(w.lower()) + r"\b", low) for w in parts):
             return True
     return False
