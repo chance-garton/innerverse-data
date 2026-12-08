@@ -45,6 +45,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from transcripts_backfill import check, runtime_seconds, apply_fixes, HOST_NAMES, GUEST_SPOTS, MAX_STAMP_GAP  # noqa: E402
 
 MODEL = os.environ.get("WHISPER_MODEL", "small.en")
+PROFILE = os.environ.get("WHISPER_PROFILE", "fast")  # fast, or careful for a second pass
 BLOCK_MIN = 25      # seconds: a block ends at the first sentence end after this
 BLOCK_MAX = 60      # seconds: and always by this
 PARA_WORDS = 120    # a paragraph break at the first sentence end after this many words
@@ -157,8 +158,18 @@ def transcribe(model, path, guests):
                               "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], check=True, stdout=subprocess.PIPE).stdout
         audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
         del pcm
-        segs, _ = model.transcribe(audio, beam_size=1, condition_on_previous_text=False, vad_filter=True,
-                                   initial_prompt=prompt)
+        if PROFILE == "careful":
+            # Second pass for rows the fast pass failed: a more sensitive voice
+            # detector (quiet guests), and Whisper skips text it "hears" in
+            # silence longer than 2 s, the usual cause of a looped line.
+            segs, _ = model.transcribe(audio, beam_size=1, condition_on_previous_text=False, vad_filter=True,
+                                       vad_parameters={"threshold": 0.3, "min_silence_duration_ms": 1000,
+                                                       "speech_pad_ms": 400},
+                                       word_timestamps=True, hallucination_silence_threshold=2.0,
+                                       initial_prompt=prompt)
+        else:
+            segs, _ = model.transcribe(audio, beam_size=1, condition_on_previous_text=False, vad_filter=True,
+                                       initial_prompt=prompt)
         for s in segs:
             txt = s.text.strip()
             if txt:
@@ -222,6 +233,7 @@ def cmd_run(args):
     for r in rows:
         slug, item = r["slug"], dict(r)
         item["model"] = MODEL
+        item["profile"] = PROFILE
         t_start = time.time()
         try:
             if "audio.innerversepodcast.com" not in r["audio"]:

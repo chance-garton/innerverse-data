@@ -9,6 +9,11 @@ name: Transcripts with Whisper
 #               transcripts/_whisper_report.json. The site's hourly build picks
 #               them up.
 on:
+  # TEMPORARY test trigger (this branch only): a push runs the slugs listed in
+  # _whisper_test/request.txt with medium.en and the careful profile.
+  push:
+    branches: [claude/transcripts-whisper]
+    paths: [.github/workflows/transcripts-whisper.yml, scripts/transcripts_whisper.py, _whisper_test/request.txt]
   workflow_dispatch:
     inputs:
       count:
@@ -31,6 +36,10 @@ on:
         description: "faster-whisper model"
         required: true
         default: small.en
+      profile:
+        description: "fast, or careful (second pass for rows that failed)"
+        required: true
+        default: fast
       site_ref:
         description: "innerverse-site branch to take the builder from"
         required: true
@@ -48,7 +57,8 @@ env:
   SHARDS: ${{ inputs.shards || '20' }}
   SLUGS: ${{ inputs.slugs }}
   MODE: ${{ inputs.mode || 'test' }}
-  WHISPER_MODEL: ${{ inputs.model || 'small.en' }}
+  WHISPER_MODEL: ${{ inputs.model || 'medium.en' }}
+  WHISPER_PROFILE: ${{ inputs.profile || 'careful' }}
   SITE_REF: ${{ inputs.site_ref || 'main' }}
 
 jobs:
@@ -76,6 +86,7 @@ jobs:
           if [ "$MODE" = apply ] && [ "$GITHUB_REF" != "refs/heads/main" ]; then echo "apply runs only from main"; exit 1; fi
           case "$COUNT$SHARDS" in *[!0-9]*) echo "count and shards must be numbers"; exit 1;; esac
           [ "$SHARDS" -le 20 ] || SHARDS=20
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ -z "$SLUGS" ]; then SLUGS=$(tr -s ' \n' ',' < _whisper_test/request.txt); fi
           python scripts/transcripts_whisper.py plan --count "$COUNT" --shards "$SHARDS" --slugs "$SLUGS" --site site
       - uses: actions/upload-artifact@v4
         with:
