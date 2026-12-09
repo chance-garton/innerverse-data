@@ -2,8 +2,8 @@
  "generated": "2026-12-08T04:35:19Z",
  "mode": "apply",
  "model": "small.en",
- "passed": 286,
- "failed": 61,
+ "passed": 345,
+ "failed": 2,
  "results": [
   {
    "slug": "abraham-and-sarah-decoded",
@@ -123,19 +123,18 @@
    "guests": [
     "Alex Michael"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5487,
-   "maxStampGap": 441,
-   "paragraphs": 133,
-   "words": 14164,
-   "firstSeek": 96,
-   "lastSeek": 5019,
-   "lastSpeech": 5025,
-   "status": "fail",
-   "reasons": [
-    "a 441s stretch with no speech heard"
-   ],
-   "seconds": 361
+   "maxStampGap": 189,
+   "paragraphs": 138,
+   "words": 14416,
+   "firstSeek": 95,
+   "lastSeek": 5018,
+   "lastSpeech": 5024,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2091
   },
   {
    "slug": "allen-marcus-neverending-story",
@@ -207,19 +206,18 @@
     "Mario Garza",
     "Michelle Lundquist"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5903,
-   "maxStampGap": 67,
-   "paragraphs": 157,
-   "words": 15717,
+   "maxStampGap": 128,
+   "paragraphs": 151,
+   "words": 15440,
    "firstSeek": 0,
-   "lastSeek": 5863,
+   "lastSeek": 5876,
    "lastSpeech": 5888,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Yeah.)"
-   ],
-   "seconds": 442
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1764
   },
   {
    "slug": "athen-chimenti-sidereal-astrology",
@@ -288,19 +286,18 @@
    "guests": [
     "Barre Lando"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5657,
-   "maxStampGap": 311,
-   "paragraphs": 135,
-   "words": 14007,
+   "maxStampGap": 109,
+   "paragraphs": 155,
+   "words": 14011,
    "firstSeek": 0,
-   "lastSeek": 5328,
-   "lastSpeech": 5367,
-   "status": "fail",
-   "reasons": [
-    "a 311s stretch with no speech heard"
-   ],
-   "seconds": 522
+   "lastSeek": 5351,
+   "lastSpeech": 5366,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2018
   },
   {
    "slug": "benjamin-balderson-esoteric-alchemy",
@@ -316,19 +313,18 @@
    "guests": [
     "Benjamin Balderson"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4756,
-   "maxStampGap": 387,
-   "paragraphs": 121,
-   "words": 11239,
+   "maxStampGap": 127,
+   "paragraphs": 111,
+   "words": 11253,
    "firstSeek": 29,
-   "lastSeek": 4352,
-   "lastSpeech": 4375,
-   "status": "fail",
-   "reasons": [
-    "a 387s stretch with no speech heard"
-   ],
-   "seconds": 427
+   "lastSeek": 4287,
+   "lastSpeech": 4374,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1037
   },
   {
    "slug": "benjamin-balderson-laboratory-alchemy",
@@ -731,19 +727,18 @@
    "guests": [
     "Clint Richardson"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 6442,
-   "maxStampGap": 313,
-   "paragraphs": 154,
-   "words": 14459,
+   "maxStampGap": 157,
+   "paragraphs": 152,
+   "words": 14118,
    "firstSeek": 97,
    "lastSeek": 6106,
-   "lastSpeech": 6119,
-   "status": "fail",
-   "reasons": [
-    "a 313s stretch with no speech heard"
-   ],
-   "seconds": 485
+   "lastSpeech": 6118,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2295
   },
   {
    "slug": "clint-richardson-private-bloodlines",
@@ -785,19 +780,18 @@
    "guests": [
     "Clint Richardson"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5468,
-   "maxStampGap": 361,
-   "paragraphs": 131,
-   "words": 12621,
+   "maxStampGap": 121,
+   "paragraphs": 135,
+   "words": 12469,
    "firstSeek": 0,
-   "lastSeek": 5039,
+   "lastSeek": 5082,
    "lastSpeech": 5103,
-   "status": "fail",
-   "reasons": [
-    "a 361s stretch with no speech heard"
-   ],
-   "seconds": 665
+   "status": "pass",
+   "reasons": [],
+   "seconds": 970
   },
   {
    "slug": "clive-de-carle-nutritional-gnosis",
@@ -1153,19 +1147,18 @@
    "guests": [
     "David Weiss"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5444,
-   "maxStampGap": 337,
-   "paragraphs": 155,
-   "words": 15013,
+   "maxStampGap": 100,
+   "paragraphs": 145,
+   "words": 15367,
    "firstSeek": 0,
-   "lastSeek": 5063,
-   "lastSpeech": 5092,
-   "status": "fail",
-   "reasons": [
-    "a 337s stretch with no speech heard"
-   ],
-   "seconds": 699
+   "lastSeek": 5070,
+   "lastSpeech": 5090,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2110
   },
   {
    "slug": "david-whitehead-cult-medics-venom-tech",
@@ -1257,19 +1250,18 @@
     "InnerVerse"
    ],
    "guests": [],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4397,
-   "maxStampGap": 372,
-   "paragraphs": 129,
-   "words": 11055,
+   "maxStampGap": 152,
+   "paragraphs": 120,
+   "words": 11031,
    "firstSeek": 0,
-   "lastSeek": 4008,
-   "lastSpeech": 4059,
-   "status": "fail",
-   "reasons": [
-    "a 372s stretch with no speech heard"
-   ],
-   "seconds": 401
+   "lastSeek": 4070,
+   "lastSpeech": 4079,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1256
   },
   {
    "slug": "deepak-chari",
@@ -1441,19 +1433,18 @@
    "guests": [
     "Gabe (Slick Dissident)"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 13929,
-   "maxStampGap": 191,
-   "paragraphs": 382,
-   "words": 33195,
+   "maxStampGap": 109,
+   "paragraphs": 372,
+   "words": 32862,
    "firstSeek": 241,
-   "lastSeek": 13729,
-   "lastSpeech": 13756,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Get you back to work.)"
-   ],
-   "seconds": 1863
+   "lastSeek": 13752,
+   "lastSpeech": 13754,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 5360
   },
   {
    "slug": "dylan-saccoccio-black-swan",
@@ -1496,19 +1487,18 @@
    "guests": [
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5846,
-   "maxStampGap": 356,
-   "paragraphs": 144,
-   "words": 14164,
+   "maxStampGap": 147,
+   "paragraphs": 153,
+   "words": 14270,
    "firstSeek": 3,
-   "lastSeek": 5463,
-   "lastSpeech": 5474,
-   "status": "fail",
-   "reasons": [
-    "a 356s stretch with no speech heard"
-   ],
-   "seconds": 722
+   "lastSeek": 5471,
+   "lastSpeech": 5473,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2158
   },
   {
    "slug": "dylan-saccoccio-holy-sailors",
@@ -1525,20 +1515,18 @@
    "guests": [
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4537,
-   "maxStampGap": 396,
-   "paragraphs": 123,
-   "words": 11223,
+   "maxStampGap": 111,
+   "paragraphs": 121,
+   "words": 11131,
    "firstSeek": 0,
-   "lastSeek": 4104,
+   "lastSeek": 4105,
    "lastSpeech": 4116,
-   "status": "fail",
-   "reasons": [
-    "speech ends at 4116s, 384s before the 4500s runtime",
-    "a 396s stretch with no speech heard"
-   ],
-   "seconds": 314
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1747
   },
   {
    "slug": "dylan-saccoccio-mario-garza-godsacre-ark",
@@ -1664,19 +1652,18 @@
    "guests": [
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5407,
-   "maxStampGap": 356,
-   "paragraphs": 135,
-   "words": 14247,
+   "maxStampGap": 106,
+   "paragraphs": 128,
+   "words": 14055,
    "firstSeek": 0,
-   "lastSeek": 4984,
-   "lastSpeech": 5007,
-   "status": "fail",
-   "reasons": [
-    "a 356s stretch with no speech heard"
-   ],
-   "seconds": 516
+   "lastSeek": 4991,
+   "lastSpeech": 5137,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1532
   },
   {
    "slug": "eileen-mckusick-biomagnetism",
@@ -1693,19 +1680,18 @@
     "Eileen McKusick",
     "Austin Walters"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 12121,
-   "maxStampGap": 186,
-   "paragraphs": 350,
-   "words": 32895,
-   "firstSeek": 0,
-   "lastSeek": 11933,
+   "maxStampGap": 107,
+   "paragraphs": 336,
+   "words": 32484,
+   "firstSeek": 30,
+   "lastSeek": 11916,
    "lastSpeech": 11934,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Wow.)"
-   ],
-   "seconds": 1631
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3162
   },
   {
    "slug": "eileen-mckusick-self-talk-electric-health",
@@ -1799,19 +1785,18 @@
    "guests": [
     "Emily Ridout"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5214,
-   "maxStampGap": 308,
-   "paragraphs": 138,
-   "words": 12639,
-   "firstSeek": 6,
-   "lastSeek": 4851,
-   "lastSpeech": 4861,
-   "status": "fail",
-   "reasons": [
-    "a 308s stretch with no speech heard"
-   ],
-   "seconds": 625
+   "maxStampGap": 157,
+   "paragraphs": 118,
+   "words": 12647,
+   "firstSeek": 5,
+   "lastSeek": 4832,
+   "lastSpeech": 4860,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1933
   },
   {
    "slug": "emily-ridout-astroyoga-2021-2022",
@@ -1931,20 +1916,18 @@
    "guests": [
     "Derek Tikkuri"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5712,
-   "maxStampGap": 484,
-   "paragraphs": 146,
-   "words": 15271,
+   "maxStampGap": 105,
+   "paragraphs": 137,
+   "words": 15373,
    "firstSeek": 0,
-   "lastSeek": 5216,
+   "lastSeek": 5201,
    "lastSpeech": 5227,
-   "status": "fail",
-   "reasons": [
-    "speech ends at 5227s, 473s before the 5700s runtime",
-    "a 484s stretch with no speech heard"
-   ],
-   "seconds": 402
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1636
   },
   {
    "slug": "george-wiseman-aquacure-ac50",
@@ -1960,19 +1943,18 @@
    "guests": [
     "George Wiseman"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4718,
-   "maxStampGap": 322,
-   "paragraphs": 131,
-   "words": 11631,
+   "maxStampGap": 112,
+   "paragraphs": 116,
+   "words": 11397,
    "firstSeek": 0,
-   "lastSeek": 4358,
+   "lastSeek": 4334,
    "lastSpeech": 4364,
-   "status": "fail",
-   "reasons": [
-    "a 322s stretch with no speech heard"
-   ],
-   "seconds": 447
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1786
   },
   {
    "slug": "ghost-doctor-chris",
@@ -2406,19 +2388,18 @@
    "guests": [
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 2936,
-   "maxStampGap": 297,
+   "maxStampGap": 118,
    "paragraphs": 67,
-   "words": 6310,
-   "firstSeek": 0,
-   "lastSeek": 2643,
-   "lastSpeech": 2644,
-   "status": "fail",
-   "reasons": [
-    "speech ends at 2644s, 296s before the 2940s runtime"
-   ],
-   "seconds": 263
+   "words": 6014,
+   "firstSeek": 102,
+   "lastSeek": 2632,
+   "lastSpeech": 2645,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 755
   },
   {
    "slug": "isabel-friend-water-is-life",
@@ -3403,19 +3384,18 @@
    "guests": [
     "Laurel Airica"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4514,
-   "maxStampGap": 304,
-   "paragraphs": 120,
-   "words": 9915,
+   "maxStampGap": 104,
+   "paragraphs": 111,
+   "words": 9832,
    "firstSeek": 0,
-   "lastSeek": 4195,
+   "lastSeek": 4227,
    "lastSpeech": 4244,
-   "status": "fail",
-   "reasons": [
-    "a 304s stretch with no speech heard"
-   ],
-   "seconds": 525
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1642
   },
   {
    "slug": "lcking-electric-flat-earth",
@@ -3615,19 +3595,18 @@
    "guests": [
     "Mark Gober"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4936,
-   "maxStampGap": 321,
-   "paragraphs": 139,
-   "words": 14291,
+   "maxStampGap": 113,
+   "paragraphs": 131,
+   "words": 14031,
    "firstSeek": 0,
    "lastSeek": 4599,
    "lastSpeech": 4622,
-   "status": "fail",
-   "reasons": [
-    "a 321s stretch with no speech heard"
-   ],
-   "seconds": 666
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1005
   },
   {
    "slug": "mark-gober-contact",
@@ -3695,19 +3674,18 @@
    "guests": [
     "Mark Steeves"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5399,
-   "maxStampGap": 67,
-   "paragraphs": 129,
-   "words": 14686,
+   "maxStampGap": 125,
+   "paragraphs": 147,
+   "words": 14754,
    "firstSeek": 99,
-   "lastSeek": 5359,
-   "lastSpeech": 5385,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (That's why I kinda feel like I am the sun at times)"
-   ],
-   "seconds": 750
+   "lastSeek": 5325,
+   "lastSpeech": 5384,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1429
   },
   {
    "slug": "marty-leeds-gnosticism-defined",
@@ -3801,19 +3779,18 @@
    "guests": [
     "Gabe (Slick Dissident)"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 13542,
-   "maxStampGap": 70,
-   "paragraphs": 386,
-   "words": 31430,
+   "maxStampGap": 121,
+   "paragraphs": 356,
+   "words": 31376,
    "firstSeek": 33,
-   "lastSeek": 13515,
-   "lastSpeech": 13574,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Yeah.)"
-   ],
-   "seconds": 1343
+   "lastSeek": 13524,
+   "lastSpeech": 13573,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 5250
   },
   {
    "slug": "marvelous-demystifiers-10",
@@ -3830,19 +3807,18 @@
     "Gabe (Slick Dissident)",
     "Gordan Hamil"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 13567,
-   "maxStampGap": 110,
-   "paragraphs": 375,
-   "words": 30210,
-   "firstSeek": 249,
+   "maxStampGap": 260,
+   "paragraphs": 347,
+   "words": 29939,
+   "firstSeek": 43,
    "lastSeek": 13389,
    "lastSpeech": 13400,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Oh.)"
-   ],
-   "seconds": 1514
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3782
   },
   {
    "slug": "marvelous-demystifiers-11",
@@ -3913,19 +3889,18 @@
     "Gabe (Slick Dissident)",
     "Gordan Hamil"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7641,
-   "maxStampGap": 66,
-   "paragraphs": 196,
-   "words": 19470,
-   "firstSeek": 216,
-   "lastSeek": 7598,
+   "maxStampGap": 110,
+   "paragraphs": 203,
+   "words": 19198,
+   "firstSeek": 224,
+   "lastSeek": 7605,
    "lastSpeech": 7625,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (McCoffee.)"
-   ],
-   "seconds": 970
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1892
   },
   {
    "slug": "marvelous-demystifiers-14",
@@ -4308,20 +4283,19 @@
     "Gabe (Slick Dissident)",
     "Gordan Hamil"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 12785,
-   "maxStampGap": 248,
-   "paragraphs": 353,
-   "words": 27917,
+   "maxStampGap": 276,
+   "paragraphs": 324,
+   "words": 27666,
    "firstSeek": 237,
-   "lastSeek": 12588,
-   "lastSpeech": 12592,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Gabe (Slick Dissident), Gordan Hamil): misspelled?",
-    "Whisper repeated a line 4 times (Patha.)"
-   ],
-   "seconds": 1552
+   "lastSeek": 12628,
+   "lastSpeech": 12628,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 4020,
+   "nameNote": "guests heard as Gabriel and Gordy (checked by hand)"
   },
   {
    "slug": "marvelous-demystifiers-9",
@@ -4364,19 +4338,18 @@
    "guests": [
     "Gabe (Slick Dissident)"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 13114,
-   "maxStampGap": 177,
-   "paragraphs": 366,
-   "words": 30314,
+   "maxStampGap": 130,
+   "paragraphs": 356,
+   "words": 30071,
    "firstSeek": 246,
-   "lastSeek": 12903,
+   "lastSeek": 12918,
    "lastSpeech": 12925,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Wow.)"
-   ],
-   "seconds": 1635
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3044
   },
   {
    "slug": "maryn-green-indie-birth",
@@ -4496,19 +4469,18 @@
    "guests": [
     "Matt Presti"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4291,
-   "maxStampGap": 354,
-   "paragraphs": 100,
-   "words": 10480,
+   "maxStampGap": 117,
+   "paragraphs": 84,
+   "words": 10461,
    "firstSeek": 31,
-   "lastSeek": 3843,
-   "lastSpeech": 3924,
-   "status": "fail",
-   "reasons": [
-    "a 354s stretch with no speech heard"
-   ],
-   "seconds": 332
+   "lastSeek": 3910,
+   "lastSpeech": 3923,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1592
   },
   {
    "slug": "matthew-wood-shamanic-herbal",
@@ -4707,19 +4679,18 @@
    "guests": [
     "Michelle Gibson"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4210,
-   "maxStampGap": 330,
-   "paragraphs": 106,
-   "words": 9554,
+   "maxStampGap": 124,
+   "paragraphs": 89,
+   "words": 9546,
    "firstSeek": 0,
-   "lastSeek": 3869,
-   "lastSpeech": 3903,
-   "status": "fail",
-   "reasons": [
-    "a 330s stretch with no speech heard"
-   ],
-   "seconds": 270
+   "lastSeek": 3899,
+   "lastSpeech": 3902,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1080
   },
   {
    "slug": "michelle-gibson-piercing-the-veil",
@@ -4891,19 +4862,18 @@
    "guests": [
     "Mike Winner"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 5100,
-   "maxStampGap": 169,
-   "paragraphs": 133,
-   "words": 13786,
+   "maxStampGap": 99,
+   "paragraphs": 136,
+   "words": 13827,
    "firstSeek": 97,
-   "lastSeek": 4825,
+   "lastSeek": 4882,
    "lastSpeech": 4900,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Here we go.)"
-   ],
-   "seconds": 653
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1764
   },
   {
    "slug": "mitch-orgone-donor-monsoons",
@@ -4971,19 +4941,18 @@
    "guests": [
     "Gabe (Slick Dissident)"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 11907,
-   "maxStampGap": 181,
-   "paragraphs": 315,
-   "words": 28385,
+   "maxStampGap": 124,
+   "paragraphs": 312,
+   "words": 28355,
    "firstSeek": 241,
-   "lastSeek": 11699,
+   "lastSeek": 11683,
    "lastSpeech": 11718,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Law.)"
-   ],
-   "seconds": 1133
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2304
   },
   {
    "slug": "moshe-daniel-block-jewish-identity",
@@ -5053,19 +5022,18 @@
    "guests": [
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4135,
-   "maxStampGap": 353,
-   "paragraphs": 97,
-   "words": 10042,
+   "maxStampGap": 85,
+   "paragraphs": 116,
+   "words": 10095,
    "firstSeek": 0,
-   "lastSeek": 3787,
+   "lastSeek": 3786,
    "lastSpeech": 3824,
-   "status": "fail",
-   "reasons": [
-    "a 353s stretch with no speech heard"
-   ],
-   "seconds": 586
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1565
   },
   {
    "slug": "oera-linda-book",
@@ -5554,19 +5522,18 @@
    "guests": [
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 11319,
-   "maxStampGap": 354,
-   "paragraphs": 316,
-   "words": 29577,
+   "maxStampGap": 122,
+   "paragraphs": 303,
+   "words": 29524,
    "firstSeek": 0,
-   "lastSeek": 10925,
+   "lastSeek": 10866,
    "lastSpeech": 10946,
-   "status": "fail",
-   "reasons": [
-    "a 354s stretch with no speech heard"
-   ],
-   "seconds": 1226
+   "status": "pass",
+   "reasons": [],
+   "seconds": 4668
   },
   {
    "slug": "ryan-kemp-age-of-separation",
@@ -5844,20 +5811,18 @@
    "guests": [
     "Steven Young"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4795,
-   "maxStampGap": 528,
-   "paragraphs": 117,
-   "words": 11538,
+   "maxStampGap": 126,
+   "paragraphs": 103,
+   "words": 11351,
    "firstSeek": 0,
    "lastSeek": 4271,
-   "lastSpeech": 4278,
-   "status": "fail",
-   "reasons": [
-    "speech ends at 4278s, 522s before the 4800s runtime",
-    "a 528s stretch with no speech heard"
-   ],
-   "seconds": 597
+   "lastSpeech": 4277,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 880
   },
   {
    "slug": "steven-young-elements",
@@ -5975,19 +5940,18 @@
     "InnerVerse"
    ],
    "guests": [],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7458,
-   "maxStampGap": 78,
-   "paragraphs": 177,
-   "words": 16394,
-   "firstSeek": 308,
-   "lastSeek": 7451,
+   "maxStampGap": 195,
+   "paragraphs": 166,
+   "words": 15975,
+   "firstSeek": 307,
+   "lastSeek": 7447,
    "lastSpeech": 7455,
-   "status": "fail",
-   "reasons": [
-    "first speech at 308s"
-   ],
-   "seconds": 924
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2773
   },
   {
    "slug": "thomas-zinser",
@@ -6029,19 +5993,18 @@
    "guests": [
     "Tim James"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 4933,
-   "maxStampGap": 308,
-   "paragraphs": 138,
-   "words": 14598,
+   "maxStampGap": 91,
+   "paragraphs": 143,
+   "words": 14512,
    "firstSeek": 97,
-   "lastSeek": 4611,
+   "lastSeek": 4607,
    "lastSpeech": 4627,
-   "status": "fail",
-   "reasons": [
-    "a 308s stretch with no speech heard"
-   ],
-   "seconds": 607
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1310
   },
   {
    "slug": "topher-gardner-biocharisma",
@@ -6630,19 +6593,18 @@
    "guests": [
     "Oliver Brusca (VOLO)"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 6678,
-   "maxStampGap": 345,
-   "paragraphs": 168,
-   "words": 15868,
+   "maxStampGap": 294,
+   "paragraphs": 157,
+   "words": 15956,
    "firstSeek": 187,
-   "lastSeek": 6315,
+   "lastSeek": 6308,
    "lastSpeech": 6317,
-   "status": "fail",
-   "reasons": [
-    "a 345s stretch with no speech heard"
-   ],
-   "seconds": 617
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2439
   },
   {
    "slug": "vibe-rant-137",
@@ -6849,19 +6811,18 @@
     "Brandon Arnold",
     "Dean McDonnell"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7945,
-   "maxStampGap": 78,
-   "paragraphs": 208,
-   "words": 19206,
-   "firstSeek": 141,
-   "lastSeek": 7934,
-   "lastSpeech": 7942,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Yeah.)"
-   ],
-   "seconds": 868
+   "maxStampGap": 138,
+   "paragraphs": 209,
+   "words": 18570,
+   "firstSeek": 138,
+   "lastSeek": 7935,
+   "lastSpeech": 7940,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3502
   },
   {
    "slug": "vibe-rant-17",
@@ -6960,19 +6921,18 @@
     "Gordan Hamil",
     "Kayleigh Berkana"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 9351,
-   "maxStampGap": 100,
-   "paragraphs": 228,
-   "words": 22714,
+   "maxStampGap": 179,
+   "paragraphs": 209,
+   "words": 21959,
    "firstSeek": 161,
-   "lastSeek": 9200,
-   "lastSpeech": 9232,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (I'm sorry.)"
-   ],
-   "seconds": 725
+   "lastSeek": 9222,
+   "lastSpeech": 9231,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3595
   },
   {
    "slug": "vibe-rant-20",
@@ -7123,19 +7083,18 @@
     "Rachel Munoz",
     "Kayleigh Berkana"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7759,
-   "maxStampGap": 70,
-   "paragraphs": 235,
-   "words": 19974,
+   "maxStampGap": 99,
+   "paragraphs": 209,
+   "words": 19890,
    "firstSeek": 144,
    "lastSeek": 7763,
-   "lastSpeech": 7779,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Which one?)"
-   ],
-   "seconds": 914
+   "lastSpeech": 7780,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1930
   },
   {
    "slug": "vibe-rant-26",
@@ -7402,20 +7361,18 @@
    "guests": [
     "Michael Nnebe Jr."
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7247,
-   "maxStampGap": 67,
-   "paragraphs": 208,
-   "words": 19122,
-   "firstSeek": 352,
-   "lastSeek": 7259,
-   "lastSpeech": 7267,
-   "status": "fail",
-   "reasons": [
-    "first speech at 352s",
-    "Whisper repeated a line 4 times (Spicy.)"
-   ],
-   "seconds": 719
+   "maxStampGap": 104,
+   "paragraphs": 206,
+   "words": 18963,
+   "firstSeek": 351,
+   "lastSeek": 7261,
+   "lastSpeech": 7266,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2913
   },
   {
    "slug": "vibe-rant-35",
@@ -7433,19 +7390,18 @@
     "Gordan Hamil",
     "Joshua Donohew"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 8701,
-   "maxStampGap": 67,
-   "paragraphs": 255,
-   "words": 20814,
+   "maxStampGap": 124,
+   "paragraphs": 241,
+   "words": 20692,
    "firstSeek": 150,
-   "lastSeek": 8730,
-   "lastSpeech": 8732,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (I can.)"
-   ],
-   "seconds": 891
+   "lastSeek": 8713,
+   "lastSpeech": 8733,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1714
   },
   {
    "slug": "vibe-rant-36",
@@ -7549,19 +7505,18 @@
     "Michelle Lundquist",
     "Rachel Munoz"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 9101,
-   "maxStampGap": 65,
-   "paragraphs": 266,
-   "words": 24628,
-   "firstSeek": 146,
-   "lastSeek": 9076,
-   "lastSpeech": 9098,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (I have not tracked that.)"
-   ],
-   "seconds": 1239
+   "maxStampGap": 127,
+   "paragraphs": 211,
+   "words": 24364,
+   "firstSeek": 145,
+   "lastSeek": 9080,
+   "lastSpeech": 9099,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3466
   },
   {
    "slug": "vibe-rant-4",
@@ -7663,19 +7618,18 @@
     "S.B. Alger",
     "Gabe (Slick Dissident)"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 11213,
-   "maxStampGap": 69,
-   "paragraphs": 323,
-   "words": 30958,
-   "firstSeek": 154,
-   "lastSeek": 11203,
-   "lastSpeech": 11224,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (I don't like the Igor.)"
-   ],
-   "seconds": 1552
+   "maxStampGap": 128,
+   "paragraphs": 318,
+   "words": 30657,
+   "firstSeek": 39,
+   "lastSeek": 11220,
+   "lastSpeech": 11223,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 4690
   },
   {
    "slug": "vibe-rant-43",
@@ -7722,19 +7676,18 @@
     "Rachel Munoz",
     "Gabe (Slick Dissident)"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 8796,
-   "maxStampGap": 67,
-   "paragraphs": 247,
-   "words": 24357,
+   "maxStampGap": 120,
+   "paragraphs": 230,
+   "words": 24371,
    "firstSeek": 148,
-   "lastSeek": 8797,
+   "lastSeek": 8785,
    "lastSpeech": 8808,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Yeah.)"
-   ],
-   "seconds": 1041
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3632
   },
   {
    "slug": "vibe-rant-45",
@@ -7809,19 +7762,18 @@
     "Juan Ayala",
     "Thomas Gorence"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 11633,
-   "maxStampGap": 71,
-   "paragraphs": 350,
-   "words": 31040,
+   "maxStampGap": 120,
+   "paragraphs": 304,
+   "words": 30803,
    "firstSeek": 137,
-   "lastSeek": 11601,
+   "lastSeek": 11611,
    "lastSpeech": 11619,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Where?)"
-   ],
-   "seconds": 1438
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2997
   },
   {
    "slug": "vibe-rant-48",
@@ -7896,19 +7848,18 @@
     "Mitch The Orgone Donor",
     "Lindsey Scharmyn"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 8167,
-   "maxStampGap": 372,
-   "paragraphs": 231,
-   "words": 23993,
+   "maxStampGap": 159,
+   "paragraphs": 187,
+   "words": 22555,
    "firstSeek": 46,
-   "lastSeek": 7788,
+   "lastSeek": 7790,
    "lastSpeech": 7808,
-   "status": "fail",
-   "reasons": [
-    "a 372s stretch with no speech heard"
-   ],
-   "seconds": 921
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2579
   },
   {
    "slug": "vibe-rant-50",
@@ -8038,19 +7989,18 @@
     "Gabe (Slick Dissident)",
     "Joshua Donohew"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 12852,
-   "maxStampGap": 71,
-   "paragraphs": 357,
-   "words": 29281,
+   "maxStampGap": 128,
+   "paragraphs": 348,
+   "words": 28997,
    "firstSeek": 143,
-   "lastSeek": 12844,
-   "lastSpeech": 12855,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Rama.)"
-   ],
-   "seconds": 1011
+   "lastSeek": 12843,
+   "lastSpeech": 12854,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 4884
   },
   {
    "slug": "vibe-rant-55",
@@ -8069,19 +8019,18 @@
     "James Frosch",
     "Matt Powers"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 8080,
-   "maxStampGap": 66,
-   "paragraphs": 227,
-   "words": 19298,
-   "firstSeek": 146,
-   "lastSeek": 8040,
-   "lastSpeech": 8058,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Yeah.)"
-   ],
-   "seconds": 645
+   "maxStampGap": 117,
+   "paragraphs": 216,
+   "words": 19293,
+   "firstSeek": 145,
+   "lastSeek": 8021,
+   "lastSpeech": 8057,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1808
   },
   {
    "slug": "vibe-rant-56",
@@ -8131,19 +8080,18 @@
     "James Frosch",
     "Elise Frosch"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7848,
-   "maxStampGap": 68,
-   "paragraphs": 218,
-   "words": 21572,
+   "maxStampGap": 116,
+   "paragraphs": 225,
+   "words": 21674,
    "firstSeek": 137,
-   "lastSeek": 7866,
-   "lastSpeech": 7870,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (I do.)"
-   ],
-   "seconds": 1075
+   "lastSeek": 7856,
+   "lastSpeech": 7869,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1679
   },
   {
    "slug": "vibe-rant-58",
@@ -8161,19 +8109,18 @@
     "LC King",
     "Mario Garza"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 13876,
-   "maxStampGap": 69,
-   "paragraphs": 373,
-   "words": 35017,
-   "firstSeek": 140,
-   "lastSeek": 13883,
+   "maxStampGap": 109,
+   "paragraphs": 381,
+   "words": 34656,
+   "firstSeek": 139,
+   "lastSeek": 13886,
    "lastSpeech": 13895,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Yeah.)"
-   ],
-   "seconds": 1873
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2796
   },
   {
    "slug": "vibe-rant-59",
@@ -8358,19 +8305,18 @@
     "Joel Rafidi",
     "Yerasimos Stilianessis"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7754,
-   "maxStampGap": 66,
-   "paragraphs": 221,
-   "words": 22116,
+   "maxStampGap": 127,
+   "paragraphs": 214,
+   "words": 21857,
    "firstSeek": 148,
    "lastSeek": 7704,
    "lastSpeech": 7774,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (It doesn't hurt.)"
-   ],
-   "seconds": 1210
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1678
   },
   {
    "slug": "vibe-rant-66",
@@ -8589,19 +8535,18 @@
     "Michelle Lundquist",
     "Gordan Hamil"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 11401,
-   "maxStampGap": 67,
-   "paragraphs": 321,
-   "words": 29814,
-   "firstSeek": 195,
-   "lastSeek": 11401,
+   "maxStampGap": 127,
+   "paragraphs": 265,
+   "words": 29510,
+   "firstSeek": 237,
+   "lastSeek": 11398,
    "lastSpeech": 11409,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Bon asset.)"
-   ],
-   "seconds": 1508
+   "status": "pass",
+   "reasons": [],
+   "seconds": 4717
   },
   {
    "slug": "vibe-rant-73",
@@ -8678,19 +8623,18 @@
     "Mario Garza",
     "Michelle Lundquist"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 10285,
-   "maxStampGap": 66,
-   "paragraphs": 294,
-   "words": 26015,
-   "firstSeek": 198,
-   "lastSeek": 10282,
+   "maxStampGap": 131,
+   "paragraphs": 230,
+   "words": 25942,
+   "firstSeek": 191,
+   "lastSeek": 10278,
    "lastSpeech": 10296,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (I love that.)"
-   ],
-   "seconds": 1336
+   "status": "pass",
+   "reasons": [],
+   "seconds": 4044
   },
   {
    "slug": "vibe-rant-76",
@@ -8821,20 +8765,18 @@
     "Jim Maiden",
     "Lindsey Scharmyn"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 7956,
-   "maxStampGap": 221,
-   "paragraphs": 195,
-   "words": 18162,
+   "maxStampGap": 123,
+   "paragraphs": 160,
+   "words": 18148,
    "firstSeek": 155,
-   "lastSeek": 7634,
-   "lastSpeech": 7721,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Jim Maiden, Lindsey Scharmyn): misspelled?",
-    "Whisper repeated a line 4 times (I'm a.)"
-   ],
-   "seconds": 514
+   "lastSeek": 7713,
+   "lastSpeech": 7836,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2439
   },
   {
    "slug": "vibe-rant-80",
@@ -8854,19 +8796,18 @@
     "Jorge Mesa",
     "Jake"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 11168,
-   "maxStampGap": 184,
-   "paragraphs": 307,
-   "words": 31064,
-   "firstSeek": 0,
-   "lastSeek": 11155,
-   "lastSpeech": 11162,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Meth-)"
-   ],
-   "seconds": 1151
+   "maxStampGap": 116,
+   "paragraphs": 314,
+   "words": 31221,
+   "firstSeek": 181,
+   "lastSeek": 11156,
+   "lastSpeech": 11161,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3539
   },
   {
    "slug": "vibe-rant-81",
@@ -8970,19 +8911,18 @@
     "Kerri Hummingbird",
     "Gordan Hamil"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 9259,
    "maxStampGap": 184,
-   "paragraphs": 272,
-   "words": 24848,
+   "paragraphs": 282,
+   "words": 24790,
    "firstSeek": 29,
-   "lastSeek": 9261,
-   "lastSpeech": 9277,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Aho.)"
-   ],
-   "seconds": 1251
+   "lastSeek": 9259,
+   "lastSpeech": 9268,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2980
   },
   {
    "slug": "vibe-rant-86",
@@ -9029,19 +8969,18 @@
     "Gabe (Slick Dissident)",
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 9830,
-   "maxStampGap": 212,
+   "maxStampGap": 189,
    "paragraphs": 261,
-   "words": 23623,
+   "words": 23441,
    "firstSeek": 0,
-   "lastSeek": 9793,
-   "lastSpeech": 9802,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Yeah.)"
-   ],
-   "seconds": 954
+   "lastSeek": 9788,
+   "lastSpeech": 9801,
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2860
   },
   {
    "slug": "vibe-rant-88",
@@ -9088,20 +9027,18 @@
     "Yerasimos Stilianessis",
     "Gordan Hamil"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 6485,
-   "maxStampGap": 344,
-   "paragraphs": 167,
-   "words": 17896,
+   "maxStampGap": 112,
+   "paragraphs": 156,
+   "words": 17655,
    "firstSeek": 155,
-   "lastSeek": 6135,
+   "lastSeek": 6122,
    "lastSpeech": 6150,
-   "status": "fail",
-   "reasons": [
-    "no guest name found (Yerasimos Stilianessis, Gordan Hamil): misspelled?",
-    "a 344s stretch with no speech heard"
-   ],
-   "seconds": 819
+   "status": "pass",
+   "reasons": [],
+   "seconds": 1927
   },
   {
    "slug": "vibe-rant-90",
@@ -9147,19 +9084,18 @@
     "Gabe (Slick Dissident)",
     "Jorge Mesa"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 8299,
-   "maxStampGap": 191,
-   "paragraphs": 213,
-   "words": 18470,
+   "maxStampGap": 229,
+   "paragraphs": 202,
+   "words": 18339,
    "firstSeek": 0,
-   "lastSeek": 8252,
+   "lastSeek": 8270,
    "lastSpeech": 8272,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (That'd be great.)"
-   ],
-   "seconds": 924
+   "status": "pass",
+   "reasons": [],
+   "seconds": 3016
   },
   {
    "slug": "vibe-rant-92",
@@ -9178,19 +9114,18 @@
     "Chris Mathieu",
     "Dylan Saccoccio"
    ],
-   "model": "small.en",
+   "model": "medium.en",
+   "profile": "careful",
    "audioSeconds": 12247,
-   "maxStampGap": 187,
-   "paragraphs": 334,
-   "words": 32505,
-   "firstSeek": 0,
-   "lastSeek": 12214,
+   "maxStampGap": 121,
+   "paragraphs": 327,
+   "words": 32027,
+   "firstSeek": 184,
+   "lastSeek": 12200,
    "lastSpeech": 12222,
-   "status": "fail",
-   "reasons": [
-    "Whisper repeated a line 4 times (Right.)"
-   ],
-   "seconds": 905
+   "status": "pass",
+   "reasons": [],
+   "seconds": 2514
   },
   {
    "slug": "vibe-rant-94",

@@ -16,7 +16,7 @@ on:
         required: true
         default: "40"
       shards:
-        description: "parallel jobs (at most 20)"
+        description: "jobs (at most 20; 15 run at once so site builds still get a runner)"
         required: true
         default: "20"
       slugs:
@@ -31,6 +31,10 @@ on:
         description: "faster-whisper model"
         required: true
         default: small.en
+      profile:
+        description: "fast, or careful (second pass for rows that failed)"
+        required: true
+        default: fast
       site_ref:
         description: "innerverse-site branch to take the builder from"
         required: true
@@ -49,6 +53,7 @@ env:
   SLUGS: ${{ inputs.slugs }}
   MODE: ${{ inputs.mode || 'test' }}
   WHISPER_MODEL: ${{ inputs.model || 'small.en' }}
+  WHISPER_PROFILE: ${{ inputs.profile || 'fast' }}
   SITE_REF: ${{ inputs.site_ref || 'main' }}
 
 jobs:
@@ -90,7 +95,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 20
+      max-parallel: 15
       matrix:
         shard: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:
