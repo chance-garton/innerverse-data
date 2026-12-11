@@ -1,7 +1,7 @@
 {
-"generated":"2026-12-10T18:52:25Z",
-"count":182,
-"matched":177,
+"generated":"2026-12-11T11:07:23Z",
+"count":183,
+"matched":178,
 "shorts":[
 {
 "id":"hxr1h31-f6M",
@@ -10,6 +10,16 @@
 "seconds":36,
 "episode":"inner-whirled-25",
 "episodeTitle":"Tartaria and the 1893 World's Fair: Debunking the Conspiracy Claims with Historical Records",
+"match":"link",
+"sessions":false
+},
+{
+"id":"9r9JqUgTrQM",
+"title":"Chronic Pain With No Clear Cause? Look at Guilt",
+"date":"2026-12-10",
+"seconds":33,
+"episode":"brandy-gillmore",
+"episodeTitle":"Doctors Said She'd Never Heal. Her Mind Proved Them Wrong. | Brandy Gillmore",
 "match":"link",
 "sessions":false
 },
