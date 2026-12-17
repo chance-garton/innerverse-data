@@ -1,8 +1,18 @@
 {
-"generated":"2026-12-17T18:01:56Z",
-"count":190,
+"generated":"2026-12-17T22:26:36Z",
+"count":191,
 "matched":185,
 "shorts":[
+{
+"id":"ztSBVfjcr40",
+"title":"If Chicago Was Firebombed, Why Did This Tower Survive?",
+"date":"2026-12-17",
+"seconds":61,
+"episode":"",
+"episodeTitle":"",
+"match":"",
+"sessions":false
+},
 {
 "id":"hihfRcf1dwo",
 "title":"Goosey Goosey Gander Is a Map of the Night Sky",
@@ -80,7 +90,7 @@
 "seconds":36,
 "episode":"inner-whirled-25",
 "episodeTitle":"Tartaria and the 1893 World's Fair: Debunking the Conspiracy Claims with Historical Records",
-"match":"link",
+"match":"related",
 "sessions":false
 },
 {
