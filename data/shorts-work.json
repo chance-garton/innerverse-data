@@ -1,6 +1,15 @@
 {
 "shorts":[
 {
+"id":"xPJ1Ud4nZpE",
+"title":"Your Computer Has a Daemon. Look It Up.",
+"date":"2026-12-20T16:01:32-08:00",
+"seconds":50,
+"desc":"Type \"computer daemon\" into Wikipedia. A daemon is a program that runs in the background, out of the user's direct control. The parent process forks, and the child dissociates from the terminal. Fork means split. Chris Crutchfield and I on why computer language lines up so closely with the human psyche, and why that doesn't make you a computer.\n\nFull episode: https://youtu.be/zuoTuG9iMEg\n\n#etymology #daemon #computerscience #psychology #shorts",
+"related":"zuoTuG9iMEg",
+"checked":"2026-12-21T00:41:43Z"
+},
+{
 "id":"hRyy7tUuE4M",
 "title":"Quark Means Nonsense. Look It Up.",
 "date":"2026-12-19T15:30:50-08:00",

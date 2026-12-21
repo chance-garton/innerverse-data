@@ -1,8 +1,18 @@
 {
-"generated":"2026-12-20T19:33:37Z",
-"count":193,
-"matched":187,
+"generated":"2026-12-21T00:41:44Z",
+"count":194,
+"matched":188,
 "shorts":[
+{
+"id":"xPJ1Ud4nZpE",
+"title":"Your Computer Has a Daemon. Look It Up.",
+"date":"2026-12-20",
+"seconds":50,
+"episode":"chris-crutchfield",
+"episodeTitle":"The Internet of Bodies Wants To Hijack Your Biofield | Chris Crutchfield, Biopsy of a Psyop, 67",
+"match":"related",
+"sessions":false
+},
 {
 "id":"hRyy7tUuE4M",
 "title":"Quark Means Nonsense. Look It Up.",
