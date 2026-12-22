@@ -11,13 +11,15 @@ Sources, no key or token needed:
   2. Each new video's own page, which says whether it is still to come ("liveBroadcastDetails"
      with a start and no end), playing now ("isLiveNow"), or done (it has an end time).
 
-Writes {"premieres": [{id, title, url, at, live, thumb, minutes}], "updated"}, soonest first. "at" is
+Writes {"premieres": [{id, title, url, at, live, thumb, minutes, slug}], "updated"}, soonest first. "at" is
 the start time in UTC. "minutes" is the video's length when known (2026-12-22, Chance: each card comes
 down a little while after its premiere ends), from, in this order:
   1. data/premiere-lengths.json, a hand fix: {"<video id>": minutes}
   2. the episode whose Airtable "Video URL" is this video (episodes/<slug>.json "Duration", "1h 9m")
   3. the video's own page, which gives the length once the premiere has started
-YouTube does not give a premiere's length before it starts. The file is only rewritten when a premiere is added, moved, starts or ends,
+YouTube does not give a premiere's length before it starts. "slug" names the episode's page on the
+website (/episodes/<slug>) when the episode is in episodes-index.json with this video as its "Video URL";
+the home page's premiere cards link there (2026-12-22, Chance: both premieres on the home page too). The file is only rewritten when a premiere is added, moved, starts or ends,
 so the website (which rebuilds when this repo gets a new commit) rebuilds only then.
 
 Safe by design: if YouTube cannot be read, the file keeps what it had, minus anything whose
@@ -83,17 +85,21 @@ def minutes_of(text):
     return None
 
 
-def episode_lengths():
-    """{video id: minutes} from the episodes' Airtable rows (Video URL and Duration)."""
+def episode_rows():
+    """{video id: (minutes or None, slug or None)} from the episodes' Airtable rows (Video URL, Duration).
+    The slug is kept only for an episode with a page on the website (listed in episodes-index.json)."""
+    pages = {e.get("slug") for e in load(os.path.join(ROOT, "episodes-index.json"), {}).get("episodes", [])}
     out = {}
     for path in glob.glob(os.path.join(ROOT, "episodes", "*.json")):
         if path.endswith("_corpus.json"):
             continue
         f = load(path, {}).get("fields") or {}
         m = re.search(r"(?:youtu\.be/|[?&]v=|/live/|/embed/)([\w-]{11})", f.get("Video URL") or "")
-        mins = minutes_of(f.get("Duration"))
-        if m and mins:
-            out[m.group(1)] = mins
+        if not m:
+            continue
+        slug = os.path.basename(path)[:-5]
+        mins, had = minutes_of(f.get("Duration")), out.get(m.group(1), (None, None))
+        out[m.group(1)] = (mins or had[0], slug if slug in pages else had[1])
     return out
 
 
@@ -162,13 +168,19 @@ def main():
     # The length, for taking the card down after the premiere ends: a hand fix, then the episode's
     # Airtable row, then what the page said.
     hand = {k: minutes_of(v) for k, v in load(LENGTHS, {}).items() if not k.startswith("_")}
-    rows = episode_lengths()
+    rows = episode_rows()
     for p in found:
-        mins = hand.get(p["id"]) or rows.get(p["id"]) or p.get("minutes")
+        row_mins, slug = rows.get(p["id"], (None, None))
+        mins = hand.get(p["id"]) or row_mins or p.get("minutes")
         if mins:
             p["minutes"] = mins
         else:
             p.pop("minutes", None)
+        # The episode's page on the website, for the home page's premiere cards.
+        if slug:
+            p["slug"] = slug
+        else:
+            p.pop("slug", None)
     found.sort(key=lambda p: p["at"])
     for p in found:
         print(("LIVE NOW " if p["live"] else "upcoming ") + p["at"] + "  " + p["id"] + "  "
@@ -179,7 +191,7 @@ def main():
         print("No change.")
         return
     note = ("YouTube premieres still to come or playing now, soonest first (scripts/build_premieres.py). "
-            "The website's /links page shows each one at the top until it is over.")
+            "The website's /links page and home page show each one until it is over.")
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"_note": note, "premieres": found, "updated": iso(now)}, f, ensure_ascii=False, indent=1)
         f.write("\n")
