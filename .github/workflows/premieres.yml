@@ -1,0 +1,50 @@
+name: Find upcoming premieres
+
+# The premiere card on the website's /links page (2026-12-21, Chance: promo clips say "link in
+# bio", so the bio link has to show the next premiere). scripts/build_premieres.py reads the
+# channel's uploads feed and each new video's page, and writes youtube-premieres.json. Every
+# 15 minutes, so a premiere shows on /links soon after it is scheduled in YouTube Studio; the
+# site rebuilds within 10 minutes of a commit here. The file only changes when a premiere is
+# added, moved, starts or ends, so most runs commit nothing.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/build_premieres.py"
+      - ".github/workflows/premieres.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: premieres
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build youtube-premieres.json
+        run: python scripts/build_premieres.py
+
+      # A test branch gets its own result committed to it; it reaches the site only from main.
+      - name: Commit if changed
+        run: |
+          git config user.name  "innerverse-index-bot"
+          git config user.email "actions@github.com"
+          git add -A youtube-premieres.json
+          if git diff --cached --quiet; then
+            echo "No change to the premieres list."
+          else
+            git commit -m "Upcoming premieres ($(date -u +%Y-%m-%d))"
+            for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push origin HEAD:"$GITHUB_REF_NAME" && break; sleep 5; done
+          fi
