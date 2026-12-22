@@ -1,0 +1,4 @@
+{
+ "_note": "Hand fix for scripts/build_premieres.py: a premiere's length in minutes, by YouTube video id, when its Airtable row has no Duration yet. YouTube does not say how long a premiere is until it starts. The /links card comes down 20 minutes after the premiere ends.",
+ "fG-ifOz3a_Q": 40
+}
