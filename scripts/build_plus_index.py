@@ -316,6 +316,16 @@ REDIRECTS = {
         "themes": ["Myth-Symbolism-Language", "Consciousness And Reality"],
         "date": "2026-11-08",
     },
+    # 2026-12-23: solo documentary, free for everyone, no /plus version.
+    # Chance wants it on the member home and in the members' archive.
+    "santa-claus-origin": {
+        "title": "Santa Claus Was a God Long Before Christmas",
+        "url": SITE + "/episodes/santa-claus-origin",
+        "thumb": "https://images.innerversepodcast.com/sq/vi-fg-ifoz3a-q/maxresdefault/orig.jpg",
+        "shows": ["Innerverse"],
+        "themes": ["Myth-Symbolism-Language", "Alternative History"],
+        "date": "2026-12-23",
+    },
         # 2026-09-18: robert-comber-lost-octave is the reverse case again - a
     # free /episodes post with no /plus page. The guest objected to the
     # second half being paywalled, so the FULL 2h20m version was published
