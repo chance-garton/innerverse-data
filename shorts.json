@@ -1,7 +1,7 @@
 {
-"generated":"2026-12-23T01:42:13Z",
-"count":195,
-"matched":189,
+"generated":"2026-12-23T10:49:14Z",
+"count":196,
+"matched":190,
 "shorts":[
 {
 "id":"hwUYwpy2lDQ",
@@ -10,6 +10,16 @@
 "seconds":51,
 "episode":"charlie-robinson-octopus-population-control",
 "episodeTitle":"They Renamed Eugenics. It's Transhumanism | Charlie Robinson of Macroaggressions",
+"match":"link",
+"sessions":false
+},
+{
+"id":"Y-Ab1V098F0",
+"title":"Why Is Santa an Anagram of Satan?",
+"date":"2026-12-22",
+"seconds":61,
+"episode":"santa-claus-origin",
+"episodeTitle":"Santa Claus Was a God Long Before Christmas",
 "match":"link",
 "sessions":false
 },
