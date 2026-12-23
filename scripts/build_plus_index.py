@@ -33,6 +33,8 @@ import time
 import urllib.error
 import urllib.request
 
+from same_day import newest_first_key
+
 def clean_image_url(u):
     """An image address as stored, trimmed. Every image now lives on
     images.innerversepodcast.com, which the site sizes itself."""
@@ -575,7 +577,7 @@ def plus_posts():
     for e in out:
         e["thumb"] = clean_image_url(e.get("thumb"))
 
-    out.sort(key=lambda e: (e["date"] or ""), reverse=True)
+    out.sort(key=newest_first_key(), reverse=True)
     return out
 
 
@@ -700,7 +702,7 @@ def main():
     extra = free_show_entries(posts)
     if extra:
         posts.extend(extra)
-        posts.sort(key=lambda e: (e["date"] or ""), reverse=True)
+        posts.sort(key=newest_first_key(), reverse=True)
     print(f"  {len(extra)} free-show episodes added from {FREE_INDEX_PATH}")
 
     enriched = enrich(posts)

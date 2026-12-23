@@ -26,6 +26,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+from same_day import newest_first_key
+
 def clean_image_url(u):
     """An image address as stored, trimmed. Every image now lives on
     images.innerversepodcast.com, which the site sizes itself."""
@@ -229,7 +231,7 @@ def main():
             "extra": searchable_extra(f),
         })
 
-    out.sort(key=lambda e: (e["date"] or ""), reverse=True)
+    out.sort(key=newest_first_key(), reverse=True)
 
     if not out:
         sys.exit("ERROR: built an empty index; refusing to overwrite the live file.")
