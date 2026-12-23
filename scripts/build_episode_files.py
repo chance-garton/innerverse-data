@@ -152,6 +152,12 @@ GUEST_FIELDS = {
     "fldpUH5w9bNNl6G7d": "Substack URL",
     "fldQXgUtzTVomPu20": "Books URL",
     "fldoVYbHAkRvJgMJo": "Socials URL",
+    "fldsXcZNyj0FDyfyK": "Shop URL",
+    "fldfJ19WgqrEdEipp": "Shop Name",
+    "fld8OUIbx52FWP1zG": "Shop Note",
+    "fldQ7yC970hgaylhb": "Research URL",
+    "fldUuCZl9Nwh1JfPM": "Research Name",
+    "fldn2cQOriMfL3O44": "Research Note",
 }
 
 AFF_FIELDS = {
