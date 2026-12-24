@@ -1,16 +1,5 @@
 {
  "_note": "YouTube premieres still to come or playing now, soonest first (scripts/build_premieres.py). The website's /links page and home page show each one until it is over.",
- "premieres": [
-  {
-   "id": "UVsUrLtpjb8",
-   "title": "They Renamed Eugenics. It's Transhumanism | Charlie Robinson of Macroaggressions",
-   "url": "https://www.youtube.com/watch?v=UVsUrLtpjb8",
-   "at": "2026-12-24T01:00:00Z",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi_webp/UVsUrLtpjb8/maxresdefault.webp?v=6b29a322",
-   "minutes": 69,
-   "slug": "charlie-robinson-octopus-population-control"
-  }
- ],
- "updated": "2026-12-24T04:32:48Z"
+ "premieres": [],
+ "updated": "2026-12-24T14:28:05Z"
 }
