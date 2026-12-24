@@ -2,16 +2,6 @@
  "_note": "YouTube premieres still to come or playing now, soonest first (scripts/build_premieres.py). The website's /links page and home page show each one until it is over.",
  "premieres": [
   {
-   "id": "fG-ifOz3a_Q",
-   "title": "Santa Claus Was a God Long Before Christmas | Origin of Santa Claus",
-   "url": "https://www.youtube.com/watch?v=fG-ifOz3a_Q",
-   "at": "2026-12-23T20:00:00Z",
-   "live": false,
-   "thumb": "https://i.ytimg.com/vi/fG-ifOz3a_Q/maxresdefault.jpg?v=6b2aefbd",
-   "minutes": 40,
-   "slug": "santa-claus-origin"
-  },
-  {
    "id": "UVsUrLtpjb8",
    "title": "They Renamed Eugenics. It's Transhumanism | Charlie Robinson of Macroaggressions",
    "url": "https://www.youtube.com/watch?v=UVsUrLtpjb8",
@@ -22,5 +12,5 @@
    "slug": "charlie-robinson-octopus-population-control"
   }
  ],
- "updated": "2026-12-22T22:52:12Z"
+ "updated": "2026-12-24T04:32:48Z"
 }
