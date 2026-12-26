@@ -1,13 +1,23 @@
 {
-"generated":"2026-12-25T18:57:40Z",
-"count":200,
-"matched":195,
+"generated":"2026-12-26T01:41:21Z",
+"count":201,
+"matched":196,
 "shorts":[
 {
 "id":"x-o7iJwuLw4",
 "title":"Christmas Is Judgment Day",
 "date":"2026-12-25",
 "seconds":46,
+"episode":"santa-claus-origin",
+"episodeTitle":"Santa Claus Was a God Long Before Christmas",
+"match":"related",
+"sessions":false
+},
+{
+"id":"iB5F4sccD1A",
+"title":"December 25 Is Not in the Bible",
+"date":"2026-12-25",
+"seconds":50,
 "episode":"santa-claus-origin",
 "episodeTitle":"Santa Claus Was a God Long Before Christmas",
 "match":"related",
@@ -90,7 +100,7 @@
 "seconds":40,
 "episode":"nicholas-leach",
 "episodeTitle":"Germ Theory Is the Conspiracy: Nicholas Leach on Terrain Biology, the Biofield and Real Healing",
-"match":"link",
+"match":"related",
 "sessions":false
 },
 {
