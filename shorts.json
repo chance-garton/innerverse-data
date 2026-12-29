@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-28T22:56:04Z",
+"generated":"2026-12-29T07:37:59Z",
 "count":204,
 "matched":199,
 "shorts":[
@@ -170,7 +170,7 @@
 "seconds":40,
 "episode":"jason-quitt-shining-island",
 "episodeTitle":"The Real Atlantis: Fall of the Pole Star & World Cataclysms | Jason Quitt on The Shining Island",
-"match":"link",
+"match":"related",
 "sessions":false
 },
 {
@@ -190,7 +190,7 @@
 "seconds":39,
 "episode":"matt-landman-satan-sun-dimming",
 "episodeTitle":"They Named a Sun-Dimming Experiment SATAN | Matt Landman",
-"match":"link",
+"match":"related",
 "sessions":false
 },
 {
