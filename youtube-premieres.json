@@ -1,5 +1,14 @@
 {
  "_note": "YouTube premieres still to come or playing now, soonest first (scripts/build_premieres.py). The website's /links page and home page show each one until it is over.",
- "premieres": [],
- "updated": "2026-12-24T14:28:05Z"
+ "premieres": [
+  {
+   "id": "sOu1Rixr4nA",
+   "title": "Capricorn Herbs for Bones, Joints & the Underworld | Astro-Herbalism",
+   "url": "https://www.youtube.com/watch?v=sOu1Rixr4nA",
+   "at": "2026-12-31T01:00:00Z",
+   "live": false,
+   "thumb": "https://i.ytimg.com/vi/sOu1Rixr4nA/maxresdefault.jpg?v=6b330f95"
+  }
+ ],
+ "updated": "2026-12-29T12:20:06Z"
 }
