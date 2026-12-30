@@ -1,8 +1,28 @@
 {
-"generated":"2026-12-30T07:10:55Z",
-"count":205,
-"matched":200,
+"generated":"2026-12-30T17:15:43Z",
+"count":207,
+"matched":202,
 "shorts":[
+{
+"id":"jwCbYSelv8g",
+"title":"Why Does the Latin Bible Call Jesus Lucifer?",
+"date":"2026-12-29",
+"seconds":40,
+"episode":"does-christianity-need-the-devil",
+"episodeTitle":"Does Christianity NEED the Devil? Chance Garton & Dawn Lester",
+"match":"link",
+"sessions":false
+},
+{
+"id":"9u6eN9GMNPg",
+"title":"This Root Looks Like a Skeleton: The Herbs of Capricorn",
+"date":"2026-12-29",
+"seconds":56,
+"episode":"astroherbalism-capricorn",
+"episodeTitle":"Capricorn Herbs for Bones, Joints & the Underworld | Astro-Herbalism",
+"match":"guest",
+"sessions":false
+},
 {
 "id":"wHeawFVLvbk",
 "title":"Your Body Has a Wireless Standard",
@@ -110,7 +130,7 @@
 "seconds":61,
 "episode":"santa-claus-origin",
 "episodeTitle":"Santa Claus Was a God Long Before Christmas",
-"match":"link",
+"match":"related",
 "sessions":false
 },
 {
