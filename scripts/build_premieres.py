@@ -23,7 +23,12 @@ the home page's premiere cards link there (2026-12-22, Chance: both premieres on
 so the website (which rebuilds when this repo gets a new commit) rebuilds only then.
 
 Safe by design: if YouTube cannot be read, the file keeps what it had, minus anything whose
-start is more than STALE_HOURS ago.
+start is more than STALE_HOURS ago. A page is read from its player data (ytInitialPlayerResponse), else
+from its schema.org startDate/endDate tags; a page with neither (since 2026-12 YouTube shows visitors from
+data centres a sign-in check for videos that can already be played, though not for a premiere still to
+come) keeps what it said last time, and the log says why in plain words. A premiere is dropped once the
+website has taken its card down (20 minutes after its end, or 3 hours after its start with no length),
+also when its page could not be read.
 """
 import glob
 import json
@@ -42,6 +47,8 @@ OUT = os.path.join(ROOT, "youtube-premieres.json")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 LOOK = 5          # the newest entries of each feed whose pages are read (a premiere is scheduled days ahead, not months)
 STALE_HOURS = 6   # an entry this long past its start is dropped, also when YouTube cannot be read
+AFTER_MIN = 20    # as the website: a card comes down this long after its premiere ends
+UNKNOWN_HOURS = 3 # or this long after its start when its length is unknown
 LENGTHS = os.path.join(ROOT, "data", "premiere-lengths.json")
 
 
@@ -110,32 +117,86 @@ def read_feed(url):
     return [e.findtext("yt:videoId", "", ns) for e in root.findall("a:entry", ns) if e.findtext("yt:videoId", "", ns)]
 
 
-def read_page(vid):
-    """None when the video is not a premiere or live stream, else its state from its own page."""
-    h = get("https://www.youtube.com/watch?v=" + vid)
-    m = re.search(r'"videoDetails":\{"videoId":"%s","title":"((?:[^"\\]|\\.)*)"' % re.escape(vid), h)
+def player_response(h):
+    """The page's ytInitialPlayerResponse as a dict, or None."""
+    m = re.search(r"ytInitialPlayerResponse\s*=\s*\{", h)
     if not m:
-        raise RuntimeError("page had no video details (blocked or removed)")
-    title = json.loads('"' + m.group(1) + '"')
-    secs = re.match(r',"lengthSeconds":"(\d+)"', h[m.end():m.end() + 40])
-    # Only the page's own video carries liveBroadcastDetails; a plain upload has none.
-    m = re.search(r'"liveBroadcastDetails":\{"isLiveNow":(true|false),"startTimestamp":"([^"]+)"(?:,"endTimestamp":"([^"]+)")?', h)
-    if not m or m.group(3):
-        return None                      # not a premiere, or already over
-    live = m.group(1) == "true"
-    at = utc(m.group(2))
-    s = re.search(r'"scheduledStartTime":"(\d+)"', h)
-    if s and not live:
-        at = datetime.fromtimestamp(int(s.group(1)), timezone.utc)
+        return None
+    try:
+        return json.JSONDecoder().raw_decode(h, m.end() - 1)[0]
+    except ValueError:
+        return None
+
+
+def why_unread(h, pr):
+    """Why a page gave nothing to go on, in plain words, for the log."""
+    ps = (pr or {}).get("playabilityStatus") or {}
+    reason = str(ps.get("reason") or "")
+    if "not a bot" in reason or "not a bot" in h:
+        return "YouTube asked for a sign-in (its check on visitors from data centres)"
+    if "consent.youtube.com" in h:
+        return "YouTube's cookie consent page"
+    if not pr:
+        return "no player data in the page (%d bytes)" % len(h)
+    return "player data without the video (%s%s)" % (ps.get("status") or "no status", ": " + reason if reason else "")
+
+
+def read_page(vid):
+    """None when the video is not a premiere or live stream, or is over; else its state from its own page.
+    Raises when the page says nothing either way (the caller then keeps what it knew)."""
+    h = get("https://www.youtube.com/watch?v=" + vid)
+    pr = player_response(h) or {}
+    vd = pr.get("videoDetails") or {}
+    if vd.get("videoId") not in (None, vid):
+        vd = {}
+    mf = (pr.get("microformat") or {}).get("playerMicroformatRenderer") or {}
+    title = vd.get("title") or (mf.get("title") or {}).get("simpleText") or ""
+    secs = vd.get("lengthSeconds") or mf.get("lengthSeconds")
+    lbd = mf.get("liveBroadcastDetails")
+    if lbd is None and not (vd or mf):
+        # No player data: the page's schema.org tags still carry a broadcast's start and end.
+        start = re.search(r'itemprop="startDate" content="([^"]+)"', h)
+        if start:
+            end_ = re.search(r'itemprop="endDate" content="([^"]+)"', h)
+            lbd = {"isLiveNow": False, "startTimestamp": start.group(1)}
+            if end_:
+                lbd["endTimestamp"] = end_.group(1)
+        t = re.search(r'<meta name="title" content="([^"]*)"', h)
+        if t:
+            title = title or t.group(1).replace("&amp;", "&").replace("&#39;", "'").replace("&quot;", '"')
+        if lbd is None:
+            raise RuntimeError(why_unread(h, pr))
+    if not lbd:
+        return None                      # a plain upload
+    if lbd.get("endTimestamp"):
+        return None                      # already over
+    live = bool(lbd.get("isLiveNow"))
+    at = utc(lbd.get("startTimestamp"))
+    slate = (((pr.get("playabilityStatus") or {}).get("liveStreamability") or {}).get("liveStreamabilityRenderer") or {})
+    sched = ((slate.get("offlineSlate") or {}).get("liveStreamOfflineSlateRenderer") or {}).get("scheduledStartTime")
+    if not sched:
+        m = re.search(r'"scheduledStartTime":"(\d+)"', h)
+        sched = m.group(1) if m else None
+    if sched and not live:
+        at = datetime.fromtimestamp(int(sched), timezone.utc)
     if not at:
         return None
     t = re.search(r'"url":"(https://i\.ytimg\.com/vi(?:_webp)?/%s/maxresdefault\.(?:jpg|webp)[^"]*)"' % re.escape(vid), h)
     thumb = json.loads('"' + t.group(1) + '"') if t else "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid
     p = {"id": vid, "title": re.sub(r"\s*[\u2013\u2014]\s*", ", ", title).strip(),
          "url": "https://www.youtube.com/watch?v=" + vid, "at": iso(at), "live": live, "thumb": thumb}
-    if secs and int(secs.group(1)) > 60:     # 0 until the premiere starts
-        p["minutes"] = round(int(secs.group(1)) / 60)
+    if secs and str(secs).isdigit() and int(secs) > 60:     # 0 until the premiere starts
+        p["minutes"] = round(int(secs) / 60)
     return p
+
+
+def gone(p):
+    """When the website takes a premiere's card down (the same rule as /links and the home page):
+    20 minutes after it ends, or 3 hours after its start when its length is unknown."""
+    at = utc(p.get("at"))
+    if not at:
+        return None
+    return at + (timedelta(minutes=p["minutes"] + AFTER_MIN) if p.get("minutes") else timedelta(hours=UNKNOWN_HOURS))
 
 
 def main():
@@ -154,15 +215,21 @@ def main():
         found = [p for p in old.get("premieres", []) if fresh(p)]
     else:
         had = {p["id"]: p for p in old.get("premieres", [])}
-        found = []
+        found, unread = [], {}
         for vid in ids:
             try:
                 p = read_page(vid)
             except Exception as e:  # noqa: BLE001
-                print("page failed:", vid, e, file=sys.stderr)
+                unread.setdefault(str(e), []).append(vid)
                 p = had.get(vid)          # keep what it said last time; tried again next run
             if p and fresh(p):
                 found.append(p)
+        for why, vids in unread.items():
+            # Seen since 2026-12: YouTube shows visitors from data centres a sign-in check instead of a video
+            # that can already be played, but still serves the page of a premiere that has not started. So
+            # new premieres are still found; a page that cannot be read keeps what it said last time.
+            print("%d of %d video pages could not be read (%s): %s" % (len(vids), len(ids), why, " ".join(vids)),
+                  file=sys.stderr)
         if failed:                        # a feed that could not be read: keep what it had last time
             found += [p for v, p in had.items() if v not in ids and fresh(p)]
     # The length, for taking the card down after the premiere ends: a hand fix, then the episode's
@@ -181,6 +248,9 @@ def main():
             p["slug"] = slug
         else:
             p.pop("slug", None)
+    # Over on the website already (20 minutes after its end, or 3 hours after its start): drop it here too,
+    # also when its page could not be read to say so.
+    found = [p for p in found if not gone(p) or now < gone(p)]
     found.sort(key=lambda p: p["at"])
     for p in found:
         print(("LIVE NOW " if p["live"] else "upcoming ") + p["at"] + "  " + p["id"] + "  "
