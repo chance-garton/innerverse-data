@@ -318,6 +318,15 @@ REDIRECTS = {
         "themes": ["Myth-Symbolism-Language", "Consciousness And Reality"],
         "date": "2026-11-08",
     },
+    # 2026-12-31: the 2026 season review, free for everyone, no /plus version.
+    "innerverse-2026-in-review": {
+        "title": "Fear Is Your Clue They’re Lying To You: InnerVerse 2026 In Review",
+        "url": SITE + "/episodes/innerverse-2026-in-review",
+        "thumb": "https://images.innerversepodcast.com/sq/chance-garton-innerverse-site-main-data-images-incoming-innerverse-2026-in-review/best-year-yet-thumbnail/orig.jpg",
+        "shows": ["Innerverse"],
+        "themes": ["Consciousness And Reality"],
+        "date": "2026-12-31",
+    },
     # 2026-12-23: solo documentary, free for everyone, no /plus version.
     # Chance wants it on the member home and in the members' archive.
     "santa-claus-origin": {
