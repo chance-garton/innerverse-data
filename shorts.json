@@ -1,8 +1,28 @@
 {
-"generated":"2026-12-31T17:28:49Z",
-"count":208,
-"matched":203,
+"generated":"2026-12-31T23:51:50Z",
+"count":210,
+"matched":205,
 "shorts":[
+{
+"id":"vJaqMHu8uXs",
+"title":"Plague Isn't What You Think",
+"date":"2026-12-31",
+"seconds":48,
+"episode":"marizelle-arce-2026",
+"episodeTitle":"The Black Death Wasn't a Plague: Dr. Marizelle Arce on Germ Theory, Pleomorphism & Medical History",
+"match":"link",
+"sessions":false
+},
+{
+"id":"hZ5I_W35rGo",
+"title":"How Do We Know There Are 8 Billion People?",
+"date":"2026-12-31",
+"seconds":40,
+"episode":"charlie-robinson-octopus-population-control",
+"episodeTitle":"They Renamed Eugenics. It's Transhumanism | Charlie Robinson of Macroaggressions",
+"match":"related",
+"sessions":false
+},
 {
 "id":"rbURdgeDlzI",
 "title":"Why Are There 78 Tarot Cards?",
